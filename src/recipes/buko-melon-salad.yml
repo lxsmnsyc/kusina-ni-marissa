@@ -1,0 +1,41 @@
+title: Buko Melon Salad
+summary:
+  tl: Kinayod na buko at melon sa cream at gatas kondensada, may nata de coco kung gusto.
+  en: Shredded young coconut and melon in cream and condensed milk, with optional nata de coco.
+category: panghimagas
+tags: [buko, melon, nata-de-coco, no-bake]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: kinayod na buko, en: shredded young coconut meat }
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: melon
+        note: { tl: ginadgad, en: grated }
+      - amount: 1
+        unit: { tl: pakete, en: pack }
+        item: all-purpose cream
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: gatas kondensada, en: condensed milk }
+        note: { tl: "o 1 lata kung gusto ng mas matamis", en: "or 1 can if you want it sweeter" }
+      - amount: 1
+        unit: { tl: maliit na bote, en: small bottle }
+        item: nata de coco
+        note: { tl: hindi kailangan, en: optional }
+      - item: { tl: ginadgad na keso, en: grated cheese }
+        note: { tl: "pampalamuti, hindi kailangan", en: "for garnish, optional" }
+
+review:
+  - No photo was used. The post credits its photo to a HubPages article (alphapx.hubpages.com, Buko Melon Salad), so the text may also come from there; a web search did not find it. Ask Marissa for her own photo.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Paghaluin ang lahat ng sangkap hanggang maghalo nang mabuti. Palamigin bago ihain.
+        en: Combine all the ingredients until well blended. Chill before serving.
+      - tl: Maaari ring budburan ng ginadgad na keso sa ibabaw kung gusto.
+        en: You can also garnish with grated cheese if you want.
