@@ -1,0 +1,42 @@
+title: Homemade Otap
+summary:
+  tl: Otap na gawa sa dalawang patong ng puff pastry, pinahiran ng itlog at binudburan ng asukal.
+  en: Otap made from two layers of puff pastry, brushed with egg and sprinkled with sugar.
+category: merienda
+tags: [otap, puff pastry, pasalubong, baked]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: piraso, en: sheet }
+        item: { tl: ready-rolled puff pastry, en: ready-rolled puff pastry }
+        note: { tl: tinunaw sa lamig, en: thawed }
+      - amount: 1
+        item: { tl: itlog, en: egg }
+        note: { tl: bahagyang binati, en: lightly beaten }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: puting asukal, en: white sugar }
+
+review:
+  - The text uses Australian oven wording ("180C°, fan forced") and is not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Painitin ang oven sa 180°C (fan forced).
+        en: Heat the oven to 180°C, fan forced.
+      - tl: Ilatag ang pastry sa ibabaw na may kaunting harina at pahiran ng itlog ang unang piraso.
+        en: Unroll the pastry on a lightly floured surface and brush the first sheet with egg.
+      - tl: Ipatong ang ikalawang piraso at idiin nang mabuti para magdikit.
+        en: Place the second sheet on top and press the sheets firmly together.
+      - tl: >-
+          Hiwain gamit ang biscuit cutter at ilipat sa baking dish. Pahiran ng itlog at budburan ng
+          asukal.
+        en: >-
+          Cut with a biscuit cutter and transfer to the baking dish. Brush with egg and sprinkle with
+          sugar.
+      - tl: I-bake nang 15-18 minuto o hanggang mag-golden brown. Palamigin bago ihain.
+        en: Bake for 15-18 minutes or until golden brown. Let cool and serve.
