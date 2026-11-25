@@ -1,0 +1,63 @@
+title:
+  tl: Piniritong Manok na may White Sauce
+  en: Breaded Fried Chicken with White Sauce
+summary:
+  tl: Manok na ibinabad sa itlog at gatas, binalot sa harina at mumo ng tinapay, pinirito at nilagyan ng mainit na gatas o cream of mushroom.
+  en: Chicken dipped in egg and milk, coated in flour and bread crumbs, fried, then finished with hot milk or cream of mushroom soup.
+category: ulam
+tags: [chicken, fried, breaded, white sauce]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        item: { tl: manok, en: whole chicken }
+      - amount: 1
+        item: { tl: itlog, en: egg }
+        note: { tl: huwag batihin, en: not beaten }
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: betsin, en: MSG }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: paminta, en: pepper }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: gatas, en: milk }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: harina, en: flour }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: mumo ng tinapay, en: bread crumbs }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantika, en: cooking oil }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: mainit na gatas, en: hot milk }
+        note: { tl: "o 1 lata ng condensed cream of mushroom soup na hinaluan ng 1 tasang gatas", en: "or 1 can condensed cream of mushroom soup mixed with 1 cup milk" }
+
+review:
+  - The post holds two recipes. The first, an English fried chicken, is its own recipe (fried-chicken.yml); this is the second, Tagalog one.
+  - The ingredients list 1/4 cup milk, but the steps use 3/4 cup. The steps also use salt, which is not in the list, and never use the betsin (MSG).
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Hiwain ang manok ayon sa gustong laki. Hugasan sa malamig na tubig at patuyuin.
+        en: Cut the chicken into pieces of the size you like. Rinse in cold water and pat dry.
+      - tl: Paghaluin ang itlog, asin, paminta at 3/4 tasang gatas. Haluing mabuti.
+        en: Mix the egg, salt, pepper and 3/4 cup milk. Mix well.
+      - tl: Ilubog dito nang isa-isa ang manok. Igulong sa harina at pagkatapos ay sa mumo ng tinapay.
+        en: Dip the chicken pieces in one at a time. Roll in the flour, then in the bread crumbs.
+      - tl: Painitin sa kawali ang mantika. Papulahin dito ang magkabilang panig ng bawat piraso ng manok.
+        en: Heat the oil in a pan. Brown each piece of chicken on both sides.
+      - tl: >-
+          Ibuhos sa ibabaw ng piniritong manok ang mainit na gatas o ang de-latang cream of mushroom,
+          saka takpan. Ipagpatuloy ang pagluluto sa katamtamang init at hanguin kapag luto na. Tikman
+          ayon sa panlasa o sa gusto ninyong alat.
+        en: >-
+          Pour the hot milk or the canned cream of mushroom over the fried chicken and cover. Keep
+          cooking over medium heat and take it off once done. Season to taste.
