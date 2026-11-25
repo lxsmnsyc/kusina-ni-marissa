@@ -1,0 +1,73 @@
+title: Pancit Lomi Soup
+summary:
+  tl: Lomi sa sabaw na may manok, atay ng manok, hipon, gulay at binating itlog.
+  en: Lomi noodle soup with chicken, chicken liver, shrimp, vegetables and beaten egg.
+category: kanin-at-pansit
+tags: [noodles, lomi, chicken, shrimp, soup]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1/4
+        unit: kg
+        item: { tl: karne ng manok, en: chicken meat }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: hipon, en: shrimp }
+        note: { tl: "binalatan at tinanggalan ng ugat", en: "peeled and deveined" }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: atay ng manok, en: chicken liver }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        item: { tl: katamtamang laking sibuyas, en: medium onion }
+        note: { tl: tinadtad, en: minced }
+      - amount: 2
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: minced }
+      - amount: 2
+        unit: tbsp
+        item: { tl: mantika, en: cooking oil }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: karot, en: carrot }
+        note: { tl: hiniwa nang manipis, en: thinly sliced }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: repolyo, en: cabbage }
+        note: { tl: ginayat, en: shredded }
+      - amount: 250
+        unit: g
+        item: lomi noodles
+      - amount: 2
+        item: { tl: itlog, en: egg }
+        note: { tl: binati, en: beaten }
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig o sabaw ng manok, en: water or chicken stock }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was used. The post credits its photo to funnsideningnangan.com.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Igisa ang bawang at sibuyas hanggang lumambot ang sibuyas. Ilagay ang manok at atay ng manok
+          at igisa nang 5 minuto. Ilagay ang karot, haluin lahat at lutuin pa nang 5 minuto.
+        en: >-
+          Sauté the garlic and onion until the onion is translucent. Add the chicken and chicken liver
+          and stir-fry for 5 minutes. Add the carrots, mix everything and stir for another 5 minutes.
+      - tl: >-
+          Ibuhos ang tubig o sabaw ng manok at pakuluan. Ilagay ang lomi at hayaang kumulo nang 5
+          minuto. Ilagay ang repolyo, hipon at binating itlog. Timplahan ng asin at paminta at haluin
+          para kumapit sa lahat. Pakuluin sa mahinang apoy nang 5 minuto pa. Ihain nang mainit.
+        en: >-
+          Pour in the water or chicken stock and bring to a boil. Add the lomi noodles and simmer for
+          5 minutes. Add the cabbage, shrimp and beaten eggs. Season with salt and pepper and mix to
+          coat everything. Simmer over low heat for 5 minutes more. Serve hot.
