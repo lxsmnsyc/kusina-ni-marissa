@@ -1,0 +1,36 @@
+title: Old Fashioned Lemonade
+summary:
+  tl: Lemonada na pinatamis ng honey.
+  en: Lemonade sweetened with honey.
+category: inumin
+tags: [lemon, honey, no-cook]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 3
+        item: lemon
+      - amount: 5
+        unit: { tl: tasa, en: cup }
+        item: { tl: malamig na tubig, en: cold water }
+        note: 1.2 L
+      - amount: 3
+        unit: tbsp
+        item: honey
+      - item: { tl: yelo, en: ice }
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was used. The post credits its photo to simplysogood.com.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Pigain ang 3 lemon para makakuha ng kalahating tasa (120 ml) ng katas.
+        en: Squeeze half a cup (120 ml) of juice from the 3 lemons.
+      - tl: Ilagay ang 5 tasang malamig na tubig sa lalagyan.
+        en: Put the 5 cups of cold water into a pitcher.
+      - tl: Ihalo ang honey at haluing mabuti.
+        en: Add the honey and mix well.
+      - tl: Lagyan ng yelo o palamigin sa ref bago ihain.
+        en: Add ice cubes or chill in the refrigerator before serving.
