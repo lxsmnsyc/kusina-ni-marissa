@@ -1,0 +1,57 @@
+title: Lechon Manok Sisig
+summary:
+  tl: Tirang lechon manok na hinimay at hinaluan ng kalamansi, sibuyas, liver spread, sili at mantikilya.
+  en: Leftover roast chicken, chopped and mixed with calamansi, onion, liver spread, chilies and butter.
+category: ulam
+tags: [chicken, sisig, leftovers]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        item: lechon manok
+        note: { tl: buo, en: whole }
+      - amount: 1/4-1/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: katas ng kalamansi o lemon, en: calamansi or lemon juice }
+        note: { tl: depende sa laki ng manok, en: depending on the size of the chicken }
+      - amount: 5
+        item: { tl: sibuyas, en: onion }
+        note: { tl: "pula o puti, tinadtad", en: "red or white, chopped" }
+      - amount: 1
+        unit: { tl: maliit na lata, en: small can }
+        item: liver spread
+      - amount: 8
+        item: { tl: siling pansigang, en: long green chilies (siling pansigang) }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 3
+        item: siling labuyo
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantikilya, en: butter }
+        note: { tl: o 1 stick, en: or 1 stick }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - The text is English with a personal note ("I added it just to keep it moist since they were leftover chicken"), so it may be Marissa's own. A web search (2026-11-25) did not find it.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Alisan ng buto ang manok at tadtarin nang pa-bite size.
+        en: Debone the chicken and chop into bite-size pieces.
+      - tl: Ilagay ang katas ng kalamansi, sibuyas, liver spread, asin, paminta at sili.
+        en: Add the calamansi juice, onion, liver spread, salt, pepper and chilies.
+      - tl: Tunawin ang mantikilya sa kawali at patayin ang apoy.
+        en: Melt the butter in a pan and turn off the heat.
+      - tl: Ilagay ang manok at haluing mabuti.
+        en: Add the chicken and stir to mix thoroughly.
+      - tl: >-
+          Ihain kasama ng kanin. Kung bagong luto ang lechon manok, puwedeng bawasan o huwag nang
+          lagyan ng mantikilya; idinagdag lang ito para hindi matuyo ang tirang manok.
+        en: >-
+          Serve with rice. If the lechon manok is freshly cooked, skip or cut back on the butter; it was
+          added just to keep the leftover chicken moist.
