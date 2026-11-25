@@ -1,0 +1,31 @@
+title: Egg Cream
+summary:
+  tl: Inumin ng seltzer, gatas at chocolate syrup.
+  en: A fizzy drink of seltzer, milk and chocolate syrup.
+category: inumin
+tags: [chocolate, seltzer, no-cook]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: seltzer water
+      - item: { tl: gatas, en: milk }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: milk chocolate syrup
+        note: { tl: o ayon sa panlasa, en: or to taste }
+
+review:
+  - The text is laid out like an Allrecipes page and is not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - The steps use milk, but the post gives no amount and does not list it; it was added to the ingredients.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ibuhos muna ang seltzer sa baso, kundi aapaw ito sa bula.
+        en: Pour the seltzer into the glass first, or it may bubble over.
+      - tl: Ibuhos ang gatas at ihalo ang chocolate syrup hanggang matunaw.
+        en: Pour in the milk and stir in the chocolate syrup until dissolved.
