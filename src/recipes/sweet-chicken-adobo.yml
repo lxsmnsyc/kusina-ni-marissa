@@ -1,0 +1,67 @@
+title:
+  tl: Matamis na Chicken Adobo
+  en: Sweet Chicken Adobo
+summary:
+  tl: Manok na ibinabad sa suka, toyo at brown sugar, pinirito, saka pinakuluan sa marinade hanggang lumapot.
+  en: Chicken marinated in vinegar, soy sauce and brown sugar, fried, then simmered in the marinade until thick.
+category: ulam
+tags: [chicken, adobo, sweet]
+addedOn: "2026-11-25"
+servings: 4
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: kg
+        item: { tl: hita at pige ng manok, en: chicken thighs and legs }
+        note: { tl: hiniwa nang pang-ulam, en: cut into serving pieces }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: puting suka, en: white vinegar }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 2
+        unit: tbsp
+        item: { tl: bawang, en: garlic }
+        note: { tl: pinitpit, en: crushed }
+      - amount: 1/3
+        unit: { tl: tasa, en: cup }
+        item: brown sugar
+      - amount: 3
+        item: { tl: dahon ng laurel, en: bay leaves }
+      - amount: 1
+        unit: tbsp
+        item: { tl: bagong durog na paminta, en: freshly crushed peppercorns }
+      - item: { tl: asin, en: salt }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for frying }
+
+review:
+  - The post is titled "Chicken Adobo"; the name was given during conversion to tell it apart from chicken-adobo.yml.
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - The servings (4) were not in the post; remove the line if the scaler should not show.
+  - No photo was used. The post credits its photo to ifood.tv.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Paghaluin ang lahat ng sangkap at ibabad ang manok nang 30 minuto hanggang isang oras.
+        en: Combine all the ingredients and marinate the chicken for 30 minutes to an hour.
+      - tl: >-
+          Magpainit ng mantika sa wok at iprito ang manok hanggang mag-golden brown. Alisin ang sobrang
+          mantika, ibuhos ang marinade sa manok at pakuluan. Takpan at hinaan ang apoy.
+        en: >-
+          Heat oil in a wok and fry the chicken until golden brown. Pour off the excess oil, add the
+          marinade to the chicken and bring to a boil. Cover and lower the heat.
+      - tl: Pakuluin nang mahina nang 30 minuto, haluin paminsan-minsan.
+        en: Simmer for 30 minutes over low heat, stirring occasionally.
+      - tl: >-
+          Alisin ang takip at lagyan ng kalahating tasang tubig kung natuyo na ang sarsa. Pakuluin hanggang
+          lumiit at lumapot ang sarsa, mga 15-20 minuto pa.
+        en: >-
+          Uncover and add half a cup of water if the sauce has dried up. Simmer until the sauce is
+          reduced and thick, about 15-20 minutes more.
+      - tl: Ihain kasama ng kanin.
+        en: Serve with steamed rice.
