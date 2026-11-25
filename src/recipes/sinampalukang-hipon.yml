@@ -1,0 +1,66 @@
+title: Sinampalukang Hipon
+summary:
+  tl: Sugpo at gulay sa maasim na sabaw ng sampalok.
+  en: Prawns and vegetables in a sour tamarind broth.
+category: sabaw
+tags: [shrimp, sampalok, sinigang, soup]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 10
+        item: { tl: katamtaman hanggang malaking sugpo, en: medium to large prawns }
+      - amount: 1/4
+        unit: kg
+        item: sampalok
+        note: { tl: binalatan, en: peeled }
+      - amount: 5
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 3
+        item: { tl: kamatis, en: tomato }
+      - amount: 1
+        item: { tl: sibuyas, en: onion }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        unit: tbsp
+        item: { tl: magaspang na asin, en: rock salt }
+        note: { tl: o ayon sa panlasa, en: or to taste }
+      - amount: 1
+        unit: { tl: tali, en: bundle }
+        item: kangkong
+      - amount: 1
+        unit: { tl: tali, en: bundle }
+        item: { tl: sitaw, en: string beans (sitaw) }
+        note: { tl: hiniwa nang tig-2 pulgada, en: cut 2 inches long }
+      - amount: 1
+        item: { tl: labanos, en: radish (labanos) }
+        note: { tl: "binalatan at hiniwa nang tig-1 1/2 pulgada", en: "peeled and cut 1 1/2 inches long" }
+      - amount: 2
+        item: { tl: talong, en: eggplant }
+        note: { tl: hiniwa nang tig-2 pulgada, en: cut 2 inches long }
+      - amount: 1
+        item: { tl: siling pansigang, en: green finger chili }
+      - item: patis
+        note: { tl: kung kailangan, en: if needed }
+
+review:
+  - The text is English with Tagalog words in quotes and is not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - The siling green is never used in the steps; it usually goes in with the vegetables.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Gawin ang sabaw ng sampalok. Pakuluan ang sampalok sa tubig nang 15 minuto o hanggang sapat na ang asim ng sabaw.
+        en: Prepare the sampalok broth by boiling the sampalok in the water for 15 minutes, or until the broth is sour enough.
+      - tl: Ilagay ang kamatis, sibuyas at asin at pakuluan.
+        en: Add the tomatoes, onion and salt and let it boil.
+      - tl: >-
+          Ilagay ang sitaw, talong at labanos at pakuluan muli. Lutuin hanggang halos lumambot. Ilagay
+          ang sugpo at kangkong. Maaaring timplahan ng patis kung kailangan. Patayin ang apoy kapag
+          namumula na ang sugpo. Huwag lutuin nang sobra.
+        en: >-
+          Add the sitaw, eggplant and labanos and return to a boil. Cook until almost tender. Add the
+          prawns and kangkong. Season with patis if needed. Turn off the heat once the prawns start
+          to turn red. Do not overcook.
