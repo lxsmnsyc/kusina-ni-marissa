@@ -1,0 +1,56 @@
+title: Fried Chicken
+summary:
+  tl: Manok na ibinabad sa toyo at kalamansi o lemon, binalot sa harina at pinirito sa kawali.
+  en: Chicken marinated in soy sauce and lemon, dredged in flour and pan-fried.
+category: ulam
+tags: [chicken, fried]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: lb
+        item: { tl: manok, en: chicken }
+        note: { tl: hiniwa nang pang-ulam, en: cut into serving pieces }
+      - item: { tl: harina, en: flour }
+        note: { tl: pambalot, en: for dredging }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for frying }
+  - title: { tl: Marinade, en: Marinade }
+    items:
+      - amount: 3
+        unit: tbsp
+        item: { tl: toyo, en: soy sauce }
+      - amount: 1
+        item: { tl: katas ng lemon, en: lemon juice }
+        note: { tl: katas ng 1 lemon, en: juice of 1 lemon }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - The text is English with a personal note ("I do this very quickly, i think 30minutes only, hehe"), so it may be Marissa's own; a web search (2026-11-25) did not find it.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Paghaluing mabuti ang marinade at ihalo sa manok. Pinakamainam na ibabad nang 4 na oras sa
+          refrigerator (pero mabilis lang ito ginagawa, mga 30 minuto lang). Haluin paminsan-minsan para
+          pantay ang marinade.
+        en: >-
+          Blend the marinade well and combine it with the chicken. It's best to marinate for 4 hours in
+          the refrigerator (I do this very quickly, I think 30 minutes only, hehe). Stir occasionally to
+          distribute the marinade evenly.
+      - tl: >-
+          Igulong ang manok sa harina. Ilagay ang harina sa ziplock o maliit na plastic, ilagay ang
+          manok nang isa-isa at alugin.
+        en: >-
+          Roll the chicken pieces in flour. My technique is to put the flour in a zip-lock bag or any
+          small food plastic, add the chicken one piece at a time and shake.
+      - tl: >-
+          Sa non-stick na kawali sa katamtamang apoy, iprito ang manok sa kaunting mantika nang 8-10
+          minuto bawat panig o hanggang maluto at pumula. Patuluin sa paper towel. Ihain agad.
+        en: >-
+          In a non-stick skillet over medium heat, pan-fry the chicken in a little oil for 8-10 minutes
+          on each side or until fully cooked and browned. Drain on paper towels. Serve immediately.
