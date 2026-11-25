@@ -1,0 +1,42 @@
+title: Buko Salad
+summary:
+  tl: Kinayod na buko, nata de coco, fruit cocktail at keso sa cream at gatas kondensada.
+  en: Shredded young coconut, nata de coco, fruit cocktail and cheese in cream and condensed milk.
+category: panghimagas
+tags: [buko, nata-de-coco, fruit-cocktail, no-bake]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: kinayod na buko, en: shredded young coconut meat }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: gatas kondensada, en: condensed milk }
+        note: { tl: "o 1 lata kung gusto ng mas matamis", en: "or 1 can if you want it sweeter" }
+      - amount: 1
+        unit: { tl: pakete, en: pack }
+        item: all-purpose cream
+        note: 250 ml
+      - amount: 100
+        unit: g
+        item: { tl: keso, en: cheese }
+        note: { tl: ginadgad, en: shredded }
+      - amount: 340
+        unit: g
+        item: nata de coco
+        note: { tl: pinatulo, en: drained }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: fruit cocktail
+        note: { tl: pinatulo, en: drained }
+
+review:
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Paghaluing mabuti ang lahat ng sangkap sa isang malaking mangkok at ilagay sa refrigerator.
+        en: Mix all the ingredients well in a large bowl and refrigerate.
