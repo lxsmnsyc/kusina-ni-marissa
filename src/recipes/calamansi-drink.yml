@@ -1,0 +1,35 @@
+title: Calamansi Drink with Mint and Honey
+summary:
+  tl: Malamig na inumin ng katas ng kalamansi, asukal, honey at dahon ng mint.
+  en: A cold drink of calamansi juice, sugar, honey and mint leaves.
+category: inumin
+tags: [kalamansi, mint, honey, no-cook]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - item: { tl: malamig na tubig, en: cold water }
+        note: { tl: isang pitsel, en: one pitcher }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: katas ng kalamansi, en: calamansi juice }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+        note: { tl: o higit pa ayon sa panlasa, en: or more to taste }
+      - amount: 2
+        unit: tbsp
+        item: honey
+      - item: { tl: dahon ng mint, en: mint leaves }
+        note: { tl: ilang piraso, en: several }
+      - item: { tl: yelo, en: ice cubes }
+
+review:
+  - No photo was used. The post credits its photo to tastespotting.com.
+  - A web search (2026-11-25) did not find this text.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Paghaluin lahat ng sangkap at i-enjoy ang malamig at masustansiyang inumin.
+        en: Mix all the ingredients and enjoy a cold, healthy drink.
