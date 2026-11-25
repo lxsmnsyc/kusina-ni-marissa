@@ -1,0 +1,54 @@
+title:
+  tl: Murkong Manok
+  en: Chicken Morcon
+summary:
+  tl: Manok na inalisan ng buto, pinalamanan ng patatas at nilagang itlog, nilaga at ginisa sa kamatis.
+  en: Deboned chicken stuffed with potatoes and boiled eggs, poached, then browned with tomatoes.
+category: ulam
+tags: [chicken, morcon, stuffed, egg]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        item: { tl: manok, en: whole chicken }
+      - amount: 3
+        item: { tl: nilagang itlog, en: hard-boiled egg }
+      - amount: 2
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+      - amount: 1
+        item: { tl: malaking sibuyas, en: large onion }
+      - amount: 5
+        item: { tl: patatas, en: potato }
+      - amount: 3
+        item: { tl: hinog na kamatis, en: ripe tomato }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: cooking oil }
+      - item: { tl: rekado, en: seasonings }
+        note: { tl: kaunti, en: a little }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: asin, en: salt }
+
+review:
+  - The post does not say when to use the salt or the seasonings (rekado), or to cook the potatoes before stuffing; it only says "lutong patatas" (cooked potatoes).
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Alisan ng buto ang manok at buuing muli. Palamanan ng nilutong patatas na ginayat at ng
+          ginayat na itlog.
+        en: >-
+          Debone the chicken and reshape it. Stuff it with the sliced cooked potatoes and sliced eggs.
+      - tl: Ilagay ang manok sa isang malinis na supot at lutuin sa tubig hanggang lumambot.
+        en: Put the chicken in a clean bag and cook it in water until tender.
+      - tl: >-
+          Magprito ng bawang, kamatis at sibuyas. Alisin ang balot ng murkong manok at igisa dito.
+          Hayaang pumula-pula sa mantika saka lagyan ng kaunting sabaw ng manok.
+        en: >-
+          Fry the garlic, tomatoes and onion. Unwrap the chicken and brown it in the pan. Let it color
+          in the oil, then add a little of the chicken broth.
