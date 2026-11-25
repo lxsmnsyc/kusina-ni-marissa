@@ -1,0 +1,54 @@
+title: Bukayo
+summary:
+  tl: Ginisang kinayod na buko na niluto sa sabaw ng buko, pulang asukal at pandan hanggang mag-caramelize.
+  en: Toasted young coconut strips cooked in coconut water, brown sugar and pandan until caramelized.
+category: merienda
+tags: [buko, kakanin, pandan, pasalubong]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 4
+        item: buko
+        note: { tl: "kinayod nang pahaba, itabi ang sabaw", en: "meat grated into strips, juice reserved" }
+      - amount: 1
+        unit: { tl: tali, en: knot }
+        item: { tl: dahon ng pandan, en: pandan leaves }
+      - amount: 1/2
+        unit: kg
+        item: { tl: pulang asukal, en: brown sugar }
+      - amount: 1
+        unit: tbsp
+        item: vanilla extract
+      - amount: 1/4
+        unit: tsp
+        item: cornstarch
+        note: { tl: tinunaw sa 4 tbsp tubig, en: dissolved in 4 tbsp water }
+      - amount: 1
+        unit: tbsp
+        item: { tl: mantika, en: cooking oil }
+      - item: { tl: dahon ng saging o wax paper, en: banana leaves or wax paper }
+
+review:
+  - The post used the "Part 1 / Part 2" layout of filipinostylerecipe.com (another post in the same album credits that site), so the text may be copied from there. A web search (2026-11-25) did not find it; the steps were restructured during conversion.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Magpainit ng mantika sa kawali at igisa ang kinayod na buko hanggang bahagyang pumula. Itabi.
+        en: Heat the oil in a pan and stir-fry the coconut strips until light brown. Set aside.
+      - tl: >-
+          Pakuluan ang sabaw ng buko sa isang kaldero, saka ilagay ang pandan at pulang asukal. Haluin
+          hanggang matunaw ang asukal at magsimulang lumapot.
+        en: >-
+          Boil the coconut water in a pot, then add the pandan leaves and brown sugar. Stir until the
+          sugar dissolves and it starts to thicken.
+      - tl: Alisin ang pandan at ilagay ang vanilla. Haluin.
+        en: Remove the pandan leaves and add the vanilla. Stir until blended.
+      - tl: Ilagay ang ginisang buko at tinunaw na cornstarch. Haluin nang madalas hanggang lumapot at mag-caramelize.
+        en: Add the coconut strips and dissolved cornstarch. Stir often until thick and caramelized.
+      - tl: Habang mainit, sumandok ng tig-isang kutsara at ilagay sa dahon ng saging o wax paper.
+        en: While still hot, scoop spoonfuls onto banana leaves or wax paper.
+      - tl: Palamigin nang ilang oras para tumigas bago ihain.
+        en: Let cool for a few hours to harden, then serve.
