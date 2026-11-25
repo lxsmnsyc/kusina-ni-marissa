@@ -1,0 +1,71 @@
+title: Creamy Pininyahang Manok
+summary:
+  tl: Manok na may pinya, patatas, karot at bell pepper sa sarsang may evaporated milk.
+  en: Chicken with pineapple, potatoes, carrots and bell peppers in an evaporated-milk sauce.
+category: ulam
+tags: [chicken, pineapple, creamy]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: kg
+        item: { tl: manok, en: chicken }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: pineapple tidbits
+        note: 432 g
+      - amount: 2
+        item: { tl: katamtamang laking karot, en: medium carrots }
+        note: { tl: hiniwa nang 1 pulgada ang kapal, en: sliced 1 inch thick }
+      - amount: 4
+        item: { tl: katamtamang laking patatas, en: medium potatoes }
+        note: { tl: hinati sa apat, en: quartered }
+      - amount: 2
+        item: { tl: maliit na bell pepper (pula at berde), en: small bell peppers (red and green) }
+        note: { tl: hiniwang pa-wedge, en: cut into wedges }
+      - amount: 1
+        item: { tl: katamtamang laking sibuyas, en: medium onion }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 4
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: minced }
+      - amount: 3
+        unit: tbsp
+        item: patis
+      - amount: 1
+        unit: tbsp
+        item: { tl: asukal, en: sugar }
+      - amount: 1/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1
+        unit: { tl: maliit na lata, en: small can }
+        item: evaporated milk
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Igisa ang sibuyas at bawang.
+        en: Sauté the onion and garlic.
+      - tl: Ilagay ang manok at lutuin hanggang bahagyang pumula.
+        en: Add the chicken and cook until lightly browned.
+      - tl: Ilagay ang patis, asukal at ang syrup ng pineapple tidbits.
+        en: Stir in the patis, sugar and the syrup from the pineapple tidbits.
+      - tl: Ilagay ang patatas, karot at tubig at lutuin nang 10 minuto.
+        en: Add the potatoes, carrots and water and cook for 10 minutes.
+      - tl: >-
+          Ihalo ang bell pepper, gatas at pineapple tidbits at pakuluin nang mahina hanggang lumambot
+          ang manok at patatas at lumapot ang sarsa, mga 15-20 minuto.
+        en: >-
+          Mix in the bell peppers, milk and pineapple tidbits and simmer until the chicken and potatoes
+          are tender and the sauce has thickened, about 15-20 minutes.
+      - tl: Timplahan ng asin at paminta. Puwede ring lagyan ng itlog ng pugo.
+        en: Season with salt and pepper. You can add quail eggs if you like.
