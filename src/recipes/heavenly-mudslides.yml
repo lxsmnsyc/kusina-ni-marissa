@@ -1,0 +1,41 @@
+title: Heavenly Mudslides
+summary:
+  tl: Inuming panghimagas ng vanilla ice cream, Irish cream at coffee liqueur na may chocolate syrup.
+  en: A dessert drink of vanilla ice cream, Irish cream and coffee liqueur with chocolate syrup.
+category: inumin
+tags: [ice cream, liqueur, chocolate, no-cook]
+addedOn: "2026-11-25"
+servings: 4
+
+ingredients:
+  - items:
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: vanilla ice cream
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: Irish cream liqueur
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: coffee liqueur
+      - amount: 1/3
+        unit: { tl: tasa, en: cup }
+        item: chocolate syrup
+        note: { tl: at dagdag pa para sa baso, en: plus more for the glasses }
+
+review:
+  - The text is laid out like an Allrecipes page and is not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - Contains alcohol.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Sa malaking mangkok, paghaluin ang ice cream, Irish cream, coffee liqueur at chocolate syrup.
+          Huwag masyadong tunawin; maganda kung may kaunting buo-buong ice cream.
+        en: >-
+          In a large mixing bowl, blend the ice cream, Irish cream, coffee liqueur and chocolate syrup.
+          Don't liquefy it; a few ice cream lumps give it character.
+      - tl: Pahiran ng chocolate syrup ang ilalim ng 4 na baso (12 oz bawat isa). Ibuhos ang mudslide at ihain.
+        en: Coat the bottom of four 12-ounce glasses with chocolate syrup. Pour in the mudslide mixture and serve.
