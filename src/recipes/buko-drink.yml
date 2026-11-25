@@ -1,0 +1,31 @@
+title: Buko Drink
+summary:
+  tl: Sabaw at laman ng buko na may gatas kondensada at yelo.
+  en: Young coconut water and meat with condensed milk over ice.
+category: inumin
+tags: [buko, no-cook]
+addedOn: "2026-11-25"
+servings: 2
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: laman ng buko, en: young coconut meat }
+        note: { tl: kinayod mula sa bao, en: scraped from the shell }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: sabaw ng buko, en: coconut water }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: gatas kondensada, en: condensed milk }
+      - item: { tl: yelo, en: ice cubes }
+
+review:
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Pagsamahin lahat ng sangkap sa isang mataas na baso. Mag-relax at mag-enjoy!
+        en: Combine all the ingredients in a tall glass. Relax and enjoy!
