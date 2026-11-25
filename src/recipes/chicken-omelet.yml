@@ -1,0 +1,39 @@
+title: Chicken Omelet
+summary:
+  tl: Torta ng tinadtad na pitso ng manok, karot, sibuyas at kintsay.
+  en: An omelet of chopped chicken breast, carrot, onion and celery.
+category: ulam
+tags: [chicken, egg, omelet]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1/4
+        unit: { tl: kilo, en: kg }
+        item: { tl: pitso ng manok, en: chicken breast }
+        note: { tl: hiniwang maliliit, en: cut small }
+      - amount: 1
+        item: { tl: sibuyas, en: onion }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        item: { tl: karot, en: carrot }
+        note: { tl: ginadgad, en: grated }
+      - item: { tl: kintsay, en: Chinese celery (kintsay) }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 2
+        item: { tl: itlog, en: egg }
+        note: { tl: binati, en: beaten }
+      - item: { tl: "asin, paminta, MSG", en: "salt, pepper, MSG" }
+      - item: { tl: mantika, en: cooking oil }
+
+review:
+  - The post does not say whether the chicken is cooked first; check with Marissa.
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Pagsama-samahin ang mga sangkap at tikman ayon sa panlasa.
+        en: Mix all the ingredients together and season to taste.
+      - tl: Iluto sa kaunting mantika.
+        en: Cook in a little oil.
