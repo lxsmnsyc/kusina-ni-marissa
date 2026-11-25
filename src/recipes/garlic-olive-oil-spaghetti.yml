@@ -1,0 +1,50 @@
+title:
+  tl: Spaghetti sa Bawang at Olive Oil
+  en: Garlic Olive Oil Spaghetti
+summary:
+  tl: Spaghetti na may olive oil, bawang, paminta at Italian seasoning.
+  en: Spaghetti tossed with olive oil, garlic, pepper and Italian seasoning.
+category: kanin-at-pansit
+tags: [pasta, spaghetti, garlic, olive oil]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: lb
+        item: spaghetti
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: olive oil
+        note: { tl: o pinagsamang mantika at mantikilya, en: or a combination of oil and butter }
+      - amount: 1
+        unit: tbsp
+        item: garlic powder
+        note: { tl: "o 3-4 butil ng sariwang bawang, tinadtad", en: "or 3-4 cloves fresh garlic, chopped" }
+      - amount: 1/2
+        unit: tsp
+        item: { tl: paminta, en: black pepper }
+      - amount: 1
+        unit: tbsp
+        item: Italian seasoning
+        note: { tl: "o 2-3 tbsp tinadtad na sariwang basil, parsley, oregano at thyme", en: "or 2-3 tbsp chopped fresh basil, parsley, oregano and thyme" }
+      - item: { tl: asin, en: salt }
+      - item: { tl: parmesan cheese, en: parmesan cheese }
+        note: { tl: pang-ibabaw, en: for serving }
+
+review:
+  - The post has no title; the name was given during conversion.
+  - The text reads like a US recipe-site post ("parmesian", "serve with ... bread") and is not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Lutuin ang pasta nang al dente, patuluin at ilagay sa isang malaking mangkok.
+        en: Boil the pasta al dente, drain and place in a large bowl.
+      - tl: Paghaluin ang lahat ng iba pang sangkap sa isang maliit na mangkok at ihalo sa pasta.
+        en: Mix all the other ingredients in a small bowl and add to the pasta.
+      - tl: Iayon ang timpla at mantika sa panlasa.
+        en: Adjust the seasonings and oil to taste.
+      - tl: Ihain kasama ng parmesan cheese at tinapay.
+        en: Serve with parmesan cheese and bread.
