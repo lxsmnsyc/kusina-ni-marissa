@@ -1,0 +1,60 @@
+title: Adobong Manok sa Gata
+summary:
+  tl: Adobong manok na pinirito pagkatapos ilaga, saka niluto sa kakang gata at sili.
+  en: Chicken adobo, browned after simmering, then finished in coconut cream with chilies.
+category: ulam
+tags: [chicken, adobo, gata]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: kg
+        item: { tl: hita at pige ng manok, en: chicken legs and thighs }
+      - amount: 1
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: minced }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: suka, en: vinegar }
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: toyo, en: soy sauce }
+        note: { tl: "Pinoy na toyo, hindi Chinese; puwede ang Kikkoman kung wala", en: "Filipino soy sauce, not Chinese; Kikkoman if you can't find it" }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: kakang gata, en: coconut cream }
+      - amount: 4
+        item: { tl: dahon ng laurel, en: bay leaves }
+      - amount: 1
+        unit: tsp
+        item: brown sugar
+      - amount: 2
+        unit: tbsp
+        item: { tl: pamintang buo, en: whole peppercorns }
+      - item: siling labuyo
+      - item: { tl: mantika, en: cooking oil }
+
+review:
+  - The text is English with a personal aside about Filipino soy sauce, so it may be Marissa's own. A web search (2026-11-25) did not find it.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa isang kaserola, igisa ang bawang sa mantika sa mahinang apoy hanggang mag-golden brown. Hanguin at itabi.
+        en: In a pot, sauté the garlic in oil over low heat until golden brown. Remove and set aside.
+      - tl: Ilagay ang manok at iprito hanggang pumula.
+        en: Add the chicken and fry until browned.
+      - tl: Ilagay ang tubig, suka, toyo, paminta, laurel at asukal, pakuluan at hayaang kumulo nang mahina nang 25 minuto.
+        en: Add the water, vinegar, soy sauce, peppercorns, bay leaves and sugar, bring to a boil and simmer for 25 minutes.
+      - tl: Patuluin ang manok at itabi ang sabaw. Sa ibang kawali, iprito ang manok sa malakas na apoy hanggang pumula ang mga gilid.
+        en: Drain the chicken and keep the liquid. In a separate pan, fry the chicken over high heat until the sides brown.
+      - tl: Paghaluin ang kakang gata at ang sabaw at ibuhos sa kawali.
+        en: Mix the coconut cream with the reserved liquid and pour it into the pan.
+      - tl: Ilagay ang sili, depende sa gustong anghang, at pakuluin nang mahina nang 5 minuto pa.
+        en: Add chilies to taste and simmer for 5 minutes more.
