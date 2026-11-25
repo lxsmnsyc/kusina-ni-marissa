@@ -1,0 +1,80 @@
+title:
+  tl: Doughnut
+  en: Yeast Doughnuts
+summary:
+  tl: Doughnut na may lebadura, minasa, pinaalsa, hiniwa gamit ang doughnut cutter at pinirito.
+  en: Yeast-raised doughnuts, kneaded, proofed, cut with a doughnut cutter and fried.
+category: merienda
+tags: [doughnut, yeast, fried]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: maligamgam na tubig, en: warm water }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantikilya, en: butter }
+      - amount: 5
+        unit: { tl: kutsarita, en: tsp }
+        item: active dry yeast
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: maligamgam na tubig, en: warm water }
+      - amount: 1
+        item: { tl: itlog, en: egg }
+      - amount: 3 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: sinalang harina, en: sifted flour }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for frying }
+
+review:
+  - The post has no title; the name was given during conversion.
+  - The steps add milk ("gatas"), but milk is not in the ingredient list; the second 3/4 cup "mainit-init na tubig" may be meant as milk.
+  - Step 5 says to cut "the doughnut cutter"; it means to cut the dough with a floured 3-inch doughnut cutter.
+  - A web search (2026-11-25) did not find this text.
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Tunawin ang yeast (lebadura) sa maligamgam na tubig. Ihalo ang gatas, asukal, asin, itlog,
+          mantikilya at kalahati ng harina. Haluin gamit ang kutsara.
+        en: >-
+          Dissolve the yeast in the warm water. Mix in the milk, sugar, salt, egg, butter and half the
+          flour. Stir with a spoon.
+      - tl: Hintaying maging makinis. Isama ang natitirang harina. Haluin gamit ang kamay. Ilipat sa tabla.
+        en: Wait until smooth. Add the remaining flour. Mix by hand. Turn out onto a board.
+      - tl: >-
+          Masahin nang mga 5 minuto hanggang maging makinis at parang goma. Bilugin at ilagay sa
+          mangkok na pinahiran ng mantika.
+        en: >-
+          Knead for about 5 minutes until smooth and elastic. Shape into a ball and put it in a greased
+          bowl.
+      - tl: >-
+          Baligtarin ang masa. Takpan ng basang tela. Hayaang umalsa nang mga 1 1/2 oras. Gawing 1/3
+          pulgada ang kapal ng masa.
+        en: >-
+          Turn the dough over. Cover with a damp cloth. Let it rise for about 1 1/2 hours. Roll the
+          dough out 1/3 inch thick.
+      - tl: >-
+          Hiwain gamit ang doughnut cutter (3 pulgada) na binudburan ng harina. Hayaang umalsa hanggang
+          gumaan, mga 30-45 minuto, nang walang takip para tumigas nang kaunti ang labas.
+        en: >-
+          Cut with a floured 3-inch doughnut cutter. Let them rise until light, about 30-45 minutes,
+          uncovered so the outside firms up a little.
+      - tl: >-
+          Ihulog ang doughnut sa napakainit na mantika. Papulahin, saka hanguin at patuluin sa paper
+          towel. Ihain nang mainit.
+        en: >-
+          Drop the doughnuts into very hot oil. Fry until browned, then lift out and drain on paper
+          towels. Serve hot.
