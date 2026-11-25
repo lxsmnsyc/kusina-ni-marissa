@@ -1,0 +1,55 @@
+title: Cornstarch Fried Chicken
+summary:
+  tl: Manok na binalot sa itlog at cornstarch, piniritong malutong at hinaluan ng mantikilya.
+  en: Chicken coated in egg and cornstarch, fried crisp and tossed in butter.
+category: ulam
+tags: [chicken, fried, cornstarch]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: kg
+        item: { tl: manok, en: chicken }
+      - amount: 2
+        unit: tbsp
+        item: { tl: mantikilya, en: butter }
+      - amount: 1/2
+        unit: tsp
+        item: garlic powder
+      - amount: 1/4
+        unit: tsp
+        item: { tl: pulbos na paminta, en: ground black pepper }
+      - amount: 3
+        unit: tsp
+        item: { tl: asin, en: salt }
+      - amount: 1
+        item: { tl: itlog, en: egg }
+        note: { tl: binati, en: beaten }
+      - amount: 7
+        unit: tbsp
+        item: cornstarch
+      - amount: 1
+        unit: { tl: litro, en: liter }
+        item: { tl: mantika, en: cooking oil }
+
+review:
+  - The post has no distinct title (it is called "Fried Chicken"); the name was given during conversion to tell it apart from fried-chicken.yml.
+  - The metric-with-conversion layout ("1 kg (2.20 lb.)", "1 l (1.06 qt)") looks like a recipe site's, so the text may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ilagay ang manok sa mangkok at timplahan ng asin, garlic powder at paminta.
+        en: Put the chicken in a bowl and season with the salt, garlic powder and pepper.
+      - tl: Ilagay ang itlog at haluin hanggang pantay.
+        en: Add the egg and mix until evenly distributed.
+      - tl: Unti-unting ibuhos ang cornstarch habang hinahalo para mabalot nang maayos ang manok.
+        en: Add the cornstarch gradually while mixing to coat the chicken well.
+      - tl: Painitin nang husto ang mantika sa maliit at malalim na kaldero at iprito ang manok hanggang mag-golden brown.
+        en: Heat the oil in a small, deep pot until very hot, then fry the chicken until golden brown.
+      - tl: Patuluin sa paper towel.
+        en: Drain on paper towels.
+      - tl: Tunawin ang mantikilya sa kawali, ibalik ang manok at haluing mabuti.
+        en: Melt the butter in a pan, return the chicken and toss well.
