@@ -1,0 +1,50 @@
+title: Fruity Punch
+summary:
+  tl: Punch ng orange, pinya at cranberry juice at ginger ale, na may yelong may prutas.
+  en: Orange, pineapple and cranberry juice punch with ginger ale and fruit ice cubes.
+category: inumin
+tags: [punch, juice, party]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: mandarin orange segments
+        note: 11 oz
+      - amount: 4 1/2
+        unit: { tl: tasa, en: cup }
+        item: orange juice
+        note: { tl: hinati, en: divided }
+      - item: { tl: crushed pineapple at katas nito, en: crushed pineapple with its juice }
+      - amount: 4 1/2
+        unit: { tl: tasa, en: cup }
+        item: cranberry juice
+        note: { tl: hinati, en: divided }
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: ginger ale
+
+review:
+  - The text is polished US-magazine English and not in Marissa's usual style, so it is probably copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - The steps use 6 cups of pineapple juice, which is not in the ingredient list.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Ilagay ang mandarin orange sa isang ice tray at buhusan ng 1/2 tasang orange juice. Sa ikalawang
+          tray, gawin din ito sa crushed pineapple at katas nito. Sa ikatlong tray, ibuhos ang 1/2 tasang
+          cranberry juice. I-freeze nang 4 na oras.
+        en: >-
+          Put the mandarin segments in an ice-cube tray and top with 1/2 cup orange juice. In a second
+          tray, do the same with the crushed pineapple and its juice. Pour 1/2 cup cranberry juice into a
+          third tray. Freeze for 4 hours.
+      - tl: >-
+          Sa paghahain, paghaluin sa malaking mangkok ang 4 na tasang orange juice, 6 na tasang pineapple
+          juice, 4 na tasang cranberry juice at 4 na tasang ginger ale, at ilagay ang mga yelong may
+          prutas.
+        en: >-
+          To serve, stir together 4 cups orange juice, 6 cups pineapple juice, 4 cups cranberry juice and
+          4 cups ginger ale in a large bowl and add the fruit ice cubes.
