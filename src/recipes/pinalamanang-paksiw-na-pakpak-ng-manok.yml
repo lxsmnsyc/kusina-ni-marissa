@@ -1,0 +1,83 @@
+title:
+  tl: Pinalamanang Paksiw na Pakpak ng Manok
+  en: Stuffed Chicken Wing Paksiw
+summary:
+  tl: Pakpak ng manok na inalisan ng buto at pinalamanan ng giniling na manok, niluto na parang paksiw na pata.
+  en: Deboned chicken wings stuffed with ground chicken, braised like paksiw na pata.
+category: ulam
+tags: [chicken, wings, paksiw, stuffed]
+addedOn: "2026-11-25"
+
+ingredients:
+  - title: { tl: Paksiw, en: Braise }
+    items:
+      - amount: 5
+        unit: { tl: piraso, en: piece }
+        item: { tl: pakpak ng manok, en: chicken wings }
+      - amount: 1
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+      - item: { tl: pamintang buo at durog, en: black peppercorns and ground pepper }
+      - item: { tl: pinatuyong bulaklak ng saging, en: dried banana blossoms }
+      - item: star anise
+        note: { tl: kapiraso, en: a small piece }
+      - amount: 2
+        unit: tbsp
+        item: { tl: asukal, en: sugar }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: suka, en: vinegar }
+      - amount: 3
+        unit: tbsp
+        item: { tl: toyo, en: soy sauce }
+      - amount: 1
+        unit: tsp
+        item: patis
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: kaunti, en: a little }
+  - title: { tl: Palaman, en: Filling }
+    items:
+      - amount: 100
+        unit: g
+        item: { tl: giniling na manok, en: ground chicken }
+        note: { tl: mula sa itaas na parte ng pakpak, en: from the upper part of the wings }
+      - item: { tl: bawang, en: garlic }
+        note: { tl: dinikdik, en: crushed }
+      - item: { tl: dahon ng sibuyas, en: green onion }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 1
+        unit: tsp
+        item: { tl: asukal, en: sugar }
+      - item: { tl: toyo at suka, en: soy sauce and vinegar }
+      - item: { tl: paminta, en: pepper }
+
+review:
+  - Step 2 says to debone the upper part, but step 1 sets the upper part aside for lollipops; it probably means the lower part used here. Check with Marissa.
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Hatiin ang pakpak ng manok. Gawing chicken lollipop ang nasa itaas na parte; ang nasa ibabang
+          parte ang gagamitin dito.
+        en: >-
+          Split the chicken wings. Make the upper part into chicken lollipops; the lower part is the
+          one used here.
+      - tl: Alisan ng buto ang pakpak.
+        en: Debone the wing pieces.
+      - tl: Gawin ang palaman. Paghaluin ang lahat ng sangkap nito.
+        en: Make the filling by mixing all its ingredients.
+      - tl: Ipalaman ito sa pakpak na inalisan ng buto.
+        en: Stuff the filling into the deboned wings.
+      - tl: Kung may turbo broiler o oven, lutuin muna ang manok nang 10 minuto.
+        en: If you have a turbo broiler or oven, cook the chicken in it for 10 minutes first.
+      - tl: >-
+          Kapag naluto na, pagsamahin ang mga sangkap ng paksiw at lutuin nang mga 10 minuto hanggang
+          maluto. Katulad ito ng pagluluto ng paksiw na pata.
+        en: >-
+          Once done, combine the braise ingredients with the chicken and cook for about 10 minutes until
+          cooked through, the same way as paksiw na pata.
