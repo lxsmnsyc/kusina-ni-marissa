@@ -1,0 +1,58 @@
+title: Gulaman at Sago
+summary:
+  tl: Malamig na inumin ng gulaman, sago at arnibal na gawa sa pulang asukal.
+  en: A cold drink of agar jelly and tapioca pearls in brown-sugar syrup.
+category: inumin
+tags: [gulaman, sago, samalamig]
+addedOn: "2026-11-25"
+yield: { tl: 4 hanggang 6 na baso, en: 4 to 6 servings }
+
+ingredients:
+  - items:
+      - amount: 8
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig na maiinom, en: drinking water }
+      - amount: 1
+        unit: bar
+        item: { tl: gulaman (agar-agar), en: gulaman (agar-agar) }
+        note: { tl: "hinimay, o 1 tbsp gelatin powder", en: "flaked, or 1 tbsp gelatin powder" }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: maitim na pulang asukal, en: dark brown sugar }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tuyong sago, en: dried tapioca pearls (sago) }
+        note: { tl: "nilaga, nagiging 2 tasa", en: "boiled, makes 2 cups" }
+      - item: { tl: yelo, en: ice cubes }
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Gulaman, en: Jelly }
+    steps:
+      - tl: >-
+          Sa isang kaserola, pakuluan ang 2 tasang tubig. Ilagay ang gulaman at haluin nang tuloy-tuloy
+          sa mahinang apoy hanggang matunaw (kung gelatin powder, haluin hanggang matunaw).
+        en: >-
+          In a saucepan, bring 2 cups of the water to a boil. Add the gulaman flakes and stir constantly
+          over low heat until fully melted (if using gelatin powder, stir until dissolved).
+      - tl: >-
+          Ilipat sa isang tray at palamigin sa labas ng ref. Kapag malamig at buo na, hiwain nang
+          maliliit na kuwadrado.
+        en: >-
+          Pour into a tray and let it cool at room temperature. Once firm, cut into small dice.
+  - title: { tl: Arnibal, en: Syrup }
+    steps:
+      - tl: Sa parehong kaserola, pakuluan ang natitirang tubig. Ilagay ang asukal at haluin sa katamtamang apoy nang 5 minuto. Palamigin.
+        en: In the same saucepan, bring the remaining water to a boil. Add the sugar and stir over medium heat for 5 minutes. Let cool.
+  - title: { tl: Pagbuo, en: Assembly }
+    steps:
+      - tl: >-
+          Ilagay sa mga baso ang nilagang sago at gulaman. Ibuhos ang arnibal at lagyan ng yelo. Puwede
+          ring ilagay lahat sa isang malaking punch bowl na maraming yelo.
+        en: >-
+          Put the cooked sago and jelly in glasses. Pour in the syrup and top with ice. You can also put
+          everything in a punch bowl with lots of ice.
