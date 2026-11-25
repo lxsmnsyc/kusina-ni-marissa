@@ -1,0 +1,61 @@
+title: Macaroni Fruit Salad
+summary:
+  tl: Macaroni, fruit cocktail, keso, nata de coco at kaong sa mayonesa, gatas kondensada at cream.
+  en: Macaroni, fruit cocktail, cheese, nata de coco and kaong in mayonnaise, condensed milk and cream.
+category: panghimagas
+tags: [macaroni, fruit-cocktail, nata-de-coco, no-bake]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 500
+        unit: g
+        item: macaroni
+      - amount: 500
+        unit: ml
+        item: { tl: mayonesa, en: mayonnaise }
+      - amount: 2
+        unit: { tl: lata, en: can }
+        item: { tl: gatas kondensada, en: condensed milk }
+      - amount: 2
+        unit: { tl: lata, en: can }
+        item: all-purpose cream
+      - amount: 1
+        unit: { tl: katamtamang lata, en: medium can }
+        item: Del Monte fruit cocktail
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: cheddar cheese, en: cheddar cheese }
+        note: { tl: "hiniwang pakuwadrado o ginadgad", en: "diced or shredded" }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: pasas, en: raisins }
+        note: { tl: hindi kailangan, en: optional }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: nata de coco
+        note: { tl: "pinatulo, hindi kailangan", en: "drained, optional" }
+      - amount: 1
+        unit: { tl: bote, en: bottle }
+        item: { tl: pulang kaong, en: red kaong (sugar palm fruit) }
+        note: { tl: "pinatulo, hindi kailangan", en: "drained, optional" }
+      - amount: 1
+        unit: { tl: bote, en: bottle }
+        item: { tl: berdeng kaong, en: green kaong (sugar palm fruit) }
+        note: { tl: "pinatulo, hindi kailangan", en: "drained, optional" }
+
+review:
+  - The text uses the "Part 1 / Part 2" layout of filipinostylerecipe.com and is not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Lutuin ang macaroni ayon sa nakasulat sa pakete. Itabi at palamigin nang mga 15 minuto.
+        en: Cook the macaroni according to the package instructions. Set aside and let it cool for about 15 minutes.
+      - tl: Ilipat ang macaroni sa isang malaking mangkok at idagdag ang iba pang sangkap. Haluing mabuti.
+        en: Transfer the macaroni to a large mixing bowl and add the rest of the ingredients. Mix well.
+      - tl: Takpan ang mangkok at ilagay sa refrigerator nang hindi bababa sa isang oras.
+        en: Cover the bowl and refrigerate for at least an hour.
+      - tl: Ihain nang malamig.
+        en: Serve cold.
