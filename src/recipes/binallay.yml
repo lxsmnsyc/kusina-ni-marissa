@@ -1,0 +1,46 @@
+title: Binallay
+summary:
+  tl: Giniling na malagkit na binalot sa dahon ng saging at pinasingawan, inihahain kasama ng latik.
+  en: Ground glutinous rice wrapped in banana leaves and steamed, served with latik.
+category: merienda
+tags: [malagkit, kakanin, steamed]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: { tl: malagkit, en: glutinous rice (malagkit) }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - item: { tl: dahon ng saging, en: banana leaves }
+        note: { tl: "nilinis at hiniwa nang 8×11 pulgada", en: "cleaned and cut into 8×11-inch pieces" }
+      - item: { tl: tali, en: string }
+        note: { tl: "hiniwang dahon ng saging o sinulid", en: "banana-leaf strips or cotton string" }
+      - item: { tl: langis ng niyog, en: coconut oil }
+      - item: latik
+        note: { tl: pang-ulam, en: to serve }
+
+review:
+  - The post used the "Part 1 / Part 2 / Part 3" layout of filipinostylerecipe.com (another post in the same album credits that site), so the text may be copied from there. A web search (2026-11-25) did not find it; the steps were restructured during conversion.
+  - The soaking water and the 1/2 cup water for the batter are not told apart; the 1/2 cup is read as the batter water.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ibabad ang malagkit sa tubig nang hindi bababa sa 3 oras. Patuluin.
+        en: Soak the glutinous rice in water for at least 3 hours. Drain.
+      - tl: Gilingin ang malagkit hanggang maging harina, saka ihalo ang 1/2 tasang tubig.
+        en: Grind the soaked rice into flour, then mix in the 1/2 cup water until well blended.
+      - tl: Idarang sandali sa apoy ang dahon ng saging nang hindi nasusunog. Palamigin at punasan ng malinis na tela.
+        en: Pass the banana leaves over a flame for a few seconds without burning them. Let cool and wipe with a clean cloth.
+      - tl: Pahiran ng langis ng niyog ang dahon, lagyan ng 3 kutsarang timpla at itiklop para mabalot.
+        en: Grease the leaves with coconut oil, add 3 tablespoons of the rice mixture and fold the leaf to wrap it.
+      - tl: Pagdikitin ang dalawang balot sa gilid na nakatiklop at talian.
+        en: Put two wrapped pieces together, folded sides facing, and tie them with string.
+      - tl: Pasingawan nang 1 1/2 oras o hanggang maluto.
+        en: Steam for 1 1/2 hours or until done.
+      - tl: Alisin sa balot at ihain kasama ng latik.
+        en: Unwrap and serve with latik.
