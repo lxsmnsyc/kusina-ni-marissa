@@ -1,0 +1,65 @@
+title: BBQ Chicken Feet
+summary:
+  tl: Paa ng manok na pinirito at niluto sa soda, toyo, banana catsup at sili.
+  en: Fried chicken feet braised in lemon-lime soda, soy sauce, banana ketchup and chilies.
+category: ulam
+tags: [chicken, chicken feet, pulutan]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: kg
+        item: { tl: paa ng manok, en: chicken feet }
+      - amount: 1
+        unit: { tl: bote, en: bottle }
+        item: Mountain Dew (lemon-lime soda)
+      - amount: 1/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 1
+        item: { tl: katamtamang laking sibuyas, en: medium onion }
+      - amount: 1
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+      - amount: 1
+        unit: tsp
+        item: { tl: pulbos na paminta, en: ground pepper }
+      - amount: 2
+        unit: tbsp
+        item: brown sugar
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: banana catsup
+      - amount: 5
+        item: { tl: siling pansigang, en: long green chilies (siling pansigang) }
+      - amount: 2
+        item: siling labuyo
+      - amount: 1 1/2
+        unit: { tl: litro, en: liter }
+        item: { tl: tubig, en: water }
+      - amount: 2
+        unit: tsp
+        item: { tl: mantika, en: cooking oil }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for frying }
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Iprito nang paunti-unti ang paa ng manok hanggang bahagyang pumula.
+        en: Fry the chicken feet in batches until lightly browned.
+      - tl: Paghaluin ang soda, toyo, sibuyas, bawang, paminta at brown sugar.
+        en: Combine the soda, soy sauce, onion, garlic, ground pepper and brown sugar.
+      - tl: Lutuin dito ang paa ng manok, magdagdag ng 1/2 litrong tubig kada kailangan, hanggang lumambot.
+        en: Cook the chicken feet in the mixture, adding 1/2 liter of water at a time as needed, until tender.
+      - tl: Kapag lumapot na ang sarsa, ilagay ang sili at catsup, pakuluin at patayin ang apoy.
+        en: Once the sauce thickens, add the chilies and ketchup, bring to a boil and turn off the heat.
+      - tl: Lagyan ng kaunting mantika sa ibabaw para kumintab (hindi kailangan).
+        en: Drizzle with a little oil to make it shiny (optional).
+      - tl: Ihain kasama ng kanin o bilang pulutan.
+        en: Serve with rice, or enjoy as a beer snack.
