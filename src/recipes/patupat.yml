@@ -1,0 +1,41 @@
+title: Patupat
+summary:
+  tl: Malagkit na niluto sa gata at muscovado, binalot sa dahon ng saging na hugis-apa at pinasingawan.
+  en: Glutinous rice cooked in coconut milk and muscovado, wrapped in banana-leaf cones and steamed.
+category: merienda
+tags: [malagkit, kakanin, gata, steamed]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: kg
+        item: { tl: malagkit, en: glutinous rice (malagkit) }
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: muscovado o molasses brown sugar, en: muscovado or molasses brown sugar }
+      - item: { tl: dahon ng saging, en: banana leaves }
+        note: { tl: "nilinis at hiniwa nang 6×12 pulgada", en: "cleaned and cut into 6×12-inch pieces" }
+      - item: { tl: tali, en: string }
+        note: { tl: "hiniwang dahon ng saging o sinulid", en: "banana-leaf strips or cotton string" }
+
+review:
+  - The post used the "Part 1 / Part 2" layout of filipinostylerecipe.com (another post in the same album credits that site), so the text may be copied from there. A web search (2026-11-25) did not find it; the steps were restructured during conversion.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ibabad ang malagkit sa tubig nang hindi bababa sa 3 oras.
+        en: Soak the glutinous rice in water for at least 3 hours.
+      - tl: Sa isang wok, lutuin ang malagkit sa gata at asukal sa mahinang apoy hanggang maluto. Palamigin at itabi.
+        en: In a wok, cook the rice in the coconut milk and sugar over low heat until done. Let cool and set aside.
+      - tl: Idarang sandali sa apoy ang bawat dahon ng saging nang hindi nasusunog. Palamigin at punasan ng malinis na tela.
+        en: Pass each banana leaf over a flame for a few seconds without burning it. Let cool and wipe with a clean cloth.
+      - tl: Kumuha ng isang tasang nilutong malagkit at ibalot sa dahon ng saging na hugis-apa. Talian para hindi bumuka.
+        en: Scoop a cup of the cooked rice and wrap it in a banana leaf in a cone shape. Tie with string to secure.
+      - tl: Pasingawan nang 50 minuto, patuluin at palamigin bago ihain.
+        en: Steam for 50 minutes, then drain and let cool before serving.
