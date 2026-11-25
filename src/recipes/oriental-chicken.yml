@@ -1,0 +1,55 @@
+title: Oriental Chicken
+summary:
+  tl: Buong manok na ibinabad sa toyo, five spice at star anise, pinakuluan saka pinirito.
+  en: A whole chicken marinated in soy sauce, five-spice and star anise, simmered, then deep-fried.
+category: ulam
+tags: [chicken, fried, five spice]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        item: { tl: buong manok, en: whole chicken }
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 1
+        unit: tsp
+        item: onion powder
+      - amount: 1
+        unit: tsp
+        item: five spice powder
+      - amount: 3
+        unit: tbsp
+        item: brown sugar
+      - amount: 2
+        unit: tbsp
+        item: rice wine
+      - amount: 1
+        item: { tl: luya, en: ginger }
+        note: { tl: kasinlaki ng hinlalaki, en: thumb-sized }
+      - amount: 3
+        item: star anise
+      - amount: 1
+        unit: tsp
+        item: garlic powder
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for frying }
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Paghaluin ang toyo, garlic powder, onion powder, five spice, rice wine, brown sugar, star anise
+          at luya. Ipahid sa buong manok at ilagay sa refrigerator magdamag.
+        en: >-
+          Mix the soy sauce, garlic powder, onion powder, five-spice, rice wine, brown sugar, star anise
+          and ginger. Rub it all over the chicken and refrigerate overnight.
+      - tl: Kinabukasan, magpakulo ng 3 tasang tubig, ilagay ang manok kasama ang marinade at pakuluin nang mahina nang 15 minuto.
+        en: The next day, boil 3 cups of water, add the chicken with the marinade and simmer for 15 minutes.
+      - tl: Iprito nang lubog sa mantika ang manok. Ihain.
+        en: Deep-fry the chicken. Serve.
