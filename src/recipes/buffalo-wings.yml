@@ -1,0 +1,49 @@
+title: Buffalo Wings
+summary:
+  tl: Piniritong pakpak ng manok na binalot sa sarsang mantikilya, hot sauce at suka.
+  en: Fried chicken wings tossed in a butter, hot sauce and vinegar sauce.
+category: ulam
+tags: [chicken, wings, fried, spicy]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: pakpak ng manok, en: chicken wings }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantikilya, en: butter }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: hot sauce
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: puting suka, en: white vinegar }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for frying }
+      - item: { tl: asin, en: salt }
+      - item: { tl: paminta, en: pepper }
+
+review:
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Budburan ng asin at paminta ang manok. Ilagay sa isang tabi.
+        en: Season the chicken with salt and pepper. Set aside.
+      - tl: >-
+          Sa isang malalim na kaldero, magpainit ng mantikang pamprito. Iprito dito ang manok hanggang
+          sa lumutong. Patuluin sa paper towel ang nalutong manok.
+        en: >-
+          Heat the frying oil in a deep pot. Fry the chicken until crisp. Drain the cooked chicken on
+          paper towels.
+      - tl: >-
+          Sa isang sauce pan, tunawin ang mantikilya. Isunod ang hot sauce at suka. Haluing mabuti.
+          Kapag nagsama-sama na ang timpla, ilagay ang manok para mabalutan ng sauce.
+        en: >-
+          In a saucepan, melt the butter. Add the hot sauce and vinegar and mix well. Once the sauce
+          comes together, add the chicken and toss to coat.
+      - tl: Masarap isawsaw sa blue cheese dip.
+        en: Good dipped in blue cheese dip.
