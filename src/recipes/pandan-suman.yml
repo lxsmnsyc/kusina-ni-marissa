@@ -1,0 +1,55 @@
+title: Pandan Suman
+summary:
+  tl: Malagkit na may asukal, pandan at kakang gata, binalot sa dahon ng saging at nilaga.
+  en: Glutinous rice with sugar, pandan and coconut cream, wrapped in banana leaves and boiled.
+category: merienda
+tags: [malagkit, suman, pandan, kakanin]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: { tl: malagkit, en: glutinous rice (malagkit) }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: puting asukal, en: white sugar }
+      - item: { tl: asin, en: salt }
+        note: { tl: kaunti, en: a dash }
+      - amount: 1
+        unit: tsp
+        item: pandan extract
+      - amount: 2
+        unit: tbsp
+        item: { tl: kakang gata, en: coconut cream }
+      - item: { tl: dahon ng saging, en: banana leaves }
+        note: { tl: nilinis at hiniwa nang malaki, en: cleaned and cut into large pieces }
+      - item: { tl: sinulid, en: cotton string }
+
+review:
+  - The post used the "Part 1 / Part 2 / Part 3" layout of filipinostylerecipe.com (another post in the same album credits that site), so the text may be copied from there. A web search (2026-11-25) did not find it; the steps were restructured during conversion.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ibabad ang malagkit sa tubig nang hindi bababa sa 3 oras.
+        en: Soak the glutinous rice in water for at least 3 hours.
+      - tl: Idarang sandali sa apoy ang dahon ng saging nang hindi nasusunog. Palamigin at punasan ng malinis na tela.
+        en: Pass the banana leaves over a flame for a few seconds without burning them. Let cool and wipe with a clean cloth.
+      - tl: Hugasan at banlawan ang malagkit, saka patuluin.
+        en: Wash and rinse the rice, then drain.
+      - tl: Paghaluin sa isang mangkok ang malagkit, asukal, asin, pandan at kakang gata.
+        en: In a bowl, mix the rice, sugar, salt, pandan extract and coconut cream until well combined.
+      - tl: Maglatag ng dalawang dahon, lagyan ng 3-4 na kutsarang timpla at itiklop para mabalot.
+        en: Lay out two banana leaves, add 3-4 tablespoons of the rice mixture and fold the leaf to wrap it.
+      - tl: Pagdikitin ang dalawang balot sa gilid na nakatiklop at talian.
+        en: Put two wrapped pieces together, folded sides facing, and tie them with string.
+      - tl: >-
+          Iayos sa malaking kaldero at lagyan ng tubig hanggang lumubog. Pakuluan sa mahinang apoy nang
+          hindi bababa sa 2 oras o hanggang maluto.
+        en: >-
+          Arrange them in a big pot and add water to cover. Boil over low heat for at least 2 hours or
+          until done.
+      - tl: Alisin sa balot at ihain kasama ng paboritong sawsawan.
+        en: Unwrap and serve with your favorite dip.
