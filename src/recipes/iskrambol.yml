@@ -1,0 +1,52 @@
+title:
+  tl: Iskrambol
+  en: Ice Scramble (Iskrambol)
+summary:
+  tl: Kinayod na yelo na may gatas, asukal at banana essence, kulay-rosas, nilagyan ng chocolate syrup at powdered milk.
+  en: Shaved ice with milk, sugar and banana essence, tinted pink and topped with chocolate syrup and powdered milk.
+category: panghimagas
+tags: [yelo, street food, no-cook]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: katamtamang lata, en: medium can }
+        item: evaporated milk
+      - amount: 1/2
+        unit: tsp
+        item: { tl: banana o vanilla extract, en: banana or vanilla extract }
+        note: { tl: ayon sa gusto, en: adjust to taste }
+      - item: { tl: pulang pangkulay, en: red or pink food coloring }
+        note: { tl: ilang patak, en: a few drops }
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: kinayod na yelo, en: shaved ice }
+      - amount: 3
+        unit: tbsp
+        item: powdered milk
+      - item: chocolate syrup
+      - item: marshmallows
+        note: { tl: hindi kailangan, en: optional }
+      - amount: 1/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: puting asukal, en: white sugar }
+
+review:
+  - The text reads like a how-to article ("Recipe for Making the Traditional Filipino Ice Scramble or Iskrambol"), so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - The steps never use the food coloring; it presumably goes in with the milk.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Paghaluin sa mangkok ang evaporated milk, extract at asukal. Haluing mabuti.
+        en: In a bowl, mix the evaporated milk, extract and sugar thoroughly.
+      - tl: Ilagay ang kinayod na yelo at haluing mabuti muli. Puwedeng gumamit ng blender.
+        en: Add the shaved ice and mix thoroughly again. You can use a blender for this.
+      - tl: Ibuhos sa maliliit na plastic cup.
+        en: Pour into small plastic cups.
+      - tl: Lagyan sa ibabaw ng chocolate syrup, powdered milk at/o marshmallows.
+        en: Top with chocolate syrup, powdered milk and/or marshmallows.
+      - tl: Lagyan ng straw o kutsarita at ihain agad.
+        en: Add straws or teaspoons and serve immediately.
