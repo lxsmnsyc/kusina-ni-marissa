@@ -1,0 +1,59 @@
+title: Chicken Curry
+summary:
+  tl: Hinimay na nilagang manok sa gata, luya at curry powder, may gisantes.
+  en: Shredded boiled chicken in coconut milk with ginger and curry powder, with green peas.
+category: ulam
+tags: [chicken, curry, gata, peas]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        item: { tl: katamtamang laking manok, en: medium chicken }
+        note: { tl: nilaga at hinimay, en: boiled and shredded }
+      - amount: 1
+        item: { tl: sibuyas, en: onion }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+        note: { tl: dinikdik, en: crushed }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: { tl: gisantes, en: green peas }
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: mantikilya, en: butter }
+      - amount: 1
+        item: { tl: niyog, en: coconut }
+        note: { tl: kinayod, en: grated }
+      - item: { tl: asin at paminta, en: salt and pepper }
+      - amount: 1
+        unit: { tl: piraso, en: piece }
+        item: { tl: luya, en: ginger }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: curry powder
+
+review:
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Pigain ang niyog para makakuha ng isang tasang gata. Itabi sandali.
+        en: Squeeze the grated coconut to get one cup of coconut milk. Set aside.
+      - tl: >-
+          Samantala, tunawin sa kawali ang mantikilya. Papulahin ang bawang at ihalo ang sibuyas.
+          Isama rin ang katas ng luya at ang hinimay na nilagang manok.
+        en: >-
+          Meanwhile, melt the butter in a pan. Brown the garlic and add the onion. Add the ginger
+          juice and the shredded boiled chicken.
+      - tl: >-
+          Budburan ng curry powder at ipagpatuloy ang pagluluto sa katamtamang init. Timplahan ng asin
+          at paminta. Lutuin nang mga limang minuto pa.
+        en: >-
+          Sprinkle with the curry powder and keep cooking over medium heat. Season with salt and
+          pepper. Cook for about five minutes more.
+      - tl: Ihalo ang gata. Hanguin sa apoy. Isama ang gisantes at ihain kasabay ng mainit na kanin.
+        en: Stir in the coconut milk. Take off the heat. Add the peas and serve with hot rice.
