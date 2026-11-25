@@ -1,0 +1,54 @@
+title: Peanut Kisses
+summary:
+  tl: Peanut butter cookies na may chocolate kiss sa gitna.
+  en: Peanut butter cookies with a chocolate kiss pressed into the middle.
+category: merienda
+tags: [cookies, peanut butter, baked]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 2 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: harina, en: flour }
+        note: { tl: sinala, en: sifted }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: brown sugar
+      - amount: 2
+        unit: tsp
+        item: baking soda
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: peanut butter
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: shortening
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 2
+        item: { tl: itlog, en: egg }
+      - amount: 1/2
+        unit: tsp
+        item: { tl: asin, en: salt }
+      - item: { tl: chocolate kisses, en: chocolate kisses }
+
+review:
+  - The text is in an old recipe-database format ("2 1/4 c Flour; sifted", "Bake 10-12 min. at 350*"), so it is probably copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - The steps use vanilla and chocolate kisses, but neither is in the ingredient list; the kisses were added to the list.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Paghaluin ang shortening, asukal at itlog. Ilagay ang vanilla at ihalo ang peanut butter.
+        en: Cream together the shortening, sugar and eggs. Add vanilla and stir in the peanut butter.
+      - tl: Salain ang mga tuyong sangkap at ihalo sa creamed mixture.
+        en: Sift the dry ingredients and stir them into the creamed mixture.
+      - tl: Bilugin nang tig-1 kutsarita at ilagay sa cookie sheet na walang mantika.
+        en: Shape into balls of about 1 tsp each and put them on an ungreased sheet.
+      - tl: Idiin ang chocolate kiss sa gitna para bumalot ang masa sa gilid nito.
+        en: Press a kiss into the center so the dough forms up around its edge.
+      - tl: I-bake nang 10-12 minuto sa 350°F.
+        en: Bake for 10-12 minutes at 350°F.
