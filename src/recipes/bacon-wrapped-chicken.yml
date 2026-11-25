@@ -1,0 +1,55 @@
+title: Bacon Wrapped Chicken
+summary:
+  tl: Drumstick ng manok na tinimplahan ng herbs, binalot sa bacon at niluto sa turbo broiler.
+  en: Herb-seasoned chicken drumsticks wrapped in bacon and cooked in a turbo broiler.
+category: ulam
+tags: [chicken, bacon, turbo broiler]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 8
+        item: { tl: drumstick ng manok, en: chicken drumsticks }
+      - amount: 1
+        unit: tsp
+        item: dried tarragon
+      - amount: 1
+        unit: tsp
+        item: dried thyme
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: pantimpla, en: to season }
+      - amount: 1
+        unit: tbsp
+        item: dried rosemary
+        note: { tl: hinati, en: divided }
+      - amount: 8-16
+        unit: { tl: piraso, en: piece }
+        item: { tl: honey-cured bacon, en: honey-cured bacon strips }
+      - item: { tl: salad greens at steamed broccoli, en: salad greens and steamed broccoli }
+        note: { tl: "pang-ulam, hindi kailangan", en: "to serve, optional" }
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Timplahan ang drumstick ng tarragon, thyme, asin, paminta at 1 1/2 tsp rosemary.
+        en: Season the drumsticks with the tarragon, thyme, salt, pepper and 1 1/2 tsp rosemary.
+      - tl: Balutin ng bacon ang bawat drumstick. Isara gamit ang toothpick.
+        en: Wrap bacon strips around each drumstick. Secure with toothpicks.
+      - tl: >-
+          Iayos ang drumstick sa baking rack at budburan ng natitirang rosemary. Lutuin sa turbo
+          broiler sa 350°F nang 30 minuto o hanggang maluto. Alisin ang toothpick. Ihain kasama ng salad
+          greens at broccoli kung gusto.
+        en: >-
+          Arrange the drumsticks on a baking rack and sprinkle the remaining rosemary all over. Cook in
+          a turbo broiler at 350°F for 30 minutes or until cooked through. Remove the toothpicks. Serve
+          with salad greens and broccoli on the side, if desired.
+      - tl: >-
+          Tip: Para may asim, ibabad ang drumstick sa katas ng lemon kasama ng herbs. Ipunin ang
+          tumulong katas at gawing mushroom gravy.
+        en: >-
+          Tip: For a tangy kick, marinate the drumsticks in lemon juice with the herbs. Collect the
+          drippings and make a mushroom gravy to serve with the chicken.
