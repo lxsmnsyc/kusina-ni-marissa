@@ -1,0 +1,63 @@
+title:
+  tl: Matamis na Macaroni Salad
+  en: Sweet Macaroni Salad
+summary:
+  tl: Macaroni na may pinya, nata de coco, pasas, karot, kintsay at keso sa cream, gatas kondensada at mayonesa.
+  en: Macaroni with pineapple, nata de coco, raisins, carrot, celery and cheese in cream, condensed milk and mayonnaise.
+category: panghimagas
+tags: [macaroni, pinya, nata-de-coco, no-bake]
+addedOn: "2026-11-25"
+servings: 4
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: elbow macaroni
+      - amount: 1
+        unit: { tl: pakete, en: pack }
+        item: all-purpose cream
+        note: 250 g
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: gatas kondensada, en: condensed milk }
+        note: { tl: o ayon sa panlasa, en: or to taste }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: mayonesa, en: mayonnaise }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: de-latang pineapple tidbits, en: canned pineapple tidbits }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: nata de coco
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: pasas, en: raisins }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: karot, en: carrot }
+        note: { tl: ginadgad, en: grated }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: kintsay, en: celery }
+        note: { tl: ginadgad, en: grated }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: keso, en: cheese }
+        note: { tl: "ginadgad, o ayon sa gusto", en: "grated, or as desired" }
+
+review:
+  - No photo was used. The post credits its photo to tastyislandhawaii.com, so ask Marissa for her own.
+  - The post says this recipe is different from her chicken macaroni salad.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Lutuin ang elbow macaroni ayon sa nakasulat sa pakete. Banlawan ng tubig at palamigin.
+        en: Cook the elbow macaroni as directed on the package. Rinse with water and let cool.
+      - tl: Kapag malamig na ang macaroni, idagdag ang iba pang sangkap at haluing mabuti.
+        en: Once the macaroni has cooled down, add the other ingredients and mix well.
+      - tl: Ilagay sa refrigerator bago ihain.
+        en: Keep refrigerated before serving.
