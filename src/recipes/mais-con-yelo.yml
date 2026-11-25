@@ -1,0 +1,49 @@
+title: Mais con Yelo
+summary:
+  tl: Dinurog na yelo na may cream-style corn, gatas, cornflakes at vanilla ice cream.
+  en: Crushed ice with cream-style corn, milk, cornflakes and vanilla ice cream.
+category: panghimagas
+tags: [corn, yelo, ice cream, no-cook]
+addedOn: "2026-11-25"
+servings: 2
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: gatas kondensada, en: condensed milk }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: sariwang gatas, en: fresh milk }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: dinurog na yelo, en: crushed ice }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: cream-style corn
+      - item: cornflakes
+        note: { tl: pang-ibabaw, en: for topping }
+      - item: vanilla ice cream
+        note: { tl: 1 scoop bawat baso, en: 1 scoop per glass }
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Paghaluin sa isang mangkok ang gatas kondensada at sariwang gatas.
+        en: Mix the condensed milk and fresh milk in a bowl.
+      - tl: >-
+          Maghanda ng dalawang baso. Lagyan ng 2 tbsp cream-style corn ang ilalim ng bawat isa at
+          patungan ng 1 tasang dinurog na yelo.
+        en: >-
+          Prepare two glasses. Put 2 tbsp cream-style corn at the bottom of each and top with 1 cup
+          crushed ice.
+      - tl: >-
+          Hatiin ang natitirang corn sa ibabaw ng yelo at budburan ng cornflakes. Ibuhos ang kalahati ng
+          gatas sa bawat baso. Lagyan ng isang scoop ng vanilla ice cream. Ihain agad.
+        en: >-
+          Divide the remaining corn over the ice and sprinkle with cornflakes. Pour half the milk mixture
+          into each glass. Top with a scoop of vanilla ice cream. Serve immediately.
