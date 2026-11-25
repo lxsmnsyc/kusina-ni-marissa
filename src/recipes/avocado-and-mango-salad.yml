@@ -1,0 +1,49 @@
+title:
+  tl: Ensaladang Abokado at Mangga
+  en: Avocado and Mango Salad
+summary:
+  tl: Hinog na mangga, abokado at singkamas na may katas ng dayap at dalandan, olive oil at wansoy.
+  en: Ripe mango, avocado and jicama with lime and tangerine juice, olive oil and cilantro.
+category: merienda
+tags: [mangga, abokado, singkamas, salad, no-cook]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 2
+        item: { tl: hinog na mangga, en: ripe mango }
+        note: { tl: "binalatan, inalisan ng buto at hiniwa", en: "peeled, pitted and chopped" }
+      - amount: 1
+        item: { tl: malaking abokado, en: large avocado }
+        note: { tl: "binalatan, inalisan ng buto at hiniwa", en: "peeled, pitted and chopped" }
+      - amount: 1
+        item: { tl: katamtamang laking singkamas, en: medium jicama (singkamas) }
+        note: { tl: binalatan at hiniwa, en: peeled and chopped }
+      - amount: 1
+        unit: tbsp
+        item: { tl: katas ng dayap, en: lime juice }
+      - amount: 1
+        unit: tbsp
+        item: { tl: katas ng dalandan, en: tangerine juice }
+      - amount: 2
+        unit: tsp
+        item: olive oil
+      - amount: 1
+        unit: tbsp
+        item: { tl: dahon ng wansoy, en: cilantro leaves }
+
+review:
+  - No photo was sent with this recipe.
+  - The post lists only the ingredients. The steps were written during conversion, with the user's approval; check them with Marissa.
+  - The post says "Turnip (singkamas), pitted". Singkamas is jicama and has no pit, so the English says "jicama (singkamas)" (as in lumpiang-shanghai.yml) and the note says "peeled".
+  - The Tagalog translation was written during conversion.
+  - There is no salad category; it is filed under merienda.
+
+steps:
+  - steps:
+      - tl: Paghaluin ang katas ng dayap, katas ng dalandan at olive oil.
+        en: Mix the lime juice, tangerine juice and olive oil.
+      - tl: Ibuhos sa mangga, abokado at singkamas at dahan-dahang haluin.
+        en: Pour it over the mango, avocado and jicama and toss gently.
+      - tl: Budburan ng wansoy sa ibabaw. Ihain agad bago umitim ang abokado.
+        en: Sprinkle the cilantro on top. Serve right away, before the avocado darkens.
