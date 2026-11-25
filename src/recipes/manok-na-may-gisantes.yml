@@ -1,0 +1,66 @@
+title:
+  tl: Manok na may Gisantes
+  en: Chicken with Green Peas
+summary:
+  tl: Manok na ginisa sa bawang, sibuyas at kamatis, tinimplahan ng toyo at may gisantes.
+  en: Chicken sautéed with garlic, onion and tomatoes, seasoned with soy sauce, with green peas.
+category: ulam
+tags: [chicken, peas, tomato]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        item: { tl: katamtamang laking manok, en: medium chicken }
+      - amount: 1
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+        note: { tl: dinikdik, en: crushed }
+      - amount: 2
+        item: { tl: sibuyas, en: onion }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 6
+        item: { tl: kamatis, en: tomato }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        unit: { tl: maliit na lata, en: small can }
+        item: { tl: gisantes, en: green peas }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: cooking oil }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1/8
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: paminta, en: pepper }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+
+review:
+  - The steps say twice to simmer until the chicken is tender, and add the water only after that. Check the order with Marissa.
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Linisin ang manok. Hiwain sa walong piraso at hugasang mabuti.
+        en: Clean the chicken. Cut it into eight pieces and wash well.
+      - tl: >-
+          Igisa ang bawang, sibuyas at kamatis. Pakuluin at hinaan ang apoy. Ipagpatuloy ang pagluluto
+          hanggang lumambot ang manok.
+        en: >-
+          Sauté the garlic, onion and tomatoes. Bring to a boil, then lower the heat. Keep cooking until
+          the chicken is tender.
+      - tl: >-
+          Timplahan ng asin at toyo. Pakuluin at hinaan ang apoy hanggang lumambot ang manok. Salinan
+          ng tubig.
+        en: >-
+          Season with salt and soy sauce. Bring to a boil and simmer over low heat until the chicken is
+          tender. Add the water.
+      - tl: Pagkulo, ihalo ang gisantes. Lutuin nang sampung minuto. Timplahan ng paminta at ihain.
+        en: When it boils, add the peas. Cook for ten minutes. Season with pepper and serve.
