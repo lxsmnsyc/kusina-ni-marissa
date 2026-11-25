@@ -1,0 +1,61 @@
+title: Isaw
+summary:
+  tl: Bituka ng baboy na pinakuluan sa suka at pampalasa, tinuhog at inihaw habang pinapahiran ng catsup at toyo.
+  en: Pork intestines simmered in vinegar and spices, skewered and grilled with a ketchup and soy sauce baste.
+category: merienda
+tags: [pork, isaw, street food, grilled]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: lb
+        item: { tl: malaking bituka ng baboy, en: pork large intestine }
+        note: { tl: nilinis nang mabuti, en: well cleaned }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: suka, en: vinegar }
+      - amount: 2
+        unit: tbsp
+        item: { tl: pamintang buo, en: whole peppercorns }
+      - amount: 2
+        unit: tbsp
+        item: { tl: asin, en: salt }
+      - amount: 4-6
+        item: { tl: tuyong dahon ng laurel, en: dried bay leaves }
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+  - title: { tl: Pamahid, en: Basting sauce }
+    items:
+      - item: { tl: mantika, en: cooking oil }
+      - item: banana catsup
+      - item: { tl: toyo, en: soy sauce }
+  - title: { tl: Sawsawan, en: Dip }
+    items:
+      - item: { tl: suka at sili, en: vinegar and chili }
+
+review:
+  - The wording ("Put-in") is Panlasang Pinoy's, so the text may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No amounts are given for the basting sauce.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Pakuluan ang tubig sa isang kaldero.
+        en: Bring the water to a boil in a pot.
+      - tl: Ilagay ang asin, pamintang buo at dahon ng laurel.
+        en: Add the salt, peppercorns and bay leaves.
+      - tl: Ilagay ang bituka at pakuluin nang ilang minuto.
+        en: Add the intestines and simmer for a few minutes.
+      - tl: Ilagay ang suka at pakuluin hanggang lumambot ang bituka, mga 30 minuto. Palamigin.
+        en: Add the vinegar and simmer until the intestines are tender, about 30 minutes. Let cool.
+      - tl: Hiwain ang bituka nang pahalang, mga 1 pulgada ang haba.
+        en: Cut the intestines crosswise into about 1-inch lengths.
+      - tl: Ituhog sa stick, 3 hanggang 4 na piraso bawat isa.
+        en: Thread onto skewers, 3 to 4 pieces each.
+      - tl: Ihawin habang pinapahiran ng pinaghalong mantika, banana catsup at toyo.
+        en: Grill while basting with a mix of cooking oil, banana ketchup and soy sauce.
+      - tl: Ihain kasama ng suka at sili.
+        en: Serve with a vinegar and chili dip.
