@@ -1,0 +1,36 @@
+title: Yummy Strawberry Shake
+summary:
+  tl: Shake ng sariwang strawberry, strawberry ice cream, gatas at yelo.
+  en: A shake of fresh strawberries, strawberry ice cream, milk and ice.
+category: inumin
+tags: [strawberry, shake, ice cream, blender]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: strawberries
+        note: { tl: tinanggalan ng tangkay, en: hulled }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: yelo, en: ice cubes }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: gatas, en: milk }
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: strawberry ice cream
+      - amount: 2
+        unit: tsp
+        item: { tl: puting asukal, en: white sugar }
+
+review:
+  - The text is laid out like an Allrecipes page and is not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ilagay sa blender ang strawberry, yelo, gatas, ice cream at asukal. I-blend hanggang makinis.
+        en: Combine the strawberries, ice, milk, ice cream and sugar in a blender. Blend until smooth.
