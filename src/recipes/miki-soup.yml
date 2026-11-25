@@ -1,0 +1,72 @@
+title: Miki Soup
+summary:
+  tl: Miki sa sabaw ng hipon na may hipon, karot, repolyo at itlog ng pugo.
+  en: Miki noodles in shrimp stock with shrimp, carrot, cabbage and quail eggs.
+category: kanin-at-pansit
+tags: [noodles, miki, shrimp, soup]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 250
+        unit: g
+        item: miki noodles
+      - amount: 12
+        item: { tl: itlog ng pugo, en: quail eggs }
+        note: { tl: "nilaga at binalatan", en: "hard-boiled and peeled" }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: hipon, en: shrimp }
+        note: { tl: binalatan, en: peeled }
+      - amount: 1
+        item: { tl: katamtamang laking karot, en: medium carrot }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        item: { tl: maliit na repolyo, en: small cabbage }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        item: { tl: pulang bell pepper, en: red bell pepper }
+        note: { tl: hiniwang pahaba, en: sliced lengthwise }
+      - amount: 1
+        unit: tsp
+        item: sesame oil
+      - amount: 2
+        unit: tbsp
+        item: { tl: mantika, en: cooking oil }
+        note: { tl: panggisa, en: for sautéing }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: iba't ibang herbs at pampalasa, en: assorted herbs and spices }
+      - amount: 5
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - The steps use garlic and onion, but neither is in the ingredient list.
+  - The post says "1 red pepper"; it is recorded as red bell pepper. It may mean a red chili.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Balatan ang hipon at itabi. Itabi rin ang balat at ulo at gawing sabaw ng hipon: pakuluan
+          sa 5 tasang tubig nang 10 minuto. Salain at itabi.
+        en: >-
+          Peel the shrimp and set aside. Keep the shells and heads and make a shrimp stock by boiling
+          them in 5 cups of water for 10 minutes. Strain and set aside.
+      - tl: Magpainit ng mantika sa kawali at igisa ang bawang, bell pepper at sibuyas hanggang lumambot ang sibuyas.
+        en: In a pan, heat the cooking oil and sauté the garlic, red pepper and onion until translucent.
+      - tl: >-
+          Ilagay ang karot at igisa nang 5 minuto. Ibuhos ang sabaw ng hipon at pakuluan. Ilagay ang
+          miki at lutuin nang 5 minuto.
+        en: >-
+          Add the carrots and stir-fry for 5 minutes. Add the shrimp stock and bring to a boil. Add
+          the miki noodles and cook for 5 minutes.
+      - tl: >-
+          Ilagay ang hipon at repolyo at lutuin pa nang 3 minuto. Ilagay ang sesame oil. Timplahan ng
+          asin at paminta. Ilagay ang itlog ng pugo at ihain agad.
+        en: >-
+          Add the shrimp and cabbage and cook for another 3 minutes. Add the sesame oil. Season with
+          salt and pepper. Add the quail eggs and serve immediately.
