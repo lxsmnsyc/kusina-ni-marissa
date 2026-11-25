@@ -1,0 +1,63 @@
+title: Inubarang Manok sa Gata
+summary:
+  tl: Manok na nilaga sa gata, bawang at luya, pinirito, saka niluto sa sarsa na may sili at turmeric.
+  en: Chicken simmered in coconut milk with garlic and ginger, browned, then finished in the sauce with chilies and turmeric.
+category: ulam
+tags: [chicken, gata, turmeric]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: kg
+        item: { tl: manok, en: chicken }
+        note: { tl: hiniwa nang pang-ulam, en: cut into serving pieces }
+      - amount: 5
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: minced }
+      - amount: 1
+        unit: tsp
+        item: { tl: luya, en: ginger }
+        note: { tl: ginadgad, en: grated }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - amount: 4
+        item: { tl: siling haba (berde at pula), en: long green and red chilies (siling haba) }
+      - amount: 2
+        unit: tbsp
+        item: { tl: mantika, en: cooking oil }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: turmeric powder
+        note: { tl: kaunti, en: a dash }
+      - item: { tl: parsley, en: parsley }
+        note: { tl: "tinadtad nang pino, pampalamuti", en: "finely chopped, to garnish" }
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was used. The post credits its photo to thebaltik.wordpress.com.
+  - The post ends with health claims about turmeric, ginger, garlic and parsley; they were left out.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Ilagay sa kaldero ang manok, gata, bawang, luya, paminta at asin at pakuluan. Pakuluin nang
+          mahina nang 30 minuto sa katamtamang apoy, nakatakip. Patuluin at itabi ang sarsa.
+        en: >-
+          Put the chicken, coconut milk, garlic, ginger, pepper and salt in a pot and bring to a boil.
+          Simmer for 30 minutes over medium heat, covered. Drain and set the sauce aside.
+      - tl: Magpainit ng mantika sa kawali at igisa ang manok hanggang mag-golden brown. Alisin ang mantika.
+        en: Heat the oil in a pan and sauté the chicken until golden brown. Pour off the oil.
+      - tl: >-
+          Ibuhos ang sarsa at pakuluin nang mahina nang 5 minuto, walang takip, para lumapot. Ilagay ang
+          sili at pakuluin pa nang 3 minuto habang hinahalo.
+        en: >-
+          Add the sauce and simmer for 5 minutes, uncovered, to reduce. Add the chilies and simmer for 3
+          minutes more, stirring constantly.
+      - tl: Ilagay ang turmeric at dagdagan ng asin at paminta kung kailangan.
+        en: Add the turmeric, and more salt and pepper if needed.
+      - tl: Ilipat sa bandehado at budburan ng parsley. Pang-apat na tao.
+        en: Transfer to a serving platter and garnish with parsley. Serves 4.
