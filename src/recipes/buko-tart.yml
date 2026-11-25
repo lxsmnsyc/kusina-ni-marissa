@@ -1,0 +1,76 @@
+title: Buko Tart
+summary:
+  tl: Maliliit na tart na may palamang buko sa matamis at malapot na gatas.
+  en: Small tarts filled with young coconut in a thick, sweet milk filling.
+category: merienda
+tags: [buko, tart, pasalubong, baked]
+addedOn: "2026-11-25"
+
+ingredients:
+  - title: { tl: Palaman, en: Filling }
+    items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: kinayod na buko, en: shredded young coconut meat }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: sabaw ng buko, en: coconut water }
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: puting asukal, en: white sugar }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: evaporated milk
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: cornstarch
+  - title: { tl: Crust, en: Crust }
+    items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: all-purpose flour
+        note: { tl: sinala, en: sifted }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: unsalted na mantikilya, en: unsalted butter }
+      - amount: 1
+        unit: tsp
+        item: { tl: asin, en: salt }
+      - amount: 3-4
+        unit: tbsp
+        item: { tl: napakalamig na tubig, en: ice-cold water }
+      - item: { tl: itlog na hinaluan ng tubig, en: egg beaten with water }
+        note: { tl: "pampakintab, hindi kailangan", en: "for glazing, optional" }
+
+review:
+  - The post used the "Part 1 / Part 2 / Part 3" layout of filipinostylerecipe.com (another post in the same album credits that site), so the text may be copied from there. A web search (2026-11-25) did not find it; the steps were restructured during conversion.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Palaman, en: Filling }
+    steps:
+      - tl: Sa isang malalim na kawali, pagsamahin ang mga sangkap ng palaman. Lutuin sa mahinang apoy habang hinahalo hanggang lumapot. Itabi.
+        en: In a deep pan, combine the filling ingredients. Cook over low heat, stirring, until thick. Set aside.
+  - title: { tl: Crust, en: Crust }
+    steps:
+      - tl: Paghaluin ang harina at asin sa isang mangkok.
+        en: Mix the flour and salt in a bowl.
+      - tl: Ilagay ang mantikilya at haluing mabuti. Unti-unting ibuhos ang malamig na tubig at haluin hanggang maghalo.
+        en: Add the butter and mix thoroughly. Gradually pour in the cold water and mix until well blended.
+      - tl: Bilugin ang masa at ilagay sa ref nang 30 minuto.
+        en: Gather the dough into a ball and refrigerate for 30 minutes.
+      - tl: Ilagay ang masa sa wax paper at palaparin gamit ang rolling pin hanggang 1/8 pulgada ang kapal.
+        en: Place the dough on wax paper and roll it out 1/8 inch thick.
+  - title: { tl: Pagbuo at pag-bake, en: Assembly and baking }
+    steps:
+      - tl: Gumupit ng pabilog sa masa at idiin sa muffin pan.
+        en: Cut out circles of dough and press them into a muffin pan.
+      - tl: Tusukin ng tinidor ang masa at lagyan ng palamang buko.
+        en: Prick the dough with a fork and fill with the coconut filling.
+      - tl: Takpan ng isa pang pabilog na masa, isara ang gilid at tusukin ng tinidor.
+        en: Cover with another circle of dough, seal the edges and prick with a fork.
+      - tl: Kung gusto, pahiran ng itlog na may tubig para kumintab at pumula.
+        en: If you like, brush the tops with egg and water for a glossy brown crust.
+      - tl: I-bake sa preheated na oven sa 400°F nang 40-50 minuto o hanggang mag-golden brown.
+        en: Bake in a preheated 400°F oven for 40-50 minutes or until golden brown.
