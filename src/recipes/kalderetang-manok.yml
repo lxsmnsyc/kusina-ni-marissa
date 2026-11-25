@@ -1,0 +1,58 @@
+title:
+  tl: Kalderetang Manok
+  en: Chicken Kaldereta
+summary:
+  tl: Manok na nilaga sa sabaw, liver spread at tomato sauce, pinalapot ng biskotso.
+  en: Chicken simmered in broth with liver spread and tomato sauce, thickened with bread crumbs.
+category: ulam
+tags: [chicken, kaldereta, liver spread, tomato]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: manok, en: chicken }
+        note: { tl: hiniwa nang katamtamang laki, en: cut into medium pieces }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: liver spread
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: bawang, en: garlic }
+        note: { tl: pinitpit, en: crushed }
+      - amount: 1
+        item: { tl: katamtamang laking sibuyas, en: medium onion }
+        note: { tl: hiniwa-hiwa, en: sliced }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: corn oil
+      - amount: 1
+        item: { tl: siling pula, en: red bell pepper }
+        note: { tl: hiniwa-hiwa, en: sliced }
+      - amount: 1
+        unit: { tl: maliit na lata, en: small can }
+        item: tomato sauce
+      - amount: 2
+        item: chicken bouillon cube
+        note: { tl: tinunaw sa 2 tasang mainit na tubig, en: dissolved in 2 cups hot water }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: biskotso, en: bread crumbs (biskotso) }
+
+review:
+  - The post holds two recipes. The first, an English Chicken Caldereta in the "Part 1 / Part 2" layout of filipinostylerecipe.com, was left out; this is the second, Tagalog one.
+  - '"Siling pula" is recorded as red bell pepper; it may mean a red chili.'
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Bahagyang prituhin ang manok.
+        en: Lightly fry the chicken.
+      - tl: Igisa ang bawang at sibuyas. Ibuhos ang sabaw ng bouillon. Hayaang kumulo hanggang lumambot ang manok.
+        en: Sauté the garlic and onion. Pour in the bouillon broth. Simmer until the chicken is tender.
+      - tl: Idagdag ang liver spread at tomato sauce. Isunod ang siling pula.
+        en: Add the liver spread and tomato sauce, then the red pepper.
+      - tl: Kapag luto na ang lahat ng sangkap, lagyan ng biskotso at timplahan ayon sa panlasa. Ihain habang mainit.
+        en: When everything is cooked, add the bread crumbs and season to taste. Serve hot.
