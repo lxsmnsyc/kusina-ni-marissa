@@ -1,0 +1,53 @@
+title: Special Mango Ice Candy
+summary:
+  tl: Ice candy na gawa sa hinog na mangga, gatas kondensada at cream, pinalapot ng cornstarch.
+  en: Ice candy of ripe mango, condensed milk and cream, thickened with cornstarch.
+category: merienda
+tags: [mangga, ice candy, frozen]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: kg
+        item: { tl: hinog na mangga, en: ripe mangoes }
+        note: { tl: hiniwang maliliit, en: cut into small pieces }
+      - amount: 1
+        unit: { tl: katamtamang lata, en: medium can }
+        item: { tl: gatas kondensada, en: condensed milk }
+        note: { tl: mga 250 ml, en: about 250 ml }
+      - amount: 1
+        unit: { tl: pakete, en: pack }
+        item: Nestlé cream
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: cornstarch
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - item: { tl: plastic ng ice candy, en: ice candy bags }
+
+review:
+  - The album has this recipe twice; both copies were the same.
+  - A web search (2026-11-25) did not find it.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ilagay ang 4 na tasang tubig sa kaserola at ihalo ang cornstarch.
+        en: Put the 4 cups of water in a saucepan and stir in the cornstarch.
+      - tl: Ilagay ang iba pang sangkap at haluing mabuti.
+        en: Add the remaining ingredients and mix well.
+      - tl: Initin sa mahinang apoy habang hinahalo. Huwag pakuluan.
+        en: Heat over low heat while stirring. Do not boil.
+      - tl: >-
+          Pagkalipas ng 10 minuto, hanguin sa apoy at palamigin. Siguruhing malamig na ang timpla, kundi
+          puputok ang plastic.
+        en: >-
+          After 10 minutes, take it off the heat and let it cool. Make sure the mixture is cool, or the
+          plastic bags will burst.
+      - tl: Gumamit ng funnel para madaling mailipat sa plastic ng ice candy. I-freeze.
+        en: Use a funnel to fill the ice candy bags. Freeze.
+      - tl: Gawin sa gabi at handa na ito kinaumagahan.
+        en: Make it at night and it will be ready by morning.
