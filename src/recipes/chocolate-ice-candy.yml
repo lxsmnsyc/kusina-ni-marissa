@@ -1,0 +1,50 @@
+title: Chocolate Ice Candy
+summary:
+  tl: Ice candy na may Milo o Ovaltine at evaporated milk, pinalambot ng cornstarch.
+  en: Ice candy made with Milo or Ovaltine and evaporated milk, kept soft with cornstarch.
+category: merienda
+tags: [chocolate, ice candy, frozen]
+addedOn: "2026-11-25"
+yield: { tl: 12 piraso, en: 12 pieces }
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: evaporated milk
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+        note: { tl: may tinunaw na 1 tbsp cornstarch, en: with 1 tbsp cornstarch dissolved in it }
+      - amount: 2
+        unit: tbsp
+        item: Milo o Ovaltine
+      - item: { tl: plastic ng ice candy, en: ice candy bags }
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Pakuluan ang 1 tasang tubig. Ilagay ang tubig na may cornstarch (haluin muna para walang
+          buo-buo) at haluing mabuti hanggang kumulo. Ilagay ang Milo at haluin hanggang matunaw. Ilagay
+          ang asukal at pakuluin nang mahina hanggang matunaw, saka patayin ang apoy.
+        en: >-
+          Boil the 1 cup of water. Add the cornstarch water (stir it first to avoid lumps) and stir well
+          until it boils. Add the Milo and stir until dissolved. Add the sugar and simmer until dissolved,
+          then turn off the heat.
+      - tl: Ilagay ang evaporated milk at palamigin.
+        en: Add the evaporated milk and let cool.
+      - tl: Gumamit ng funnel para ilagay sa plastic, itali at i-freeze hanggang tumigas.
+        en: Use a funnel to fill the bags, tie them and freeze until frozen.
+      - tl: Ihain at i-enjoy.
+        en: Serve and enjoy.
