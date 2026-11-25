@@ -1,0 +1,94 @@
+title: Inipit
+summary:
+  tl: Dalawang patong ng sponge cake na may palamang custard ng patatas at dayap.
+  en: Two layers of sponge cake sandwiching a potato and lime custard filling.
+category: merienda
+tags: [inipit, sponge cake, pasalubong, baked]
+addedOn: "2026-11-25"
+
+ingredients:
+  - title: { tl: Sponge cake, en: Sponge cake }
+    items:
+      - amount: 6
+        item: { tl: itlog, en: egg }
+        note: { tl: pinaghiwalay ang puti at pula, en: separated }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: all-purpose flour
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: tsp
+        item: baking powder
+      - amount: 4
+        unit: tbsp
+        item: { tl: malamig na tubig, en: cold water }
+      - amount: 1/4
+        unit: tsp
+        item: cream of tartar
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+        note: { tl: para sa puti ng itlog, en: for the egg whites }
+  - title: { tl: Palaman, en: Filling }
+    items:
+      - amount: 1/2
+        unit: kg
+        item: { tl: patatas, en: potatoes }
+        note: { tl: nilaga at dinurog, en: boiled and mashed }
+      - amount: 3
+        item: { tl: pula ng itlog, en: egg yolks }
+      - amount: 1
+        unit: tsp
+        item: { tl: ginadgad na balat ng dayap, en: grated dayap (lime) rind }
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: gatas, en: milk }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantikilya, en: butter }
+
+review:
+  - The post stops after the sponge-cake steps. The filling and assembly steps were written during conversion from the listed ingredients and the usual way inipit is made; check them with Marissa.
+  - A web search (2026-11-25) did not find this text.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Sponge cake, en: Sponge cake }
+    steps:
+      - tl: Painitin ang oven sa 325°F. Pahiran ng mantika at lagyan ng sapin ang dalawang parihabang pan (13×9 pulgada).
+        en: Preheat the oven to 325°F. Grease and line two 13×9-inch pans.
+      - tl: Batihin ang pula ng itlog hanggang gumaan. Ilagay ang tubig at 1 tasang asukal at batihin hanggang lumapot.
+        en: Beat the egg yolks until light. Add the water and 1 cup sugar and keep beating until thick.
+      - tl: Salain ang harina at baking powder at ihalo nang dahan-dahan sa pula ng itlog. Itabi.
+        en: Sift the flour and baking powder and fold them into the yolk mixture. Set aside.
+      - tl: >-
+          Sa ibang mangkok, batihin ang puti ng itlog at cream of tartar hanggang mag-soft peaks.
+          Ilagay ang 1/4 tasang asukal at batihin hanggang tumigas pero hindi tuyo. Ihalo nang dahan-dahan
+          ang pula ng itlog.
+        en: >-
+          In another bowl, beat the egg whites and cream of tartar to soft peaks. Add the 1/4 cup sugar
+          and beat until stiff but not dry, then fold in the yolk mixture.
+      - tl: Ibuhos sa mga pan at i-bake hanggang bumalik ang cake kapag bahagyang pinindot.
+        en: Pour into the pans and bake until the cake springs back when lightly touched.
+  - title: { tl: Palaman, en: Filling }
+    steps:
+      - tl: >-
+          Paghaluin sa kaserola ang dinurog na patatas, pula ng itlog, asukal at gatas. Lutuin sa mahinang
+          apoy habang hinahalo hanggang lumapot. Ihalo ang mantikilya at balat ng dayap. Palamigin.
+        en: >-
+          Combine the mashed potatoes, egg yolks, sugar and milk in a saucepan. Cook over low heat,
+          stirring, until thick. Stir in the butter and lime rind. Let cool.
+  - title: { tl: Pagbuo, en: Assembly }
+    steps:
+      - tl: >-
+          Ipahid ang palaman sa isang sponge cake at ipatong ang isa pa. Idiin nang bahagya, saka hiwain
+          nang parihaba at ibalot sa plastic.
+        en: >-
+          Spread the filling over one sponge cake and lay the other on top. Press lightly, then cut into
+          bars and wrap each in plastic.
