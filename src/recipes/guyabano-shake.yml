@@ -1,0 +1,34 @@
+title: Guyabano Shake
+summary:
+  tl: Shake ng guyabano na may gatas, honey at yelo.
+  en: A soursop shake with milk, honey and ice.
+category: inumin
+tags: [guyabano, shake, blender]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: laman ng guyabano, en: soursop (guyabano) flesh }
+      - amount: 3
+        unit: tbsp
+        item: { tl: sariwang gatas, en: fresh milk }
+      - amount: 2
+        unit: tbsp
+        item: honey
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - item: { tl: yelo, en: ice cubes }
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - The post goes on with health claims (for example, that guyabano treats cancer and is stronger than chemotherapy). They are unsupported and were left out.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ilagay lahat ng sangkap sa blender. I-blend nang 2 minuto at ihain sa baso.
+        en: Put all the ingredients in a blender. Blend for 2 minutes and serve in a glass.
