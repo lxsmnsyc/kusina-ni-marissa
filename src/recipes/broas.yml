@@ -1,0 +1,58 @@
+title:
+  tl: Broas
+  en: Broas (Lady Fingers)
+summary:
+  tl: Malambot na ladyfingers na gawa sa binating itlog, asukal at harina.
+  en: Light ladyfingers made from whipped eggs, sugar and flour.
+category: merienda
+tags: [broas, ladyfingers, pasalubong, baked]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - amount: 3
+        item: { tl: itlog, en: egg }
+        note: { tl: "pinaghiwalay ang puti at pula", en: "separated" }
+      - amount: 2
+        unit: tsp
+        item: { tl: asukal, en: sugar }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: confectioner's sugar
+        note: { tl: sinala, en: sifted }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: harina, en: flour }
+        note: { tl: sinala, en: sifted }
+      - amount: 1
+        unit: tsp
+        item: vanilla
+
+review:
+  - The text is polished English and not in Marissa's usual style, so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - The steps do not say when to use the 2 tsp sugar; it is read here as the sugar beaten into the egg whites.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Batihin ang puti ng itlog. Unti-unting ilagay ang asukal hanggang tumigas pero hindi tuyo.
+        en: Beat the egg whites. Gradually add the sugar until stiff but not dry.
+      - tl: Batihin ang pula ng itlog, 1 tasang confectioner's sugar at vanilla hanggang lumapot.
+        en: Beat the egg yolks, 1 cup of the confectioner's sugar and the vanilla until thick.
+      - tl: Ihalo nang dahan-dahan ang pula sa binating puti.
+        en: Fold the yolk mixture into the egg whites.
+      - tl: Unti-unting ilagay ang harina.
+        en: Gradually add the flour.
+      - tl: >-
+          Sa inihandang cookie sheet, maglagay ng isang kutsarang batter at hugisin na parang daliri.
+          Ulitin hanggang maubos ang batter.
+        en: >-
+          On a prepared cookie sheet, drop a spoonful of batter and shape it like a finger. Repeat until
+          all the batter is used.
+      - tl: >-
+          I-bake sa 350°F nang 15 minuto. Hanguin at palamigin. Budburan ng natitirang confectioner's
+          sugar.
+        en: >-
+          Bake at 350°F for 15 minutes. Remove and let cool. Drizzle with the remaining confectioner's
+          sugar.
