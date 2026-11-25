@@ -1,0 +1,53 @@
+title: Chicharon
+summary:
+  tl: Balat ng baboy na pinakuluan, pinatuyo magdamag at piniritong malutong.
+  en: Pork skin boiled, dried overnight and deep-fried until puffed and crisp.
+category: merienda
+tags: [pork, chicharon, pulutan, fried]
+addedOn: "2026-11-25"
+
+ingredients:
+  - items:
+      - item: { tl: balat ng baboy, en: pork skin }
+        note: { tl: may kaunting taba at laman, en: with a little fat and meat }
+      - item: { tl: tubig, en: water }
+      - item: { tl: bawang, en: garlic }
+      - item: { tl: asin, en: salt }
+        note: { tl: "magaspang o kosher, mga 1/2 tsp bawat libra ng baboy", en: "rock or kosher salt, about 1/2 tsp per lb of pork" }
+      - amount: 6
+        item: { tl: pamintang buo, en: peppercorns }
+      - amount: 3
+        item: { tl: dahon ng laurel, en: bay leaves }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for deep-frying }
+  - title: { tl: Sawsawan, en: Dip }
+    items:
+      - item: { tl: sukang niyog o sukang Iloko, en: coconut or sugarcane vinegar }
+        note: { tl: "o suka na may kaunting toyo at sili", en: "or vinegar with a little soy sauce and chili" }
+
+review:
+  - The text reads like a Filipino-American blog ("kosher salt", "Serve with chilled beer - San Miguel or Stella"), so it may be copied. A web search (2026-11-25) did not find it. Check before publishing publicly.
+  - No amounts are given for the pork skin, garlic or water.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ilagay sa makapal na kaldero ang balat ng baboy at mga tuyong sangkap. Lagyan ng tubig hanggang lumubog ang baboy nang mga isang pulgada.
+        en: Put the pork skin and dry ingredients in a heavy pot. Add water until the pork is covered by about an inch.
+      - tl: Pakuluan hanggang lumambot ang balat, mga isang oras.
+        en: Boil until the pork skin is tender, about an hour.
+      - tl: Hanguin at patuluing mabuti.
+        en: Remove the pork and drain very well.
+      - tl: >-
+          Hiwain nang pa-bite size at patuyuin sa hangin, o ilagay sa ref nang walang takip magdamag.
+          Mahalagang tuyo ang balat para hindi tumilamsik ang mantika at para lumobo ito.
+        en: >-
+          Cut into bite-size pieces and let them air-dry, or leave them uncovered in the fridge
+          overnight. The skins must be dry, so the oil splatters less and the skins puff up.
+      - tl: Magpainit ng mantika at iprito nang paunti-unti hanggang mag-light golden brown at lumobo.
+        en: Heat the oil and fry the pork skins in batches until light golden brown and puffed.
+      - tl: Hanguin nang maingat gamit ang salaan o slotted spoon.
+        en: Carefully lift them out with a spider or slotted spoon.
+      - tl: Ihain kasama ng sawsawan at malamig na beer o soft drinks.
+        en: Serve with the dip and a cold beer or soda.
