@@ -1,0 +1,37 @@
+title: Yema Spread
+summary:
+  tl: Palamang yema mula sa condensed milk, pula ng itlog, calamansi at butter.
+  en: A yema spread of condensed milk, egg yolks, calamansi and butter.
+category: sawsawan
+tags: [yema, spread, condensed milk, egg]
+servings: 5
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: condensed milk
+      - amount: 3
+        item: { tl: pula ng itlog, en: egg yolks }
+      - amount: 1
+        item: calamansi
+      - amount: 1/4
+        item: butter
+        note: { tl: walang yunit sa post, en: no unit in the post }
+
+review:
+  - The text is short and casual, but a web search (2026-11-26) did not find it. Most other posts in this album credit a recipe site. Check before publishing publicly.
+  - The butter amount has no unit ("1/4 butter"); it may mean 1/4 bar or 1/4 cup.
+  - The post does not say whether to use the calamansi juice or the whole fruit; juice is likely.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Paghaluin ang lahat ng sangkap maliban sa butter.
+        en: Mix all the ingredients except the butter.
+      - tl: Haluin sa mahinang apoy hanggang lumapot.
+        en: Stir over low heat until it thickens.
+      - tl: Pagkatapos ay idagdag ang butter.
+        en: Then add the butter.
