@@ -1,0 +1,99 @@
+title: Oyster Chowder
+summary:
+  tl: Creamy na sabaw ng talaba na may bacon, leeks, patatas at Vermouth.
+  en: A creamy oyster soup with bacon, leeks, potato and Vermouth.
+category: sabaw
+tags: [oyster, chowder, soup, creamy]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 36
+        item: { tl: katamtamang laking talaba, en: medium size oysters }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: sweet butter, en: sweet butter }
+      - amount: 4
+        unit: { tl: hiwa, en: strip }
+        item: { tl: smoked bacon, en: smoked bacon }
+        note: { tl: maliliit na cubes, en: small dice }
+      - amount: 1
+        item: Spanish onion
+        note: { tl: "binalatan, maliliit na cubes", en: "peeled, small dice" }
+      - amount: 2
+        unit: { tl: tangkay, en: stalk }
+        item: { tl: celery, en: celery }
+        note: { tl: maliliit na cubes, en: small dice }
+      - amount: 2
+        item: { tl: leeks, en: leeks }
+        note: { tl: "puting bahagi lamang, maliliit na cubes", en: "white part only, small dice" }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: unbleached all-purpose flour, en: unbleached all-purpose flour }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: Vermouth
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: oyster liquor, en: oyster liquor }
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: heavy cream, en: heavy cream }
+      - amount: 2
+        item: { tl: katamtamang Idaho potato, en: medium size Idaho potatoes }
+        note: { tl: "binalatan, maliliit na cubes", en: "peeled, small dice" }
+      - item: { tl: sea salt, en: sea salt }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: bagong durog na itim na paminta, en: freshly ground black pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: Tabasco sauce
+        note: { tl: ayon sa panlasa, en: to taste }
+      - amount: 1/4
+        unit: { tl: bungkos, en: bunch }
+        item: { tl: flat leaf parsley, en: flat leaf parsley }
+        note: { tl: magaspang ang hiwa, en: rough chopped }
+
+review:
+  - >-
+    The text reads like a professional chef's cookbook or restaurant recipe (it says "each",
+    "small dice", "liquor" and "Spanish onion") and is not in Marissa's usual style, so it may be
+    copied. It came right after many posts in the same album credited to "Eva's Filipino &
+    International Cooking". A web search (2026-11-26) did not find it. Check before publishing
+    publicly.
+  - >-
+    The "each" after amounts was dropped. "All- purpose" was fixed to "all-purpose". The method
+    numbers were removed since steps are a list. The last step was split in two.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Kayasin ang mga talaba at itabi ang katas (oyster liquor).
+        en: Shuck the oysters and reserve the liquor.
+      - tl: >-
+          Sa katamtamang soup pot sa katamtamang apoy, ilagay ang butter at bacon at igisa hanggang
+          maluto ang bacon nang hindi nangingitim.
+        en: >-
+          In a medium soup pot over medium flame, add the butter and bacon and saute until the bacon
+          is cooked but without color.
+      - tl: >-
+          Idagdag ang sibuyas, celery at leeks, at dahan-dahang igisa nang hindi nangingitim hanggang
+          lumambot ang mga gulay.
+        en: >-
+          Add the onions, celery and leeks, and saute gently without color until the vegetables are
+          soft.
+      - tl: Idagdag ang harina at lutuin nang 2 minuto.
+        en: Add the flour and cook for 2 minutes.
+      - tl: Idagdag ang Vermouth, pakuluan at lutuin nang 1 minuto.
+        en: Add the Vermouth, bring to a boil and cook for 1 minute.
+      - tl: Idagdag ang itinabing oyster liquor, pakuluan at hinaan nang 5 minuto.
+        en: Add the reserved oyster liquor, bring to a boil and simmer for 5 minutes.
+      - tl: >-
+          Idagdag ang heavy cream at patatas, pakuluan at hinaan hanggang lumambot ang patatas.
+        en: Add the heavy cream and potatoes, bring to a boil and simmer until the potatoes are tender.
+      - tl: Idagdag ang mga kinayas na talaba at alisin sa apoy.
+        en: Add the shucked oysters and remove from the stove.
+      - tl: Timplahan ng asin, bagong durog na itim na paminta at Tabasco sauce.
+        en: Season with the salt, freshly ground black pepper and Tabasco sauce.
+      - tl: Budburan ng parsley bago ihain.
+        en: Sprinkle with parsley before serving.
