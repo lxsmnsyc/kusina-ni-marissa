@@ -1,0 +1,72 @@
+title: Chicken Mami
+summary:
+  tl: Sabaw ng manok at gawang-bahay na noodles para sa mami.
+  en: Chicken stock and homemade noodles for mami.
+category: sabaw
+tags: [chicken, noodles, soup, homemade]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Sabaw, en: Stock }
+    items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: likod at leeg ng manok, en: chicken backs and necks }
+      - amount: 4
+        unit: quart
+        item: { tl: malamig na tubig, en: cold water }
+      - amount: 3
+        unit: { tl: tangkay, en: rib }
+        item: { tl: celery na may dahon, en: celery with leaves }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        item: { tl: malaking sibuyas, en: large onion }
+        note: { tl: tinadtad, en: chopped }
+  - title: { tl: Noodles, en: Noodles }
+    items:
+      - amount: 2
+        item: { tl: itlog, en: eggs }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: all purpose flour
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+
+review:
+  - The post gives only the stock and the noodles. It does not say how to assemble the mami, so no assembly step was added.
+  - The post says "i made my HOMEMADE NOODLES and the STOCK"; the title Chicken Mami comes from the post.
+  - '"1tsp at a time" was spaced as "1 tsp at a time".'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Sabaw, en: Stock }
+    steps:
+      - tl: >-
+          Pakuluan ang manok sa katamtamang mahinang apoy at lutuin nang 15 minuto. Idagdag ang mga
+          gulay, takpan at pakuluan nang mahina nang 2 oras.
+        en: >-
+          Bring the chicken to a boil on medium low heat and cook for 15 minutes. Add the vegetables,
+          cover and simmer for 2 hours.
+  - title: { tl: Noodles, en: Noodles }
+    steps:
+      - tl: Batihin ang mga itlog kasama ang asin.
+        en: Beat the eggs with the salt.
+      - tl: Sa malaking bowl, ibuhos ang harina at gumawa ng butas sa gitna. Ihalo ang itlog.
+        en: In a large bowl, pour the flour and make a well in the center. Mix in the eggs.
+      - tl: Magdagdag ng tubig nang 1 kutsarita bawat dagdag. Masahin hanggang makinis.
+        en: Add the water 1 tsp at a time. Knead until smooth.
+      - tl: >-
+          Igulong ang masa sa pastry cloth hanggang maging manipis na parihaba at hayaang matuyo nang
+          bahagya.
+        en: Roll the dough on a pastry cloth into a thin rectangle and let it dry a bit.
+      - tl: Hiwain sa noodles gamit ang matalas na kutsilyo.
+        en: Cut into noodles with a sharp knife.
+
+notes:
+  - tl: Maaaring palamigin at i-freeze ang sabaw kung hindi agad gagamitin.
+    en: The stock can be cooled and frozen if not used immediately.
