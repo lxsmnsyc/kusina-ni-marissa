@@ -1,0 +1,41 @@
+title: Pigs in a Blanket
+summary:
+  en: Mini hotdogs rolled in sliced bread, brushed with egg and baked until golden.
+  tl: Mini hotdogs na binilot sa sliced bread, pinahiran ng itlog at ini-bake hanggang pumula.
+category: merienda
+tags: [hotdog, bread, baked, snack]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 9
+        unit: { en: slice, tl: piraso }
+        item: { en: sliced bread, tl: sliced bread }
+      - amount: 18
+        item: mini hotdogs
+      - amount: 1
+        item: { en: egg, tl: itlog }
+
+review:
+  - >-
+    The text reads like an online recipe post and is not in Marissa's usual style, so it may be
+    copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - >-
+    The post says to bake "in a toaster". This was read as a toaster oven. The temperature is not
+    given.
+  - The post says to brush with "eggwash" but gives no instructions for it. The egg is listed as 1 piece.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - en: Slice the bread into thirds horizontally.
+        tl: Hiwain ang tinapay nang pahalang sa tatlong bahagi.
+      - en: >-
+          Roll up the hotdogs in the sliced bread, brush with egg wash, and place point side down
+          on a baking sheet.
+        tl: >-
+          Balutin ang mga hotdog sa sliced bread, pahiran ng egg wash, at ilagay nang nakababa ang
+          dulo sa baking sheet.
+      - en: Bake for 12 to 13 minutes in a toaster oven until golden brown.
+        tl: I-bake nang 12 hanggang 13 minuto sa toaster oven hanggang maging golden brown.
