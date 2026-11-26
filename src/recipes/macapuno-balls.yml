@@ -1,0 +1,68 @@
+title: Macapuno Balls
+summary:
+  tl: Matamis na bilog na gawa sa macapuno at condensed milk, ginulong sa niyog.
+  en: Sweet balls of macapuno and condensed milk, rolled in coconut.
+category: panghimagas
+tags: [macapuno, condensed milk, coconut, candy]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: bote, en: bottle }
+        item: { tl: malaking bote ng sweetened macapuno, en: big bottle of sweetened macapuno }
+        note: { tl: 340 g, en: 340 g }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: { tl: condensed milk, en: condensed milk }
+        note: { tl: 14 oz, en: 14 oz }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: cornstarch, en: cornstarch }
+      - amount: 1
+        unit: { tl: mangkok, en: bowl }
+        item: { tl: coconut flakes o dessicated coconut, en: coconut flakes or desiccated coconut }
+      - item: { tl: kulay na pambalot na candy wrapper, en: colored candy wrappers }
+      - item: { tl: mantikilya, en: butter }
+        note: { tl: pamahid sa plato, en: for brushing the plate }
+
+review:
+  - Butter is used to brush the plate in the steps but was not listed; it was added to the ingredients with no amount.
+  - The post credits the photo to Red Ribbon Bakeshop; the text may come from the same site. It is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post says "dessicated"; it was corrected to "desiccated" in English.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: >-
+          Sa kawali, initin ang condensed milk sa katamtamang apoy. Haluin paminsan-minsan hanggang
+          lumapot.
+        en: >-
+          In a pan, heat the condensed milk on medium heat. Stir occasionally until the milk
+          thickens.
+      - tl: >-
+          Ilagay ang sweetened macapuno. Hinaan ang apoy at haluin nang tuloy-tuloy. Haluin pa nang
+          10 minuto hanggang lumapot.
+        en: >-
+          Add the sweetened macapuno. Lower the heat and stir continuously. Keep stirring for 10
+          more minutes until the mixture has thickened.
+      - tl: >-
+          Ilagay ang cornstarch na hinaluan ng 1/2 tasang tubig. Patuloy na haluin hanggang
+          tuluyang tumigas.
+        en: >-
+          Add the cornstarch mixed with 1/2 cup of water. Keep stirring until the mixture has fully
+          solidified.
+      - tl: Ilipat sa platong pinahiran ng mantikilya. Palamigin.
+        en: Transfer to a plate brushed with butter. Allow to cool.
+      - tl: >-
+          Kapag malamig na, hugisin na bilog gamit ang malinis na kamay. Igulong ang bawat bilog sa
+          mangkok ng coconut flakes o dessicated coconut bago balutin.
+        en: >-
+          Once cooled, shape into balls with clean hands, then toss each ball in the bowl of
+          coconut flakes or desiccated coconut and roll before wrapping.
+      - tl: Ihain bilang panghimagas o handog.
+        en: Serve as a dessert or as a treat.
