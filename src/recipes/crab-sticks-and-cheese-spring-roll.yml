@@ -1,0 +1,57 @@
+title: Crab Sticks & Cheese Spring Roll
+summary:
+  tl: Lumpiang may crab sticks at keso, piniprito at inihahain na may mayonnaise-catsup dip.
+  en: Spring rolls filled with crab sticks and cheese, fried and served with a mayonnaise and ketchup dip.
+category: merienda
+tags: [crab sticks, cheese, spring roll, lumpia, fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 20
+        unit: { tl: piraso, en: piece }
+        item: { tl: lumpia wrapper, en: spring roll wrappers }
+      - amount: 20
+        unit: { tl: piraso, en: piece }
+        item: crab sticks
+      - item: { tl: keso, en: cheese }
+        note: { tl: hiniwa nang pa-stick, en: cut into sticks }
+      - item: { tl: mantika, en: cooking oil }
+      - item: { tl: puti ng itlog, en: egg white }
+  - title: { tl: Dip, en: Dip }
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: mayonnaise
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: banana catsup
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: kaunti, en: a little }
+
+review:
+  - The text reads like a recipe blog post and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Egg white is listed but not used in the steps. It is probably for sealing the wrappers.
+  - The spelling "mayonaise" was fixed to "mayonnaise". The dip was moved into its own ingredient group.
+  - The English translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Hiwain sa gitna ang bawat piraso ng crab sticks.
+        en: Cut each crab stick in half lengthwise.
+      - tl: >-
+          Ibalot ang hiniwang crab sticks at 1 piraso ng cheese sa lumpia wrapper. Tiyakin na
+          nakasara ang magkabilang dulo ng lumpia wrapper para hindi lumabas ang cheese kapag
+          na-prito na ito.
+        en: >-
+          Wrap the cut crab sticks and 1 piece of cheese in a spring roll wrapper. Make sure both
+          ends are sealed so the cheese does not leak out when fried.
+      - tl: I-prito sa kumukulong mantika hanggang sa mag-golden brown na ang kulay.
+        en: Fry in boiling oil until golden brown.
+      - tl: Hanguin sa isang lalagyang may paper towel.
+        en: Lift out onto a container lined with paper towels.
+      - tl: Para sa dip, paghaluin lamang ang mayonnaise, catsup at kaunting asin at paminta.
+        en: For the dip, simply mix the mayonnaise, ketchup and a little salt and pepper.
+      - tl: Ihain habang mainit pa kasama ang dip na ginawa.
+        en: Serve hot with the dip.
