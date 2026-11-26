@@ -1,0 +1,77 @@
+title: Calamares, Filipino
+summary:
+  tl: Pusit na isinawsaw sa batter na may sibuyas at bawang, saka piniprito hanggang lumutong.
+  en: Squid dipped in a batter with onion and garlic, then fried until crisp.
+category: merienda
+tags: [squid, pusit, seafood, fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: pusit, en: squid }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: pamintang durog, en: ground pepper }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: betsin, en: MSG }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for frying }
+      - item: parsley
+        note: { tl: pwedeng wala, en: optional }
+  - title: { tl: Batter, en: Batter }
+    items:
+      - amount: 2
+        item: { tl: itlog, en: eggs }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: arina, en: flour }
+      - amount: 2/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1
+        item: { tl: maliit na sibuyas, en: small onion }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: chopped }
+
+review:
+  - The text reads like an old Tagalog cookbook and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Typos were fixed from "posit" to "pusit" and "ibuyas" to "sibuyas". "betsin.ilagay" was split into two sentences.
+  - The post lists a whole head of garlic for the batter. This was kept as written.
+  - The batter ingredients were moved into their own group.
+  - The English translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Pusit, en: Squid }
+    steps:
+      - tl: Linisin maigi ang pusit at hiwa-hiwain nang pahalang.
+        en: Clean the squid well and cut it crosswise.
+      - tl: Timplahan ng asin, paminta at betsin. Ilagay sa isang tabi.
+        en: Season with salt, pepper and MSG. Set aside.
+  - title: { tl: Batter, en: Batter }
+    steps:
+      - tl: Sa isang mangkok, batiin ang itlog at idagdag ang arina at tubig hanggang malusaw ang arina.
+        en: In a bowl, beat the eggs and add the flour and water until the flour dissolves.
+      - tl: Idagdag ang sibuyas at bawang.
+        en: Add the onion and garlic.
+  - title: { tl: Pagprito, en: Frying }
+    steps:
+      - tl: Magpainit ng kawali pamprito.
+        en: Heat a pan for frying.
+      - tl: Isawsaw ang pusit sa pinaghalong sangkap.
+        en: Dip the squid in the batter.
+      - tl: Prituhin ang pusit nang lubog sa mantika ng 3-4 minuto o hanggang ito'y lumutong.
+        en: Deep-fry the squid for 3-4 minutes, or until crisp.
+      - tl: Patuluin ang sobrang mantika.
+        en: Drain off the excess oil.
+      - tl: Iayos sa plato at palamutian ng parsley.
+        en: Arrange on a plate and garnish with parsley.
