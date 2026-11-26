@@ -1,0 +1,85 @@
+title: Steamed Moist Chocolate Cake
+summary:
+  tl: Malambot na chocolate cake na inilaga sa steamer at binuhusan ng chocolate frosting.
+  en: A soft, moist chocolate cake cooked in a steamer and topped with chocolate frosting.
+category: panghimagas
+tags: [cake, chocolate, steamed]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Cake, en: Cake }
+    items:
+      - amount: 180
+        unit: g
+        item: { tl: mantikilya, en: butter }
+      - amount: 200
+        unit: g
+        item: caster sugar
+      - amount: 200
+        unit: g
+        item: full cream evaporated milk
+      - amount: 2
+        item: { tl: itlog, en: eggs }
+        note: { tl: bahagyang binati gamit ang tinidor, en: slightly beaten with a fork }
+      - amount: 100
+        unit: g
+        item: plain flour
+      - amount: 50
+        unit: g
+        item: cocoa powder
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: baking powder
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: baking soda
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla extract
+        note: { tl: o 1 kutsarita na vanilla essence, en: or 1 tsp vanilla essence }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: rum
+        note: { tl: opsyonal, en: optional }
+  - title: Frosting
+    items:
+      - amount: 200
+        unit: g
+        item: { tl: tsokolate, en: chocolate }
+        note: { tl: hiniwa nang maliliit, en: chopped into small pieces }
+      - amount: 50
+        unit: g
+        item: { tl: gatas, en: milk }
+
+review:
+  - The text reads like an international (probably Malaysian or Singaporean) baking blog and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Step 7 had a typo ("oruntil"), fixed to "or until". "Aluminium" and "essense" were also corrected.
+  - The post gives no cooling time for the chilled frosted cake.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Cake, en: Cake }
+    steps:
+      - tl: Pagsamahin ang caster sugar, evaporated milk, vanilla at mantikilya sa kaserola. Haluin sa mahinang apoy hanggang matunaw ang asukal at mantikilya. Patayin ang apoy at panatilihing mainit.
+        en: Combine the caster sugar, evaporated milk, vanilla and butter in a saucepan. Stir over low heat until the sugar is dissolved and the butter is melted. Turn off the heat and keep warm.
+      - tl: Idagdag ang binating itlog at haluin hanggang maghalo nang mabuti.
+        en: Add the beaten eggs and stir until well mixed.
+      - tl: Salain ang harina, cocoa powder, baking powder at baking soda sa malaking mixing bowl, saka ibuhos ang halo ng itlog sa ibabaw ng harina at haluin hanggang maghalo nang mabuti. Dapat malabnaw ang batter, tulad ng batter ng brownie.
+        en: Sift the flour, cocoa powder, baking powder and baking soda into a large mixing bowl, then pour the egg mixture over the flour and stir until well mixed. The batter should be runny, like brownie batter.
+      - tl: Painitin ang steamer.
+        en: Heat up the steamer.
+      - tl: Lagyan ng liner at grasa ang 8 o 9 inch na bilog na baking pan.
+        en: Line and grease an 8 or 9 inch round baking pan.
+      - tl: Ibuhos ang batter sa pan at ilagay ang pan sa steamer. Takpan nang maluwag ang ibabaw ng pan ng aluminium foil.
+        en: Pour the batter into the pan and place the pan in the steamer. Cover the top of the pan loosely with a piece of aluminium foil.
+      - tl: Takpan ang steamer at i-steam sa katamtamang init nang 55 minuto o hanggang malinis ang skewer paglabas.
+        en: Cover the steamer and steam over medium heat for 55 minutes or until a skewer comes out clean.
+      - tl: Palamigin ang cake sa pan bago ito ilabas para dekorasyunan.
+        en: Cool the cake in the pan before turning it out for further decoration.
+  - title: Frosting
+    steps:
+      - tl: Painitin ang tsokolate at gatas hanggang matunaw ang tsokolate.
+        en: Heat the chocolate and milk until the chocolate is melted.
+      - tl: Ibuhos sa ibabaw ng cake at i-chill ang cake.
+        en: Pour over the cake and chill the cake.
