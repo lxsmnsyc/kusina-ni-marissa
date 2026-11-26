@@ -1,0 +1,48 @@
+title:
+  tl: Camote Suman
+  en: Sweet Potato Suman
+summary:
+  tl: Suman na gawa sa giniling na kamote, gata at malagkit na harina, binalot sa dahon ng saging at inilaga.
+  en: Suman of grated sweet potato, coconut milk and glutinous rice flour, wrapped in banana leaves and steamed.
+category: panghimagas
+tags: [sweet potato, suman, coconut, steamed, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: kamote, en: sweet potato }
+        note: { tl: ginadgad, en: grated }
+      - amount: 1/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: buko, en: young coconut }
+        note: { tl: ginadgad, en: grated }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: pilit (malagkit) na pinulbos, en: powdered pilit (glutinous rice) }
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - item: { tl: dahon ng saging, en: banana leaves }
+
+review:
+  - The text reads like a recipe-site card and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Lutuin ang ginadgad na kamote kasama ang gata at asukal.
+        en: Cook the grated sweet potato with the coconut milk and sugar.
+      - tl: Alisin sa apoy.
+        en: Remove from the heat.
+      - tl: Idagdag ang buko at ang pinulbos na pilit (malagkit). Haluing mabuti.
+        en: Add the young coconut and the powdered pilit (glutinous rice). Mix well.
+      - tl: Balutin sa dahon ng saging.
+        en: Wrap in banana leaves.
+      - tl: Pasingawan hanggang maluto (10-15 minuto).
+        en: Steam until cooked (10-15 minutes).
