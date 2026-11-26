@@ -1,0 +1,109 @@
+title: Suman Moron
+summary:
+  tl: Suman na may dalawang kulay, gatas at tsokolate, na ibinalot sa dahon ng saging at pinasingawan.
+  en: A two-color suman of milk and chocolate rice paste, wrapped in banana leaves and steamed.
+category: panghimagas
+tags: [suman, chocolate, rice flour, steamed, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Halong tsokolate, en: Chocolate mixture }
+    items:
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: rice flour, en: rice flour }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: glutinous rice flour, en: glutinous rice flour }
+      - amount: 4
+        unit: { tl: kutsara, en: tbsp }
+        item: cocoa powder
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: brown sugar
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: mani, en: peanuts }
+        note: { tl: "hiniwa, inihaw", en: "chopped, roasted" }
+  - title: { tl: Halong gatas, en: Milk mixture }
+    items:
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: rice flour, en: rice flour }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: glutinous rice flour, en: glutinous rice flour }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: evaporated milk
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: white sugar
+  - title: { tl: Pambalot, en: For wrapping }
+    items:
+      - item: { tl: dahon ng saging, en: banana leaves }
+      - item: { tl: pisi, en: cooking twine }
+      - item: { tl: butter o margarine, en: butter or margarine }
+        note: { tl: pamahid sa dahon, en: to brush the leaves }
+
+review:
+  - The text follows the Pinoy Hapagkainan template and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The steps use butter or margarine to brush the banana leaves, but it is not listed; it was added to the ingredients with no amount.
+  - Both mixtures say to add "the rice mixture" to the pan, but the flours are only mixed in a bowl; read as the flour mix.
+  - The cooking tip about adding cheese does not give an amount.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Halong gatas, en: Milk mixture }
+    steps:
+      - tl: Sa isang bowl, paghaluin ang dalawang uri ng harina hanggang maghalo nang mabuti.
+        en: In a bowl, mix the 2 types of flour until well combined.
+      - tl: Sa non-stick na kawali, ilagay ang pinaghalong harina, white sugar, evaporated milk, gata at vanilla.
+        en: In a non-stick pan, add the flour mixture, white sugar, evaporated milk, coconut milk and vanilla.
+      - tl: Initin sa katamtamang apoy at haluin nang tuloy-tuloy hanggang lumapot at maging makinis.
+        en: Cook over medium heat, stirring constantly, until thick and smooth.
+      - tl: Ilipat sa isang plato at palamigin.
+        en: Transfer to a plate and set aside to cool.
+  - title: { tl: Halong tsokolate, en: Chocolate mixture }
+    steps:
+      - tl: Sa isang bowl, paghaluin ang dalawang uri ng harina hanggang maghalo nang mabuti.
+        en: In a bowl, mix the 2 types of flour until well combined.
+      - tl: Sa parehong kawali, ilagay ang pinaghalong harina at idagdag ang gata, brown sugar, cocoa, vanilla at mani.
+        en: In the same pan, add the flour mixture, then the coconut milk, brown sugar, cocoa, vanilla and peanuts.
+      - tl: Initin sa katamtamang apoy at haluin nang tuloy-tuloy hanggang magmantika at maging makinis.
+        en: Cook over medium heat, stirring constantly, until oily and smooth.
+      - tl: Ilipat sa isang plato at palamigin.
+        en: Transfer to a plate and set aside to cool.
+  - title: { tl: Pagbalot at pagsingaw, en: Wrapping and steaming }
+    steps:
+      - tl: Ihanda ang dahon sa pamamagitan ng pagpasa sa apoy ng kalan, at pahiran ng butter o margarine.
+        en: Prepare the leaves by passing them over the stove flame, then brush with butter or margarine.
+      - tl: Kumuha ng isang punong kutsara ng halong tsokolate at igulong sa kamay na hugis ugat na 3/4 pulgada.
+        en: Take a heaping tablespoon of the chocolate mixture and roll it by hand into a 3/4-inch tuber shape.
+      - tl: Gawin din ito sa halong gatas.
+        en: Do the same with the milk mixture.
+      - tl: Ilagay ang dalawa nang magkatabi at pilipitin para maging mas makapal na dalawang-kulay na hugis ugat.
+        en: Place the 2 pieces side by side and twist to form a thicker two-color tuber.
+      - tl: Ilagay sa 2 piraso ng dahon ng saging, igulong at itali ng pisi sa magkabilang dulo.
+        en: Place on 2 pieces of banana leaf, roll and tie a string at both ends to secure.
+      - tl: Pasingawan nang kalahating oras sa double boiler o steamer.
+        en: Steam for half an hour in a double boiler or steamer.
+
+notes:
+  - tl: Bago igulong ang halong gatas, lagyan ng keso.
+    en: Before rolling the milk mixture into a tuber, add cheese.
+  - tl: Maaaring itiklop o itali ng pisi ang magkabilang dulo.
+    en: Both ends can be folded or tied with string.
