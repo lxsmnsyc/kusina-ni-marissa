@@ -1,0 +1,59 @@
+title:
+  tl: Tinolang Halaan with Kangkong
+  en: Clam Tinola with Water Spinach
+summary:
+  tl: Tinolang halaan na may luya at tuktok ng kangkong.
+  en: Clam tinola with ginger and kangkong tops.
+category: sabaw
+tags: [clams, halaan, seafood, tinola, kangkong]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: halaan, en: clams (halaan) }
+      - amount: 1-2
+        unit: { tl: hinlalaki, en: thumb }
+        item: { tl: luya, en: ginger }
+        note: { tl: hiniwang pa-strip, en: sliced into strips }
+      - amount: 1/2
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 1
+        item: { tl: katamtamang laking sibuyas, en: medium onion }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        unit: { tl: bungkos, en: bundle }
+        item: { tl: tuktok ng kangkong, en: kangkong tops }
+        note: { tl: nilinis, en: trimmed }
+      - amount: 2-3
+        unit: { tl: piraso, en: piece }
+        item: { tl: siling haba, en: long green chili }
+      - item: { tl: mantika, en: cooking oil }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+
+review:
+  - The text reads like Eva's Filipino & International Cooking and is not in Marissa's usual style, so it may be copied. It comes right after many posts credited to that page and shares its wording. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The water (1 cup) is used in the steps but was not listed. It was added to the ingredients.
+  - The post gives no salt, fish sauce or other seasoning.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Hugasan ang halaan at ilagay sa bowl, takpan ng tubig at hayaang nakababad nang ilang oras para ilabas ng halaan ang dumi. Itapon ang tubig, hugasan at salain.
+        en: Wash the clams and place them in a bowl, cover with water and let sit for several hours to allow the clams to expel dirt. Discard the water, wash and drain.
+      - tl: Sa wok o kawali, igisa ang bawang, luya at sibuyas.
+        en: In a wok or pan, sauté the garlic, ginger and onion.
+      - tl: Ibuhos ang 1 tasang tubig at pakuluin.
+        en: Pour in 1 cup of water and bring to a boil.
+      - tl: Ilagay ang halaan, hayaang kumulo ulit ang tubig, at pakuluin sa mahinang apoy hanggang magsimulang bumuka ang mga shell.
+        en: Add the clams and allow the water to boil once more, then simmer until the shells start to open.
+      - tl: Ilagay ang kangkong at siling haba, at pakuluin pa nang 2 hanggang 3 minuto o hanggang maluto.
+        en: Add the kangkong and green chili, and simmer for another 2 to 3 minutes or until done.
+      - tl: Ihain nang mainit.
+        en: Serve hot.
