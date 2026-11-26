@@ -1,0 +1,34 @@
+title: Tuna Sandwich Spread
+summary:
+  tl: Palaman sa tinapay na gawa sa tuna, mayonnaise, keso at sibuyas.
+  en: A sandwich spread of tuna, mayonnaise, cheese and onion.
+category: merienda
+tags: [tuna, sandwich, spread, no-cook]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: can
+        item: century tuna
+      - amount: 1
+        unit: pack
+        item: mayonnaise
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: ginayat na keso, en: shredded cheese }
+      - amount: 2
+        item: { tl: katamtamang laking puting sibuyas, en: medium white onions }
+      - item: { tl: asin, en: salt }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - The onions are not said to be chopped; the post only lists them. Check how they are prepared.
+  - '"MAyonnaise" was corrected to "mayonnaise" and "Combined" to "Combine".'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Pagsamahin ang lahat ng sangkap.
+        en: Combine all the ingredients.
