@@ -1,0 +1,130 @@
+title: Chicken Empanada
+summary:
+  tl: Empanada na may palamang manok, patatas, carrots, gisantes at pasas, binake o prinito.
+  en: Empanadas filled with chicken, potato, carrot, green peas and raisins, baked or deep-fried.
+category: merienda
+tags: [chicken, empanada, pastry, baked, fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Palaman, en: Filling }
+    items:
+      - amount: 1
+        item: { tl: boneless na chicken breast, en: boneless chicken breast }
+        note: { tl: hiniwa nang maliliit na cube, en: cut into small cubes }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: patatas, en: potato }
+        note: { tl: hiniwang pa-cube, en: diced }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: carrot
+        note: { tl: hiniwang pa-cube, en: diced }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: gisantes, en: green peas }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: pasas, en: raisins }
+      - amount: 1
+        item: { tl: puting sibuyas, en: white onion }
+        note: { tl: tinadtad nang pino, en: finely chopped }
+      - amount: 4
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: minced }
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asukal, en: sugar }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: light soy sauce, en: light soy sauce }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - item: { tl: asin at paminta, en: salt and ground black pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for frying }
+  - title: { tl: Pastry, en: Pastry }
+    items:
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: harina, en: flour }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: baking powder
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 6
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: malamig na tubig, en: cold water }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: butter
+        note: { tl: "malamig, hiniwa nang maliliit na cube", en: "cold, cut into small cubes" }
+  - title: Egg wash
+    items:
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: cream
+      - amount: 1
+        item: { tl: pula ng itlog, en: egg yolk }
+
+review:
+  - The text reads like a recipe blog (the method wording is close to angsarap.net's style; "200C (390F)") and is not in Marissa's usual style, so it may be copied. The post credits only the photo (guialocal.com.ar). A web search (2026-11-26) did not find the text. Check before publishing publicly.
+  - The 1/4 cup water is listed but not used in the filling steps.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Palaman, en: Filling }
+    steps:
+      - tl: Sa kawali, maglagay ng mantika at igisa ang bawang at sibuyas.
+        en: Add oil to a pan, then sauté the garlic and onion.
+      - tl: Idagdag ang manok at ituloy ang paggisa hanggang bahagyang mag-brown.
+        en: Add the chicken and keep stir-frying until light brown.
+      - tl: Idagdag ang patatas, carrots, soy sauce, asin at paminta, at i-stir-fry nang 2 minuto.
+        en: >-
+          Add the potatoes, carrots, soy sauce, salt and freshly ground black pepper, and stir-fry
+          for 2 minutes.
+      - tl: Idagdag ang pasas, gisantes at asukal, at i-stir-fry nang 2 minuto pa o hanggang matuyo.
+        en: Add the raisins, green peas and sugar, and stir-fry 2 more minutes or until it runs dry.
+      - tl: Hanguin, itabi at palamigin.
+        en: Remove from the pan, set aside and let it cool.
+  - title: Dough
+    steps:
+      - tl: Sa mixing bowl, ilagay ang harina, asukal, baking powder at asin.
+        en: In a mixing bowl, add the flour, sugar, baking powder and salt.
+      - tl: >-
+          Idagdag ang malamig na butter, saka masahin gamit ang kamay; kapag nabubuo na, unti-unting
+          idagdag ang tubig.
+        en: >-
+          Add the butter (it should be cold), then start mixing the dough by hand; once it forms,
+          gradually add the water.
+      - tl: >-
+          Kapag nabuo na ang dough, kumurot ng maliit na bola at gawin sa natitirang dough. Itabi at
+          palamigin nang 30 minuto.
+        en: >-
+          Once the dough is formed, pinch off small balls from all of it. Set aside and chill for
+          30 minutes.
+  - title: Empanada
+    steps:
+      - tl: >-
+          Patagin ang bawat dough gamit ang rolling pin na parang maliit na pizza, at lagyan ng
+          palamang manok sa gitna. Itiklop nang pa-half moon at idiin ang gilid para sumara. Gawin
+          sa lahat, at ilagay sa bahagyang pinahiran ng mantika na baking tray.
+        en: >-
+          Flatten each dough ball with a rolling pin like a small pizza, then place chicken filling in
+          the middle. Fold the dough into a half-moon shape and press the edges to seal. Repeat with
+          the rest, then place on a lightly greased baking tray.
+      - tl: Paghaluin ang mga sangkap ng egg wash at ipahid sa pastry.
+        en: Mix the egg wash ingredients together and brush it on the pastry.
+      - tl: I-bake sa preheated oven sa 200°C (390°F) nang 25 minuto, o iprito hanggang golden brown.
+        en: Bake in a 200°C (390°F) preheated oven for 25 minutes, or deep-fry until golden brown.
+      - tl: Ilagay sa wire rack para lumamig, saka ihain.
+        en: Cool on a wire rack, then serve.
