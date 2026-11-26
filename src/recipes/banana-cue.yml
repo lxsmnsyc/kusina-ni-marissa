@@ -1,0 +1,40 @@
+title: Banana Cue
+summary:
+  tl: Saging na saba na binalot sa asukal, piniprito hanggang mag-caramelize at tinuhog.
+  en: Saba bananas coated in sugar, deep fried until caramelized and skewered.
+category: merienda
+tags: [banana, saba, fried, caramelized]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - item: { tl: saging na saba, en: saba bananas }
+        note: { tl: "ilang piraso, hindi sobrang hinog", en: "several, not overripe" }
+      - item: brown sugar
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: sapat para sa deep fry, en: enough for deep frying }
+      - item: { tl: patpat na kawayan, en: bamboo skewers }
+
+review:
+  - The post credits the photo to www.dennisvillegas.blogspot.com; the text may come from the same site. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post gives no amounts.
+  - The intro line "perfect merienda for a lazy Sunday afternoon" was used for the summary, and "heart emoticon" was removed.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Balatan ang saging at balutan ng asukal.
+        en: Peel the saba and coat with sugar.
+      - tl: Samantala, painitin ang mantika.
+        en: Meanwhile, preheat the cooking oil.
+      - tl: Tiyaking pantay ang pagkakabalot ng asukal sa bawat saging.
+        en: Make sure each saba is evenly coated with sugar.
+      - tl: Kapag usok na ang init ng mantika, isa-isang ihulog ang saging na may asukal at i-deep fry nang 5 hanggang 10 minuto o hanggang mag-caramelize ang asukal at mag-brown. Maaari kang magdagdag ng asukal sa mainit na mantika kung nais mong mas matamis ang saging. Haluing mabuti.
+        en: When the oil is smoking hot, drop the sugar-coated bananas in one by one and deep fry for 5 to 10 minutes or until the sugar has caramelized and turned brown. You may add more sugar to the hot oil if you want the bananas to be sweeter. Mix well.
+      - tl: Kapag luto na, iahon sa mantika at ilagay sa paper towel para tumulo ang sobrang mantika.
+        en: When fully cooked, remove from the oil and place on paper towels to drain excess oil.
+      - tl: Tuhugin ang saging (2 piraso bawat patpat).
+        en: Skewer the bananas (2 pieces per stick).
+      - tl: Ihain agad.
+        en: Serve immediately.
