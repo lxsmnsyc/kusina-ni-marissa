@@ -1,0 +1,93 @@
+title:
+  tl: Buko at Fruit Cocktail na Pudding
+  en: Buko Fruit Cocktail Pudding
+summary:
+  tl: Pudding na gawa sa sariwang buko at fruit cocktail, may toasted na niyog.
+  en: A pudding of fresh young coconut and fruit cocktail with toasted grated coconut.
+category: panghimagas
+tags: [buko, fruit cocktail, pudding, pandan, coconut]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: cornstarch, en: corn starch }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: { tl: fruit cocktail, en: fruit cocktail }
+        note: { tl: 411 gramo, en: 411 grams }
+      - amount: 1/8
+        unit: { tl: tasa, en: cup }
+        item: { tl: syrup ng fruit cocktail, en: fruit cocktail syrup }
+      - amount: 1
+        item: { tl: sariwang buko, en: fresh young coconut }
+      - amount: 1 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig ng buko, en: young coconut water }
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: condensed milk, en: condensed milk }
+      - amount: 1
+        unit: { tl: tangkay, en: stalk }
+        item: { tl: sariwang pandan, en: fresh pandan }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+  - title: { tl: Toasted na gadgad na niyog, en: Toasted grated coconut }
+    items:
+      - item: { tl: gadgad na niyog, en: grated coconut }
+
+review:
+  - The post has no title. "Buko Fruit Cocktail Pudding" (Buko at Fruit Cocktail na Pudding in Tagalog) was added as the title. The post sits among the By pinoyhapagkainan posts in the album and follows the Pinoy Hapagkainan style, with Ingredients, Instructions and Notes.
+  - The text is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The step says to simmer pandan "in cup water". It was changed to "in the water", read as the listed 1/4 cup water.
+  - The grated coconut for toasting is not listed, and the post does not say how much, or whether the toasted coconut is the topping or comes from the grated young coconut. It was added as an item with no amount.
+  - The post does not say when to add the toasted coconut; it is not used elsewhere in the steps.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Pudding, en: Pudding }
+    steps:
+      - tl: Basagin ang sariwang buko, itabi ang tubig, at gadgarin ang laman.
+        en: Break the fresh young coconut, save the water and grate the meat.
+      - tl: Tunawin ang cornstarch sa tubig ng buko.
+        en: Dissolve the cornstarch in the coconut water.
+      - tl: Sa may takip na kawali, pakuluan sa mahinang apoy ang dahon ng pandan sa tubig at syrup ng fruit cocktail.
+        en: In a covered pan, simmer the pandan leaves in the water and fruit cocktail syrup.
+      - tl: Alisin ang dahon ng pandan, ilagay ang halong cornstarch at gadgad na buko.
+        en: Remove the pandan leaves, then add the cornstarch mixture and grated young coconut.
+      - tl: Patuloy na haluin at lutuin sa mahina hanggang katamtamang apoy nang 10 minuto.
+        en: Keep stirring and cook over low to medium heat for 10 minutes.
+      - tl: Ilagay ang fruit cocktail, gata at condensed milk.
+        en: Add the fruit cocktail, coconut milk and condensed milk.
+      - tl: Patuloy na haluin para walang buo-buo at lutuin hanggang maging makapal na paste.
+        en: Keep stirring to avoid any lumps and cook until it turns into a thick paste.
+      - tl: Ilipat ang pudding sa 12" x 8" na lalagyang pang-hain at takpan.
+        en: Transfer the pudding to a 12" x 8" serving dish and cover.
+      - tl: Patagin ang ibabaw at palamigin hanggang tumigas.
+        en: Flatten the top and let it cool down to solidify.
+  - title: { tl: Toasted na gadgad na niyog, en: Toasted grated coconut }
+    steps:
+      - tl: Ikalat ang niyog sa kawali sa katamtamang apoy.
+        en: Spread the coconut in a pan on medium heat.
+      - tl: Haluin paminsan-minsan hanggang maging golden brown.
+        en: Stir occasionally until golden brown.
+
+notes:
+  - tl: >-
+      Isa pang paraan ng pag-toast ng gadgad na niyog: ikalat ang niyog sa maliit na baking sheet.
+      I-bake sa preheated na oven sa 350°F, haluin paminsan-minsan hanggang magsimulang mag-brown,
+      mga 10 minuto.
+    en: >-
+      Another way of making toasted grated coconut: spread the coconut on a small baking sheet.
+      Bake in a preheated oven at 350°F, stirring occasionally, until just beginning to brown,
+      about 10 minutes.
+  - tl: Puwedeng ipalit ang pandan extract o flavoring sa sariwang dahon.
+    en: Pandan extract or flavoring can be the substitute for fresh leaves.
+  - tl: Puwedeng ipalit sa sariwa ang frozen na gadgad na buko at de-latang tubig ng buko.
+    en: Frozen grated young coconut and canned young coconut water can also be a substitute for fresh.
