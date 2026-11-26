@@ -1,0 +1,80 @@
+title: { tl: Asian Style Steamed Cream Dory, en: Asian Style Steamed Cream Dory }
+summary:
+  tl: Cream dory na pinasingawan na may luya, binuhusan ng sarsang toyo at oyster sauce.
+  en: Cream dory steamed with ginger and topped with a soy and oyster sauce.
+category: ulam
+tags: [fish, dory, steamed, seafood]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 500
+        unit: g
+        item: { tl: cream dory, en: cream dory }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        unit: { tl: hinlalaking laki, en: thumb }
+        item: { tl: luya, en: ginger }
+        note: { tl: hiniwa, en: sliced }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - amount: 2
+        unit: { tl: tangkay, en: stalk }
+        item: { tl: dahon ng sibuyas, en: onion leeks }
+        note: { tl: hiniwang pahilis, en: sliced diagonally }
+      - amount: 2
+        unit: { tl: piraso, en: piece }
+        item: { tl: sili, en: chili pepper }
+        note: { tl: hiniwa, en: sliced }
+  - title: { tl: Sarsa, en: Sauce }
+    items:
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: light soy sauce, en: light soy sauce }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: oyster sauce
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: brown sugar, en: brown sugar }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: luya, en: ginger }
+        note: { tl: ginadgad, en: grated }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: sesame oil, en: sesame oil }
+
+review:
+  - The text reads like a filipinostylerecipe post and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The "Part 1 / Part 2 / Part 3" layout was restructured into step groups titled Fish, Sauce and Serving.
+  - '"onion leeks" is kept as written. It probably means spring onion or leeks, so the Tagalog uses "dahon ng sibuyas". Please check.'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Isda, en: Fish }
+    steps:
+      - tl: Kuskusan ng asin at paminta ang isda.
+        en: Rub the fish with salt and pepper.
+      - tl: Sa steamer, lagyan ng parchment paper para hindi dumikit ang isda sa ilalim.
+        en: In a steamer, line with parchment paper so the fish won't stick to the bottom.
+      - tl: Ayusin ang isda, patungan ng luya, at i-steam nang 10 minuto o hanggang maluto.
+        en: Arrange fish then top with ginger then steam for 10 minutes or until cooked.
+  - title: { tl: Sarsa, en: Sauce }
+    steps:
+      - tl: Sa sauce pan, pagsamahin ang mga sangkap ng sarsa at pakuluan.
+        en: In a sauce pan, combine the sauce ingredients then bring to boil.
+      - tl: Ilagay ang dahon ng sibuyas at sili. Patayin ang apoy.
+        en: Add onion leeks and chili pepper. Turn off the heat.
+  - title: { tl: Paghahain, en: Serving }
+    steps:
+      - tl: >-
+          Sa serving plate, ayusin ang isda, buhusan ng sarsa at lagyan ng natirang dahon ng
+          sibuyas sa ibabaw. Ihain kasama ng mainit na kanin.
+        en: >-
+          In a serving plate, arrange fish then pour the sauce on top then garnish with remaining
+          onion leeks. Serve with steamed rice.
