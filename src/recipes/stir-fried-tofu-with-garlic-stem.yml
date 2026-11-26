@@ -1,0 +1,52 @@
+title: Stir Fried Tofu with Garlic Stem
+summary:
+  tl: Pritong tokwa na ginisa sa mainit na kawali kasama ng garlic stems.
+  en: Fried tofu tossed in a hot wok with garlic stems.
+category: ulam
+tags: [tofu, garlic-stem, stir-fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: bungkos, en: bunch }
+        item: { tl: garlic stems, en: garlic stems }
+        note: { tl: hiniwa nang pahilis, en: sliced at an angle }
+      - amount: 1/2
+        unit: { tl: block, en: block }
+        item: { tl: tokwa, en: tofu }
+        note: { tl: hiniwa sa 2 cm na cubes, en: cut into 2 cm dices }
+      - item: { tl: mushroom sauce o oyster sauce, en: mushroom sauce or oyster sauce }
+        note: { tl: kaunti, en: a dash }
+      - item: { tl: toyo, en: soy sauce }
+        note: { tl: kaunti, en: a dash }
+      - item: { tl: asukal, en: sugar }
+        note: { tl: kaunting kurot, en: a small pinch }
+      - item: { tl: cooking wine, en: cooking wine }
+        note: { tl: kaunti, en: a dash }
+      - item: { tl: mantika, en: oil }
+        note: { tl: kaunti, en: a little }
+
+review:
+  - The text reads like an English-language Asian cooking site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The steps use "a little oil", which the post does not list; it was added to the ingredients.
+  - The amount "Half a block of tofu" was written as 1/2 block.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ihanda ang lahat ng sangkap.
+        en: Prepare all the ingredients.
+      - tl: Iprito ang tokwa nang paunti-unti hanggang maging golden brown.
+        en: Fry tofu in batches till golden brown.
+      - tl: Igisa ang garlic stems sa kaunting mantika sa mainit na kawali nang 30 segundo.
+        en: Fry garlic stems with a little oil in a hot wok for 30 seconds.
+      - tl: Agad ilagay ang tokwa at mga pampalasa at haluin nang 30 segundo pa sa malakas na apoy.
+        en: Immediately add in the tofu and seasonings and toss everything around for a further 30 seconds on high heat.
+      - tl: Buhusan ng cooking wine at lutuin nang 30 segundo pa.
+        en: Splash in the cooking wine and cook for another 30 seconds.
+      - tl: Luto na dapat ang garlic stems pero malutong pa rin, at nasipsip na ng tokwa ang lasa ng mga pampalasa.
+        en: The garlic stems should be ready but still retain the crispness, and the tofu would have absorbed all the delicious flavor from the seasonings.
+      - tl: Ihain kasama ng kanin. Bagay din ito sa arroz caldo.
+        en: Serve with rice. Arroz caldo goes well too.
