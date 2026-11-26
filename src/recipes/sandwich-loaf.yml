@@ -1,0 +1,100 @@
+title: { en: Sandwich Loaf, tl: Tinapay na Loaf }
+summary:
+  en: A yeast loaf made with a flour blend, milk powder, brown sugar and eggs, baked in a loaf pan.
+  tl: Tinapay na loaf na gawa sa flour blend, milk powder, brown sugar at itlog, na ini-bake sa loaf pan.
+category: merienda
+tags: [bread, loaf, baked, yeast]
+addedOn: "2026-11-26"
+yield: { en: 1 loaf, tl: 1 loaf }
+
+ingredients:
+  - items:
+      - amount: 3 1/3
+        unit: { en: cup, tl: tasa }
+        item: Bread Flour #1
+      - amount: 1/2
+        unit: { en: cup, tl: tasa }
+        item: non-fat dry milk powder
+        note: { en: "or milk substitute", tl: "o kapalit ng gatas" }
+      - amount: 1/2
+        unit: { en: cup, tl: tasa }
+        item: { en: light brown sugar, tl: light brown sugar }
+        note: { en: "lightly packed", tl: "bahagyang siksik" }
+      - amount: 2 1/4
+        unit: { en: tsp, tl: kutsarita }
+        item: instant active or active dry yeast
+      - amount: 1 1/2
+        unit: { en: cup, tl: tasa }
+        item: { en: water, tl: tubig }
+        note: { en: "plus 2 tablespoons, 105° to 110°F", tl: "dagdag ang 2 kutsara, 105° hanggang 110°F" }
+      - amount: 2
+        item: { en: large eggs, tl: malalaking itlog }
+      - amount: 1/4
+        unit: { en: cup, tl: tasa }
+        item: { en: vegetable oil, tl: mantika }
+
+review:
+  - The post has no title. "Sandwich Loaf" / "Tinapay na Loaf" is a suggested title.
+  - >-
+    The recipe uses "Bread Flour #1", an undefined flour blend that seems to come from a
+    gluten-free cookbook. Ask Marissa what blend she uses.
+  - >-
+    The text reads like an American cookbook (it has a yield line and a bread machine section) and
+    is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find
+    it. Check before publishing publicly.
+  - The "Bread Machine Preparation" section was made into its own step group.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { en: Oven, tl: Oven }
+    steps:
+      - en: Spray an 8 1/2 x 4 1/2 inch or 9 x 5 inch loaf pan with vegetable spray.
+        tl: Pahiran ng vegetable spray ang 8 1/2 x 4 1/2 pulgada o 9 x 5 pulgadang loaf pan.
+      - en: >-
+          In the bowl of a heavy-duty mixer, add the flour blend, milk powder, brown sugar and
+          yeast and mix to combine.
+        tl: >-
+          Sa mangkok ng heavy-duty mixer, ilagay ang flour blend, milk powder, brown sugar at
+          yeast at paghaluin.
+      - en: Mix together the water, eggs and vegetable oil in a separate bowl. Add to the dry ingredients.
+        tl: >-
+          Paghaluin ang tubig, itlog at mantika sa hiwalay na mangkok. Idagdag sa mga tuyong
+          sangkap.
+      - en: >-
+          Beat on low for 1 minute. Beat on medium-high speed for 3 minutes or until the mixture
+          is smooth, shiny and has thickened.
+        tl: >-
+          Batihin sa mababang bilis nang 1 minuto. Batihin sa katamtaman-mataas na bilis nang 3
+          minuto o hanggang makinis, makintab at lumapot ang halo.
+      - en: >-
+          Scrape the dough into the prepared pan. Cover with lightly oiled plastic wrap and set in
+          a warm, draft-free area until the dough rises to the top of the pan.
+        tl: >-
+          Ihulog ang masa sa inihandang pan. Takpan ng plastic wrap na bahagyang pinahiran ng
+          mantika at ilagay sa mainit at walang hanging lugar hanggang umabot sa itaas ng pan ang
+          masa.
+      - en: >-
+          Preheat the oven to 375°F. Remove the plastic wrap and bake on the middle rack for 40 to
+          45 minutes, until the top sounds hollow when tapped and the internal temperature reads
+          190° to 200°F.
+        tl: >-
+          I-preheat ang oven sa 375°F. Alisin ang plastic wrap at i-bake sa gitnang rack nang 40
+          hanggang 45 minuto, hanggang tumunog na guwang ang ibabaw kapag kinatok at umabot sa
+          190° hanggang 200°F ang temperatura sa loob.
+      - en: Remove and turn out onto a wire rack. Cool completely before slicing.
+        tl: Alisin at ilabas sa wire rack. Palamigin nang lubusan bago hiwain.
+  - title: { en: Bread Machine Preparation, tl: Paghahanda sa Bread Machine }
+    steps:
+      - en: Combine the eggs, water and vegetable oil and pour into the bread pan.
+        tl: Paghaluin ang itlog, tubig at mantika at ibuhos sa bread pan.
+      - en: Combine the flour blend and milk powder. Spoon over the wet ingredients. Sprinkle the yeast over the top.
+        tl: >-
+          Paghaluin ang flour blend at milk powder. Ilagay gamit ang kutsara sa ibabaw ng mga
+          basang sangkap. Iwisik ang yeast sa ibabaw.
+      - en: >-
+          Follow the instructions of the machine for proper setting or pick a setting that allows
+          for one knead and rise cycle and a 50 minute bake time.
+        tl: >-
+          Sundin ang tagubilin ng makina para sa tamang setting o pumili ng setting na may isang
+          ikot ng pagmasa at pag-alsa at 50 minutong pagbe-bake.
