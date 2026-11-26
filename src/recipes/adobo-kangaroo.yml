@@ -1,0 +1,90 @@
+title:
+  tl: Adobong Kangaroo
+  en: Kangaroo Adobo
+summary:
+  tl: Kangaroo fillet na binabad sa suka, toyo at bawang, prinito at niluto sa pinalapot na marinade.
+  en: Kangaroo fillet marinated in vinegar, soy sauce and garlic, seared, then finished in the reduced marinade.
+category: ulam
+tags: [kangaroo, adobo, exotic, pulutan]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: kilo, en: kg }
+        item: { tl: kangaroo fillet, en: kangaroo fillet }
+        note: { tl: hiniwa nang malaking kagat, en: cut into big bite-size pieces }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: Datu Puti vinegar
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 3
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: dinurog na paminta, en: ground pepper }
+        note: { tl: hindi bababa, en: at least }
+      - amount: 2
+        item: { tl: malaking dahon ng laurel, en: large bay leaves }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: paminta, en: pepper }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: sapat para matakpan ang ilalim ng kawali, en: enough to cover the base of the pan }
+      - item: { tl: dahon ng sibuyas, en: spring onions }
+
+review:
+  - The text is a first-person blog post ("my very first Kangaroo Adobo recipe", "the gaminess of Skippy") and is not in Marissa's usual style, so it is likely copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post numbers its steps oddly (the first step has no number and the marinade has two pepper entries). The asides about Datu Puti and the amount were moved to notes, and the steps were split into Marinade and Cooking groups.
+  - Oil and spring onions are used in the steps but not listed; they were added without amounts.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Marinade, en: Marinade }
+    steps:
+      - tl: Bumili ng kangaroo fillet sa halip na steak cut, dahil mas makapal ang fillet.
+        en: Buy kangaroo fillets instead of steak cuts, because the fillets are thicker.
+      - tl: Hiwain ang kangaroo nang malalaking kagat.
+        en: Cut the kangaroo into big bite-size pieces.
+      - tl: Ibabad ang kalahating kilong kangaroo sa suka, toyo, bawang, paminta, laurel at asin.
+        en: >-
+          Marinate half a kilo of kangaroo meat with the vinegar, soy sauce, garlic, ground pepper,
+          bay leaves and salt.
+      - tl: Hayaang nakababad nang 12-24 oras.
+        en: Leave it to marinate for 12-24 hours.
+  - title: { tl: Pagluluto, en: Cooking }
+    steps:
+      - tl: >-
+          Hanguin ang karne sa marinade at hayaang tumulo pabalik sa mangkok ang sobrang sabaw.
+          Huwag itapon ang marinade.
+        en: >-
+          Take the meat out of the marinade and let excess liquid drain back into the bowl. Do not
+          throw away the marinade.
+      - tl: Painitin ang kawali sa katamtamang apoy at lagyan ng mantika na tatakip lang sa ilalim ng kawali.
+        en: Heat a pan over medium heat and add oil to just cover the base of the pan.
+      - tl: >-
+          Iprito nang paisa-isang batch ang tuyong karne para hindi malunod ang mantika sa katas.
+          Kapag brown na ang bawat gilid, hanguin agad sa malinis na plato.
+        en: >-
+          Fry the drained, dry meat in batches so the meat juices do not flood the oil. As soon as
+          each side browns, take it off the heat onto a clean plate.
+      - tl: Pagkaprito, ibuhos ang marinade sa kawali at lakasan ang apoy para lumapot ang sarsa.
+        en: After frying, pour the marinade into the pan and turn up the heat to thicken the sauce.
+      - tl: Kapag malapot na, ibalik ang karne sa kawali at takpan nang 5 minuto.
+        en: Once the sauce thickens, return the seared meat to the pan and cover for 5 minutes.
+      - tl: Lagyan ng dahon ng sibuyas para mabawasan ang alat-asim at ang lasa ng karne.
+        en: Add spring onions to cut through the salty-sourness and the gaminess of the meat.
+
+notes:
+  - tl: Kalahating kilo lang ang ginamit para hindi masayang kung walang kakain.
+    en: The post uses only half a kilo in case no one eats it, so it is not too much to finish.
+  - tl: Halos isang araw nababad ang karne sa orihinal na luto.
+    en: The original cook marinated it for almost a day.
