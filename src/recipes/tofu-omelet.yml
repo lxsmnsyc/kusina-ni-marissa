@@ -1,0 +1,72 @@
+title:
+  tl: Tofu Omelet na may Peanut Sauce, Manok at Garlic Chives
+  en: Tofu Omelet with Peanut Sauce, Chicken and Garlic Chives
+summary:
+  tl: Omelet na gawa sa silken tofu at itlog, may toppings na peanut sauce, manok at garlic chives.
+  en: Silken tofu and egg omelet topped with peanut sauce, chicken and garlic chives.
+category: ulam
+tags: [tofu, egg, omelet, peanut sauce]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Tofu omelet, en: Tofu omelet }
+    items:
+      - amount: 1
+        unit: { tl: piraso, en: piece }
+        item: { tl: silken tofu, en: silken tofu }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 2
+        item: { tl: katamtamang laking itlog, en: medium eggs }
+        note: { tl: binati, en: beaten }
+      - amount: 1/2
+        item: { tl: pulang sibuyas, en: red onion }
+        note: { tl: hiniwang pino, en: finely chopped }
+      - amount: 6
+        item: { tl: siling labuyo, en: bird eyes chilies (labuyo) }
+        note: { tl: hiniwang pino, en: finely chopped }
+      - amount: 2
+        item: { tl: katamtamang laking tuyong hipon, en: medium dried shrimp }
+        note: { tl: "binabad at hiniwang pino", en: "soaked, finely chopped" }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: butter, en: butter }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: olive oil, en: olive oil }
+  - title: { tl: Toppings, en: Toppings }
+    items:
+      - item: { tl: peanut sauce, en: peanut sauce }
+      - item: { tl: garlic chives, en: garlic chives }
+        note: { tl: tinadtad, en: chopped }
+      - item: { tl: chicken floss o hinimay na manok, en: chicken floss or shredded chicken }
+      - item: { tl: sweet soy sauce, en: sweet soy sauce }
+
+review:
+  - >-
+    The text reads like an Indonesian food blog recipe (peanut sauce, sweet soy sauce, chicken
+    floss) written in English, and is not in Marissa's usual style, so it may be copied. A web
+    search (2026-11-26) did not find it. Check before publishing publicly.
+  - The toppings were split into their own ingredient group.
+  - '"Chicken floss or shredded" was read as "chicken floss or shredded chicken". No amounts are given for the toppings.'
+  - "\"Drained\" in the last step is unclear. It probably means to drain the omelet of excess oil before serving."
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Paghaluin ang lahat ng sangkap ng tofu omelet maliban sa butter at olive oil.
+        en: Mix all the tofu omelet ingredient except the butter and olive oil.
+      - tl: >-
+          Painitin ang butter at olive oil sa non-stick na kawali at ibuhos ang halo ng omelet.
+        en: Heat up the butter and olive oil in non-stick pan, pour the omelet mixture.
+      - tl: >-
+          Kapag golden brown na ang ilalim, maingat na baliktarin ang tofu omelet at maghintay ng
+          isa pang minuto hanggang maging magandang brown ang kulay.
+        en: >-
+          Once the bottom side is golden brown, carefully flip the tofu omelet, wait another minute
+          until nice brown color.
+      - tl: Patuluin at ihain kasama ang mga toppings.
+        en: Drain and serve with the topping ingredients.
