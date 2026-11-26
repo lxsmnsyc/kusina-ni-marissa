@@ -1,0 +1,65 @@
+title: Tokwa't Baboy
+summary:
+  tl: Nilagang baboy at pritong tokwa na may sawsawang suka at toyo.
+  en: Boiled pork and fried tofu served with a vinegar and soy sauce dip.
+category: ulam
+tags: [pork, tofu, pulutan, fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/4
+        unit: { tl: kilo, en: kg }
+        item: { tl: baboy (kasim), en: pork shoulder (kasim) }
+      - amount: 3
+        unit: { tl: piraso, en: piece }
+        item: tokwa
+      - item: { tl: asin, en: salt }
+        note: { tl: "kaunti, pangpakulo ng baboy", en: "some, for boiling the pork" }
+      - item: { tl: tubig, en: water }
+        note: { tl: pangpakulo ng baboy, en: for boiling the pork }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for frying }
+  - title: { tl: Sawsawan, en: Sauce }
+    items:
+      - amount: 1
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+        note: { tl: dinikdik, en: crushed }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: suka, en: vinegar }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 3/4
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 2
+        item: { tl: sibuyas, en: onions }
+        note: { tl: hiniwa, en: chopped }
+
+review:
+  - The post credits the photo to moniquesantiago.wordpress.com; the text may come from the same site. A web search (2026-11-26) did not find it.
+  - The post says to boil the pork "with some salt and water" without amounts; water and the salt for boiling were added to the ingredients without amounts.
+  - The frying oil is not listed in the post; it was added to the ingredients.
+  - The last step ("Serve with the mixture of pork and tokwa cubes") was read as serving the sauce with the pork and tokwa.
+  - The sauce ingredients were grouped under their own heading.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Baboy, en: Pork }
+    steps:
+      - tl: Pakuluan ang baboy sa tubig na may kaunting asin. Lutuin hanggang lumambot, saka salain at hiwain nang pakuwadrado.
+        en: Boil the pork with some salt and water. Cook until tender, then drain and cut into cubes.
+  - title: { tl: Tokwa, en: Tofu }
+    steps:
+      - tl: Iprito ang tokwa sa mainit na mantika, saka hiwain nang pakuwadrado.
+        en: Fry the tokwa in hot oil, then cut into cubes.
+  - title: { tl: Sawsawan, en: Sauce }
+    steps:
+      - tl: Pagsamahin ang bawang, suka, toyo, asin at sibuyas.
+        en: Mix together the garlic, vinegar, soy sauce, salt and onions.
+      - tl: Ihain ang sawsawan kasama ang baboy at tokwa.
+        en: Serve the sauce with the pork and tokwa cubes.
