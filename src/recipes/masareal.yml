@@ -1,0 +1,50 @@
+title: Masareal
+summary:
+  tl: Matamis na pinong mani na hinulma sa mahabang piraso.
+  en: A sweet of finely ground peanuts cut into long strips.
+category: panghimagas
+tags: [masareal, peanuts, candy, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: mani, en: peanuts }
+        note: { tl: may balat pa, en: in the shell }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+        note: { tl: puti, en: white }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+
+review:
+  - Step 1 boils the peanuts in water, but that water is not listed; the listed cup of water is for the syrup.
+  - The post has no photo credit. The text is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: >-
+          Pakuluan ang mani sa tubig habang may balat pa. Kapag luto na, palamigin. Balatan at
+          gilingin nang pino.
+        en: >-
+          Boil the peanuts in water with the shell still on. When done, cool. Shell and grind the
+          peanuts finely.
+      - tl: Gumawa ng syrup na may 1 tasang puting asukal at 1 tasang tubig.
+        en: Prepare a syrup of 1 cup white sugar and 1 cup water.
+      - tl: Bago lumapot ang syrup, ilagay ang giniling na mani at patuloy na haluin hanggang lumapot.
+        en: Before the syrup thickens, add the ground peanuts and keep on stirring until thick.
+      - tl: Alisin sa apoy at ibuhos sa manipis na baking sheet.
+        en: Remove from heat and pour over a thin baking sheet.
+      - tl: Patagin ang ibabaw. Hiwain sa mahahabang parihaba na 1 pulgada por 5 pulgada.
+        en: Flatten the surface. Cut into 1 inch by 5 inches rectangular strips.
+      - tl: Balutin ang bawat piraso sa puting papel, kung gusto.
+        en: Wrap each piece in white paper, if so desired.
+
+notes:
+  - tl: 5 araw lang ang itatagal nito. Para manatiling sariwa ang lasa, puwedeng ilagay sa ref.
+    en: Shelf life is only 5 days. For the delicacy to taste fresh, it can be refrigerated.
