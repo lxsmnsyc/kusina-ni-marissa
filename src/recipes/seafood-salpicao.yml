@@ -1,0 +1,87 @@
+title: Seafood Salpicao
+summary:
+  tl: Hipon, pusit at tahong na ginisa kasama ng gulay at kabute sa oyster sauce.
+  en: Shrimp, squid and mussels stir-fried with vegetables and mushrooms in oyster sauce.
+category: ulam
+tags: [seafood, shrimp, squid, mussels, stir-fry]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/4
+        unit: { tl: kilo, en: kg }
+        item: { tl: hipon, en: shrimp }
+        note: { tl: nilinis, en: cleaned }
+      - amount: 1/4
+        item: { tl: pusit, en: squid }
+        note: { tl: hiniwang pabilog, en: cut into rings }
+      - amount: 1/2
+        item: { tl: tahong, en: mussels }
+        note: { tl: "pinasingawan at inalis sa shell (optional)", en: "steamed and removed from shells (optional)" }
+      - amount: 1
+        item: { tl: sibuyas, en: onion }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 6
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: minced }
+      - amount: 1
+        unit: { tl: hinlalaking laki, en: thumb }
+        item: { tl: luya, en: ginger }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 3
+        unit: { tl: tangkay, en: stalk }
+        item: { tl: dahon ng sibuyas, en: onion leeks }
+        note: { tl: hiniwang pahilis, en: sliced diagonally }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: wansoy, en: coriander }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        item: { tl: bell pepper, en: bell pepper }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 80
+        unit: g
+        item: { tl: snow peas, en: snow peas }
+        note: { tl: tinabasan ang dulo, en: trimmed }
+      - amount: 100
+        unit: g
+        item: { tl: baby corn, en: young corn }
+        note: { tl: hinati, en: halved }
+      - amount: 100
+        unit: g
+        item: { tl: shiitake mushrooms, en: shiitake mushrooms }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 4
+        unit: { tl: kutsara, en: tbsp }
+        item: oyster sauce
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: vegetable oil }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - The text reads like a filipinostylerecipe post and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The squid ("1/4 squid") and mussels ("1/2 mussels") have no unit in the post. They are probably 1/4 kilo and 1/2 kilo, but this was not guessed. Please check.
+  - '"80 grams pieces snow peas" was read as 80 g snow peas.'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa wok, initin ang mantika at igisa ang luya, bawang at sibuyas.
+        en: In a wok, heat oil then sauté ginger, garlic and onion.
+      - tl: Ilagay ang baby corn at kabute at i-stir fry nang 3 minuto.
+        en: Add young corn, mushroom then stir fry for 3 minutes.
+      - tl: Ibuhos ang tubig at pakuluin, saka ilagay ang seafood at hinaan ang apoy nang 3 minuto.
+        en: Pour water and bring to boil then add seafood and simmer for 3 minutes.
+      - tl: Ilagay ang oyster sauce, asin at paminta ayon sa panlasa.
+        en: Add oyster sauce, salt and pepper according to taste.
+      - tl: Ilagay ang snow peas, dahon ng sibuyas, wansoy at bell pepper at lutuin pa nang 3 minuto.
+        en: Add snow peas, onion leeks, coriander and bell pepper then cook for another 3 minutes.
+      - tl: Ilipat sa serving plate at lagyan ng natirang wansoy sa ibabaw.
+        en: Transfer to serving plate then garnish with remaining coriander.
