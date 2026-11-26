@@ -1,0 +1,81 @@
+title:
+  tl: Halaan with Kangkong sa Chili at Tausi
+  en: Clams with Kangkong in Chili and Black Bean Sauce
+summary:
+  tl: Halaan at kangkong sa maanghang at matamis na sarsang tausi.
+  en: Clams and kangkong in a sweet and spicy black bean sauce.
+category: ulam
+tags: [clams, halaan, seafood, kangkong, black beans]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: halaan, en: clams (halaan) }
+      - amount: 1
+        unit: { tl: bungkos, en: bundle }
+        item: { tl: kangkong, en: kangkong }
+        note: { tl: hiwalay ang dahon sa tangkay, en: leaves separated from stalks }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tausi, en: black beans (tausi) }
+        note: { tl: sinala, en: drained }
+      - amount: 1
+        unit: { tl: hinlalaki, en: thumb }
+        item: { tl: luya, en: ginger }
+        note: { tl: "binalatan, hiniwang manipis na strip", en: "peeled, cut into thin strips" }
+      - amount: 1
+        item: { tl: maliit na sibuyas, en: small onion }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 2-3
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: red chili flakes, en: red chili flakes }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: parsley flakes, en: parsley flakes }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: cornstarch, en: cornstarch }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: sweet chili sauce, en: sweet chili sauce }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: 2 hanggang 3 kutsara, en: 2 to 3 tbsp }
+      - item: { tl: asin, en: salt }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: tubig, en: water }
+        note: { tl: "3/4 hanggang 1 tasa para sa sarsa, at 1/4 tasa para sa cornstarch", en: "3/4 to 1 cup for the sauce, and 1/4 cup for the cornstarch" }
+
+review:
+  - The text reads like Eva's Filipino & International Cooking and is not in Marissa's usual style, so it may be copied. It comes right after many posts credited to that page and shares its wording. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Water is used in the steps but was not listed. It was added to the ingredients with the amounts from the steps.
+  - The amount of cooking oil (2 to 3 tbsp) comes from the steps and was put in the note.
+  - '"cornstrach" was corrected to "cornstarch".'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ilagay ang halaan sa plastic container na may takip, takpan ng tubig at hayaang nakababad nang ilang oras para ilabas ng halaan ang buhangin. Itapon ang tubig-dagat, palitan nang madalas ang tubig, hugasan at salain.
+        en: Place the clams in a plastic container with a lid, cover with water and let sit for several hours to allow the clams to expel sand. Discard the sea water, change the water frequently, wash and drain.
+      - tl: Sa wok, painitin ang 2 hanggang 3 kutsara ng mantika sa mataas na apoy. Ilagay ang bawang at luya at i-stir cook nang mga kalahating minuto.
+        en: In a wok, heat 2 to 3 tbsp of cooking oil over high heat. Add the garlic and ginger and stir cook for about half a minute.
+      - tl: Ilagay ang sibuyas at i-stir cook pa nang isang minuto.
+        en: Add the onion and stir cook for another minute.
+      - tl: Ilagay ang tausi, chili flakes, parsley flakes at sweet chili sauce at ituloy ang pag-stir cook nang isa pang minuto. Gamit ang sandok, idiin sa wok nang ilang beses para madurog ang ilang tausi.
+        en: Add the black beans, chili flakes, parsley flakes and sweet chili sauce and continue to stir cook for another minute. Using a ladle, press against the wok a few times to mash some of the black beans.
+      - tl: Ibuhos ang 3/4 hanggang 1 tasang tubig, saka ilagay ang halaan at tangkay ng kangkong. I-stir cook nang isang minuto.
+        en: Add about 3/4 to 1 cup of water, then add the clams and the kangkong stalks. Stir cook for about a minute.
+      - tl: Takpan at lutuin nang 2 hanggang 3 minuto o hanggang magsimulang bumuka ang halaan.
+        en: Let it cook covered for 2 to 3 minutes or until the clams start to open.
+      - tl: Kapag bumuka na ang halaan, ilagay ang dahon ng kangkong at ituloy ang pag-stir cook nang 3 hanggang 5 minuto.
+        en: Once the clams start to open, add the kangkong leaves and continue to stir cook for 3 to 5 minutes.
+      - tl: Lagyan ng cornstarch na tinunaw sa 1/4 tasang tubig para lumapot ang sarsa.
+        en: Thicken the sauce with the cornstarch diluted in 1/4 cup of water.
+      - tl: Ayusin ang alat kung kailangan at lutuin pa nang kalahating minuto o hanggang maluto ang gulay. Ihain kasama ng kanin.
+        en: Correct the saltiness if required and cook for another half a minute or until the vegetables are cooked. Serve with rice.
