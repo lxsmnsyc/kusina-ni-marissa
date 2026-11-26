@@ -1,0 +1,87 @@
+title: Cherry Chocolate Chip Pie
+summary:
+  tl: No-bake na pie na may graham crust at palamang marshmallow, whipped cream at cherry chocolate.
+  en: A no-bake pie with a graham crust and a filling of marshmallow, whipped cream and cherry chocolate.
+category: panghimagas
+tags: [pie, no-bake, marshmallow, chocolate, graham]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Palaman, en: Filling }
+    items:
+      - amount: 24
+        item: marshmallows
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: gatas, en: milk }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: heavy whipping cream
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla extract
+      - amount: 1
+        unit: { tl: bar, en: bar }
+        item: cherry chocolate
+        note: { tl: "3.2 oz, o anumang tsokolate", en: "3.2 oz, or chocolate of your choice" }
+      - item: food coloring
+        note: { tl: kung gusto, en: optional }
+  - title: { tl: Crust, en: Crust }
+    items:
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: graham cracker crumbs
+      - amount: 7
+        unit: { tl: kutsara, en: tbsp }
+        item: unsalted butter
+        note: { tl: "tinunaw, at kaunti pa pampahid sa pie pan", en: "melted, plus a little more for the pie pan" }
+
+review:
+  - The text is a first-person American blog post (gluten-free "Smoreables by Kinnikinnick" crumbs, standing mixer) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The album's description thanks recipe websites (delish.com, crazyforcrust.com) for its recipes, and every other post in it links to one.
+  - The post stops after folding the whipped cream into the marshmallow mixture. The last steps (fold in the chopped chocolate, fill the crust, chill until set) were completed from the ingredient list. Please check them and the chilling time.
+  - The graham cracker crumb amount has no unit in the post ("1 ½"); cups was assumed. The note about making gluten-free crumbs from Kinnikinnick Smoreables was moved to notes.
+  - Food coloring is mentioned in the steps but not listed; it was added as optional.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Crust, en: Crust }
+    steps:
+      - tl: >-
+          Pahiran ng butter ang 9-inch na pie pan (regular, hindi deep dish). Gamit ang mixer,
+          paghaluin ang graham cracker crumbs at tinunaw na butter.
+        en: >-
+          Lightly grease a 9-inch regular-depth (not deep-dish) pie pan with butter. Using a mixer
+          (preferably a stand mixer with the paddle attachment), combine the graham cracker crumbs
+          and melted butter.
+      - tl: Idiin sa pan gamit ang daliri para mabuo ang crust. Ilagay sa freezer nang 10-15 minuto.
+        en: Press into the greased pan with your fingers to form a crust. Freeze to set, about 10-15 minutes.
+  - title: { tl: Palaman, en: Filling }
+    steps:
+      - tl: >-
+          Sa double boiler, o sa metal na mangkok sa ibabaw ng kumukulong tubig, paghaluin ang
+          marshmallows at gatas. Haluin nang madalas hanggang matunaw nang husto, at itabi.
+        en: >-
+          In a double boiler, or a metal bowl over a pan of water, combine the marshmallows and
+          milk. Stirring often, let the marshmallows melt fully, then set aside.
+      - tl: >-
+          Gamit ang mixer na may whisk, batihin ang heavy cream, vanilla at food coloring kung
+          gusto. Ihalo sa marshmallow mixture. Kung naghiwalay ang marshmallow at gatas, ayos lang;
+          haluin lang lahat.
+        en: >-
+          Using a stand mixer with the whisk attachment (or a hand mixer), whip the heavy cream,
+          vanilla and food coloring if using. Fold into the marshmallow mixture. If the marshmallow
+          and milk have separated, don't worry; just mix it all together.
+      - tl: Hiwain ang cherry chocolate at ihalo sa palaman.
+        en: Chop the cherry chocolate and fold it into the filling.
+      - tl: Ibuhos sa crust at palamigin sa refrigerator hanggang tumigas.
+        en: Pour into the crust and refrigerate until set.
+
+notes:
+  - tl: >-
+      Sa orihinal, gluten-free na Smoreables ng Kinnikinnick ang dinurog para sa crumbs (mga isang
+      pakete sa food processor).
+    en: >-
+      The original used gluten-free Kinnikinnick Smoreables, about one package processed to fine
+      crumbs in a food processor.
