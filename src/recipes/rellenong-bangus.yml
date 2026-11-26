@@ -1,0 +1,91 @@
+title: Rellenong Bangus
+summary:
+  tl: Bangus na tinanggalan ng laman, ginisa kasama ng gulay at ham, ibinalik sa balat at piniritong ginintuang kayumanggi.
+  en: Milkfish with the meat removed, sautéed with vegetables and ham, stuffed back into its skin and fried golden brown.
+category: ulam
+tags: [bangus, fish, stuffed, fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        item: { tl: malaking bangus, en: big bangus (milkfish) }
+      - amount: 3
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad nang pino, en: minced }
+      - amount: 1
+        item: { tl: sibuyas, en: onion }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 2
+        item: { tl: kamatis, en: tomatoes }
+        note: { tl: hiniwang pakuwadrado, en: diced }
+      - amount: 1
+        item: { tl: itlog, en: egg }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: katas ng lemon, en: lemon juice }
+      - amount: 1
+        item: { tl: maliit na carrot, en: small carrot }
+        note: { tl: hiniwang pino, en: finely chopped }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 4
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: cooking oil }
+      - item: ham
+        note: { tl: hiniwang pino, en: finely chopped }
+      - item: { tl: pasas, en: raisins }
+      - item: { tl: lutong green peas, en: cooked peas }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - The text reads like a Filipino cooking site (Panlasang Pinoy style, with an "Estimated cooking time" line) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The steps use 1/2 cup of water, which is not in the ingredients; it was left in the step only.
+  - No amounts are given for the ham, raisins and peas.
+  - The post gives an estimated cooking time of 1 hour (prepMinutes and cookMinutes were not set).
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Kaliskisan at alisin ang bituka ng bangus.
+        en: Scale the bangus and remove the intestines.
+      - tl: >-
+          Gamit ang napakatalim na kutsilyo, dahan-dahang alisin ang laman ng isda mula sa balat sa
+          pamamagitan ng butas sa ilalim ng ulo.
+        en: >-
+          With a very sharp knife, slowly remove the meat of the fish from the skin through the
+          opening cavity below the head.
+      - tl: >-
+          Alisin ang tinik sa pamamagitan ng pagputol ng buto sa base ng buntot at ulo. Gumamit ng
+          mahabang kutsara para kayurin ang lahat ng laman mula sa balat.
+        en: >-
+          Remove the spine by snapping off the bone at the base of the tail and head. Use a long
+          spoon to scrape all the meat from the skin.
+      - tl: I-marinate ang ulo at balat sa katas ng lemon, toyo at paminta.
+        en: Marinate the head and skin in lemon juice, soy sauce and pepper.
+      - tl: Pakuluin sa 1/2 tasang tubig ang laman ng bangus na may kaunting asin nang 5 minuto.
+        en: Boil the bangus meat in 1/2 cup of water with some salt for 5 minutes.
+      - tl: >-
+          Igisa ang bawang at sibuyas hanggang bahagyang pumula, saka ilagay ang kamatis at carrots
+          hanggang lumambot.
+        en: >-
+          Sauté the garlic and onions until slightly brown, then add the tomatoes and carrots until
+          tender.
+      - tl: >-
+          Ilagay ang hiniwang ham, lutong peas, pasas at laman ng bangus sa timpla. Lutuin nang
+          karagdagang 5 minuto. Timplahan ng asin at paminta.
+        en: >-
+          Add the chopped ham, cooked peas, raisins and the bangus meat to the mixture. Cook for an
+          additional 5 minutes. Salt and pepper to taste.
+      - tl: Ilagay ang binating itlog sa ginisa at haluing mabuti.
+        en: Add a beaten egg to the sauté and mix well.
+      - tl: Ipalaman ang timpla sa loob ng balat at ulo ng bangus. Tahiin ang butas kung kailangan.
+        en: Stuff the mixture inside the bangus skin and head. Sew the cavity if needed.
+      - tl: Iprito sa mantika hanggang ginintuang kayumanggi.
+        en: Fry in oil until golden brown.
+      - tl: Hiwain nang bahagyang pahilis (1 1/2 pulgada ang kapal) at ihain.
+        en: Slice slightly diagonally (1 1/2 inch thick) and serve.
