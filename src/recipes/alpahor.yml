@@ -1,0 +1,72 @@
+title: Alpahor
+subtitle: Pinindot / Ginataang Halo-halo
+summary:
+  tl: Ginataang bilo-bilo na may saba, camote, gabi at sago.
+  en: Coconut milk dessert of glutinous rice balls with saba banana, sweet potato, taro and sago.
+category: panghimagas
+tags: [ginataan, bilo-bilo, glutinous rice, coconut milk]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: glutinous rice powder
+      - amount: 1
+        unit: { tl: matangkad na lata, en: tall can }
+        item: { tl: gata, en: coconut milk }
+        note: { tl: o gata mula sa 2 niyog, en: or milk from 2 coconuts }
+      - amount: 4
+        unit: { tl: piraso, en: piece }
+        item: { tl: saging na saba, en: saba bananas }
+      - amount: 3
+        unit: { tl: piraso, en: piece }
+        item: camote
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: sago
+      - amount: 3
+        unit: { tl: piraso, en: piece }
+        item: { tl: gabi o ube, en: taro or ube }
+      - amount: 2
+        unit: { tl: piraso, en: piece }
+        item: { tl: dahon ng pandan, en: pandan leaves }
+      - amount: 1/2
+        unit: { tl: kilo, en: kg }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: vanilla
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+        note: { tl: "para sa malagkit, dagdagan kung kailangan", en: "for the glutinous rice dough, add more if needed" }
+
+review:
+  - The title in the post was "Marissa Herrera ALPAHOR / PININDOT / Ginataang Halo-halo". The name suggests this is Marissa's own recipe, so no "may be copied" warning was added.
+  - Another post in this album, "Alpahol", is a different, simpler version of this dish.
+  - The sago is listed but never used in the steps. It was probably meant to go in with the bilo-bilo and fruit.
+  - The post does not say how to shape or cook the bilo-bilo before step 5, how long to boil the vegetables, or how much extra glutinous rice powder to dissolve in step 7.
+  - The 2 cups of water used for the glutinous rice dough was not in the ingredients; it was added.
+  - Steps 1 and 2 were joined on one line in the post; they were split.
+  - The English translation was written during conversion. The text was already mostly Tagalog.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Ilagay sa isang bowl ang powder na malagkit. Lagyan ng 2 cups na tubig. Halu-haluin. Lagyan pa ng tubig kung kinakailangan. Imasa hanggang sa wala nang powder na nakikita.
+        en: Put the glutinous rice powder in a bowl. Add 2 cups of water and stir. Add more water if needed. Knead until no powder is visible.
+      - tl: Hiwain ang saba, camote at gabi nang pa-cube. Hiwain ang dahon ng pandan nang mga 1 inch ang haba.
+        en: Cut the saba, camote and gabi into cubes. Cut the pandan leaves into pieces about 1 inch long.
+      - tl: Sa isang kaserola, pakuluan ang gata. Kung niyog ang gagamitin, pakuluan ang ikalawang piga na gata. Kasamang pakuluan ang pandan. Hayaang kumulo nang mga 5 minuto. Halu-haluin para hindi mamuo ang gata.
+        en: In a saucepan, boil the coconut milk. If using fresh coconuts, boil the second extraction of coconut milk. Boil the pandan along with it. Let it simmer for about 5 minutes. Stir so the coconut milk does not curdle.
+      - tl: Alisin ang mga dahon ng pandan na inilagay.
+        en: Remove the pandan leaves.
+      - tl: Ilagay ang bilo-bilo o yung malagkit na binilog-bilog, saba, camote at gabi. Hayaang kumulo.
+        en: Add the bilo-bilo (the glutinous dough rolled into balls), saba, camote and gabi. Let it simmer.
+      - tl: Timplahan ng asukal ayon sa inyong panlasa. Ilagay na rin ang vanilla.
+        en: Sweeten with sugar to your taste. Add the vanilla too.
+      - tl: Magtunaw ng glutinous rice powder sa kaunting tubig at ilagay sa niluluto para lumapot ang sabaw.
+        en: Dissolve glutinous rice powder in a little water and add it to the pot to thicken the sauce.
+      - tl: Palamigin bago ihain.
+        en: Let cool before serving.
