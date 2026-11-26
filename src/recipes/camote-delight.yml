@@ -1,0 +1,54 @@
+title:
+  tl: Camote Delight
+  en: Camote Delight
+summary:
+  tl: Minasang kamote na hinaluan ng creamy na timpla ng evaporated milk at pula ng itlog, nilalagay sa paper cup at ni-chill.
+  en: Mashed sweet potato mixed with a creamy evaporated milk and egg yolk custard, spooned into paper cups and chilled.
+category: panghimagas
+tags: [sweet potato, camote, custard, chilled]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: camote
+        note: { tl: "pinakuluan, binalatan at minasa", en: "boiled, peeled and mashed" }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: all-purpose flour, en: all-purpose flour }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1/2
+        unit: { tl: stick, en: stick }
+        item: { tl: mantikilya, en: butter }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: evaporated milk
+      - amount: 3
+        item: { tl: pula ng itlog, en: egg yolks }
+      - item: { tl: dagdag na malamig na mantikilya, en: extra chilled butter }
+        note: { tl: pang-garnish, en: for garnish }
+
+review:
+  - The text reads like a recipe website (the heading "Camote Delight Cooking Instructions" and the odd quote marks) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The stick of butter is listed as "1/2 stick", but the method does not say how much of the butter goes into the custard and how much on top; "top with butter" uses the extra chilled butter.
+  - The paper cups are used in the method but not listed; they were left out of the ingredients.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa makapal na kaserola, ilagay ang harina, asukal at gatas, at haluing mabuti para matunaw ang harina at asukal.
+        en: In a heavy saucepan, place the flour, sugar and milk, then stir well to dissolve the flour and sugar.
+      - tl: Lutuin sa mahinang apoy habang patuloy na hinahalo. Idagdag ang mantikilya at pula ng itlog, haluin nang walang tigil hanggang lumapot, pagkatapos alisin sa apoy.
+        en: Cook the mixture over low heat, stirring constantly. Add the butter and egg yolks, stirring constantly until thickened, then remove from the heat.
+      - tl: Ilipat sa maliit na mangkok at takpan ng plastic wrap para hindi masunog ang ibabaw, at hayaang lumamig.
+        en: Transfer to a small bowl and cover with plastic wrap to prevent scorching, and let it cool.
+      - tl: Balatan at hiwain ang pinakuluang camote at ilagay sa hiwalay na mangkok. Masahin gamit ang tinidor hanggang makinis.
+        en: Peel and slice the boiled sweet potato (camote) and place in a separate bowl. Mash with a fork until smooth.
+      - tl: Idagdag ang butter mixture sa minasang camote at haluing mabuti.
+        en: Add the butter mixture to the mashed camote and mix well.
+      - tl: Isandok sa paper cups, lagyan ng mantikilya sa ibabaw, at i-chill nang 30 minuto bago ihain.
+        en: Spoon into paper cups, top with butter, and chill for 30 minutes, then serve.
