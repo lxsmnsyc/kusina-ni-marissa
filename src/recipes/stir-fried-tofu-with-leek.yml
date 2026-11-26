@@ -1,0 +1,58 @@
+title: Stir-fried Tofu with Leek
+summary:
+  tl: Pritong tokwa na ginisa kasama ng hipon, leek at fermented yellow bean sauce.
+  en: Fried tofu stir-fried with shrimp, leek and fermented yellow bean sauce.
+category: ulam
+tags: [tofu, shrimp, leek, stir-fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 5
+        unit: { tl: piraso, en: piece }
+        item: { tl: tokwa, en: tofu }
+        note: { tl: hiniwa sa maliliit na piraso, en: cut into small pieces }
+      - amount: 6-8
+        item: { tl: hipon, en: shrimp }
+        note: { tl: binalatan at nilinis, en: shelled and deveined }
+      - amount: 3
+        unit: { tl: tangkay, en: stalk }
+        item: leek
+        note: { tl: hiniwa sa 2-inch na piraso, en: "cut into 2-inch strips" }
+      - amount: 4
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: fermented yellow bean sauce
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: toyo, en: soy sauce }
+      - item: { tl: asukal, en: sugar }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: white pepper powder, en: white pepper powder }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: mantika, en: oil }
+        note: { tl: pangluto, en: for cooking }
+
+review:
+  - The text reads like an English-language Asian cooking site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The steps use oil, but the post does not list it or give an amount; it was added to the ingredients without an amount.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Iprito ang tokwa hanggang maging light brown at itabi.
+        en: Fry the tofu pieces to light brown and set aside.
+      - tl: Sa kawali, maglagay ng mantika at igisa ang tinadtad na bawang hanggang maging golden brown.
+        en: In a wok, add oil and stir fry the chopped garlic until golden brown.
+      - tl: Ilagay ang hipon at ang puting bahagi (bulb) ng leek. Haluin nang tuloy-tuloy sa loob ng 1 minuto.
+        en: Add the shrimp and the bulbs of the leek. Stir constantly for 1 minute.
+      - tl: Ilagay ang pritong tokwa.
+        en: Add the fried tofu pieces.
+      - tl: Ilagay ang lahat ng pampalasa at ang natitirang leek (ang berdeng bahagi) at i-stir fry nang 2 minuto.
+        en: Add all the seasoning and the rest of the leek (leafy part) and stir fry for 2 minutes.
+      - tl: Ihain nang mainit.
+        en: Serve hot.
