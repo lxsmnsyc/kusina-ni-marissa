@@ -1,0 +1,58 @@
+title: { tl: Inihurnong Bangus, en: Baked Bangus (Milkfish) }
+summary:
+  tl: Bangus na pinahiran ng lemon, mayonnaise at bawang, nilagyan ng keso at ibinake.
+  en: Milkfish brushed with lemon, mayonnaise and garlic, topped with cheese and baked.
+category: ulam
+tags: [bangus, milkfish, fish, baked, seafood]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        item: { tl: malaking bangus, en: large bangus (milkfish) }
+        note: { tl: walang tinik, en: deboned }
+      - amount: 1/4
+        unit: { tl: hiwa, en: slice }
+        item: { tl: butter, en: butter }
+      - amount: 1
+        unit: { tl: kurot, en: pinch }
+        item: { tl: asin at white pepper, en: salt and white pepper }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: katas ng lemon, en: lemon juice }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: mayonnaise
+      - amount: 5
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad nang pino, en: minced }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: Parmesan cheese, en: Parmesan cheese }
+        note: { tl: ginadgad, en: grated }
+
+review:
+  - The text reads like an American cooking site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The raw text was run together ("1 largeBangus", "1/4 sliceButter", "1/4 cupMayonnais", "e5 cloveGarlic"). It was split, "Mayonnais" was corrected to "mayonnaise", and "e5 clove" was read as 5 cloves of garlic. Please check the garlic amount.
+  - The oven temperature is written as "300°" with no unit (F or C). It was kept as written.
+  - Foil is used in the steps but is not listed as an ingredient.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: I-preheat ang oven sa 300°.
+        en: Preheat the oven to 300°.
+      - tl: Sukatin sa foil ang lugar na sasakupin ng isda at pahiran ng butter ang paligid. Ilatag ang isda sa foil.
+        en: Measure the space the fish will occupy on a foil and dab butter around. Lay the fish on the foil.
+      - tl: Gamit ang brush, pahiran ang isda ng katas ng lemon, saka timplahan ng asin at white pepper. Pagkatapos, lagyan ng butter ang isda.
+        en: Using a brush, paint the fish with the lemon juice, and then season with salt and white pepper. Then dab the fish with butter.
+      - tl: Sa isang bowl, paghaluin ang tinadtad na bawang at mayonnaise, at ipahid ito sa isda.
+        en: In a bowl, mix the minced garlic and mayonnaise together and then paint the fish with the mixture.
+      - tl: >-
+          Budburan ng maraming ginadgad na keso ang buong isda (puwedeng isama ang ulo), at i-bake
+          nang 5-10 minuto, ayon sa gustong luto.
+        en: >-
+          Sprinkle a generous amount of grated cheese all over the fish (your choice to include the
+          head), and then bake for 5-10 minutes, however cooked you prefer.
