@@ -1,0 +1,36 @@
+title: Binatog
+summary:
+  tl: Pinakuluang puting mais na may asukal at ginayat na niyog sa ibabaw.
+  en: Boiled white corn with sugar and shredded coconut on top.
+category: merienda
+tags: [corn, coconut, boiled, street food]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - item: { tl: puting mais, en: white corn }
+        note: { tl: ayon sa nais na dami, en: desired amount }
+      - item: { tl: asin, en: salt }
+        note: { tl: "kaunti, optional", en: "a little, optional" }
+      - item: { tl: puti o brown sugar, en: white or brown sugar }
+      - item: { tl: ginayat na niyog, en: shredded coconut }
+
+review:
+  - The post is a short paragraph with no amounts, so the ingredients have none.
+  - The post credits the photo to www.ascientistinthekitchen.net; the text may come from the same site. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post says nothing about the corn kernels beyond boiling "until the kernels start to break out".
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Pakuluan ang puting mais sa tubig (lagyan ng kaunting asin kung nais) hanggang magsimulang pumutok ang mga butil.
+        en: Boil the white corn in water (add a little salt, if desired) until the kernels start to break out.
+      - tl: Patuluin at ihain nang mainit sa isang bowl.
+        en: Drain and serve warm in a bowl.
+      - tl: Budburan ng puti o brown sugar ang mais at lagyan ng ginayat na niyog sa ibabaw.
+        en: Sprinkle white or brown sugar over the corn and top with shredded coconut.
+
+notes:
+  - tl: Ang binatog ay sikat na meryendang Pilipino na ibinebenta ng mga tindero na naglalako gamit ang kanilang kariton na kahoy.
+    en: Binatog is a popular Philippine snack sold by vendors who roam the streets with their wooden carts.
