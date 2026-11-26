@@ -1,0 +1,72 @@
+title: Pineapple Upside Down Cake
+summary:
+  tl: Cake na inihurno sa ibabaw ng pineapple rings at brown sugar butter, binaligtad at nilagyan ng cherries.
+  en: Cake baked over pineapple rings and a brown sugar butter layer, then inverted and topped with cherries.
+category: panghimagas
+tags: [pineapple, cake, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Cake, en: Cake }
+    items:
+      - amount: 100
+        unit: g
+        item: butter
+        note: { tl: tinunaw, en: melted }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: white sugar, en: white sugar }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: flour
+      - amount: 2 1/4
+        unit: { tl: kutsarita, en: tsp }
+        item: baking powder
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla extract
+      - amount: 2
+        item: { tl: itlog, en: eggs }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: syrup ng pineapple, en: pineapple syrup }
+  - title: { tl: Toppings, en: Toppings }
+    items:
+      - amount: 50
+        unit: g
+        item: butter
+        note: { tl: pinalambot, en: softened }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: brown sugar
+      - amount: 7
+        item: { tl: pineapple rings, en: pineapple rings }
+        note: { tl: pinatuyo, en: drained }
+      - item: { tl: candied cherries, en: candied cherries }
+
+review:
+  - The text reads like a Filipino recipe blog and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Step 2 says "butter and sugar" for the topping; it was read as the brown sugar from the toppings list (guess).
+  - The ingredients say "candied cherries" but step 4 says "glazed cherries"; kept as written.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Paghaluin ang lahat ng sangkap ng cake hanggang maging makinis ang batter, saka itabi.
+        en: Mix all cake ingredients together until the batter is smooth then set it aside.
+      - tl: >-
+          Ilagay ang butter at asukal sa mixing bowl at gamit ang mixer, haluin hanggang maging
+          creamy at malambot. Ikalat ang halo na ito sa ilalim at gilid ng 9 pulgadang bilog na baking
+          pan.
+        en: >-
+          Place butter and sugar in a mixing bowl then using a mixer, mix it until creamy and soft.
+          Spread this mixture in the bottom and sides of a 9 inch round baking pan.
+      - tl: Ilagay ang mga pineapple sa ilalim ng pan, saka ibuhos ang batter.
+        en: Place pineapples on the bottom of the pan then pour the batter.
+      - tl: >-
+          I-bake sa 180C na pre-heated na oven nang 35 minuto, saka palamigin nang 5 minuto bago alisin
+          sa pan. Kapag nabaligtad na, lagyan ng glazed cherries sa ibabaw at ihain.
+        en: >-
+          Bake in a 180C preheated oven for 35 minutes then let it cool for 5 minutes before removing it
+          from the pan. Once inverted add the glazed cherries on top then serve.
