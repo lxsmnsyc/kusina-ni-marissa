@@ -1,0 +1,61 @@
+title:
+  tl: Nilasing na Hipon in Butter Garlic Sauce
+  en: Drunken Shrimp in Butter Garlic Sauce
+summary:
+  tl: Hipon na binabad sa beer at niluto sa butter at bawang.
+  en: Shrimp soaked in beer and cooked in a butter and garlic sauce.
+category: ulam
+tags: [shrimp, seafood, beer, butter, garlic]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: hipon (medium hanggang malaki), en: shrimp (medium to large) }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: beer
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tinunaw na butter, en: melted butter }
+      - amount: 1
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: minced }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: brown sugar, en: brown sugar }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: cornstarch
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: tubig, en: water }
+        note: { tl: pantunaw ng cornstarch, en: to dissolve the cornstarch }
+
+review:
+  - The text reads like a recipe blog post and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Water is used in step 6 ("tininaw na cornstarch") but not listed. It was added with no amount.
+  - Typos were fixed from "Linising" to "Linisin". "pinagpaparan" was changed to "pinagbabaran" (a guess).
+  - The English translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Linisin mabuti ang hipon. Alisin ang sungot o balbas nito.
+        en: Clean the shrimp well. Remove the whiskers.
+      - tl: Ibabad ang hipon sa beer ng 30 minuto.
+        en: Soak the shrimp in the beer for 30 minutes.
+      - tl: Sa isang kawali, i-prito ang bawang sa butter hanggang sa mag-golden brown ang kulay. Hanguin sa isang lalagyan.
+        en: In a pan, fry the garlic in the butter until golden brown. Remove to a dish.
+      - tl: Isunod na ilagay ang hipon kasama na ang beer na pinagbabaran at timplahan ng asin, paminta at brown sugar. Halu-haluin.
+        en: Next, add the shrimp with the beer it soaked in and season with salt, pepper and brown sugar. Stir.
+      - tl: Takpan at hayaang maluto ng mga 2 minuto.
+        en: Cover and cook for about 2 minutes.
+      - tl: Tikman ang sauce at i-adjust ang lasa.
+        en: Taste the sauce and adjust the flavor.
+      - tl: Ilagay ang tininaw na cornstarch para lumapot ang sauce.
+        en: Add the dissolved cornstarch to thicken the sauce.
+      - tl: Hanguin sa isang lalagyan at ibudbod sa ibabaw ang toasted garlic na ginawa.
+        en: Transfer to a dish and sprinkle the toasted garlic on top.
