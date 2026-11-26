@@ -1,0 +1,80 @@
+title:
+  tl: Palitaw with Yema
+  en: Palitaw with Yema
+summary:
+  tl: Palitaw na may palamang yema, pinalutang sa kumukulong tubig at ginulungan sa niyog, asukal at linga.
+  en: Palitaw filled with yema, boiled until it floats and rolled in coconut, sugar and sesame seeds.
+category: panghimagas
+tags: [palitaw, yema, glutinous rice, coconut, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Palitaw, en: Palitaw }
+    items:
+      - amount: 1/2
+        unit: { tl: kilo, en: kg }
+        item: { tl: malagkit na harina, en: glutinous rice flour (sweet rice or malagkit flour) }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+        note: { tl: mas mainam na pandan-flavored (pinakuluan ang tubig kasama ang dahon ng pandan), en: "pandan-flavored preferred (made by boiling water with pandan leaves)" }
+      - item: { tl: asin, en: salt }
+        note: { tl: kurot, en: a pinch }
+  - title: { tl: Yema, en: Yema }
+    items:
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: { tl: condensed milk, en: condensed milk }
+        note: { tl: 300 ml, en: 300 ml }
+      - amount: 3
+        item: { tl: malaking pula ng itlog, en: large egg yolks }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantikilya, en: butter }
+      - amount: 1
+        unit: { tl: balat, en: rind }
+        item: { tl: lemon, en: lemon }
+  - title: { tl: Pambalot, en: Dredge }
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: sariwang kinudkod na niyog, en: fresh grated coconut }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: asukal, en: sugar }
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: linga, en: sesame seeds }
+        note: { tl: tinoasted, en: toasted }
+
+review:
+  - The text reads like a recipe website (it has page junk, "34", which was removed) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The salt is used in step 4 but not listed; it was added to the ingredients as "a pinch".
+  - The "Dredge" heading was translated as "Pambalot" in Tagalog; check the wording.
+  - Restructured into step groups (Yema, Palitaw).
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Yema, en: Yema }
+    steps:
+      - tl: Sa non-stick na kawali, tunawin ang mantikilya at idagdag ang condensed milk, pula ng itlog at balat ng lemon.
+        en: Using a non-stick pan, melt the butter and add the condensed milk, egg yolks and lemon rind.
+      - tl: Gamit ang kahoy na sandok, haluin nang tuloy-tuloy hanggang sobrang kapal at nagiging isang buo na maaaring isandok.
+        en: Using a wooden spoon, stir continuously until very thick and like one big mass or lump that can be scooped up with the spoon.
+      - tl: Itabi at palamigin nang lubusan.
+        en: Set aside to cool down completely.
+  - title: { tl: Palitaw, en: Palitaw }
+    steps:
+      - tl: Sa isa pang mangkok, paghaluin ang malagkit na harina at pandan-infused na tubig na may kurot ng asin para makagawa ng masa. Hatiin ang masa sa maliliit na bilog.
+        en: In another bowl, mix glutinous flour and pandan-infused water with a pinch of salt to make a dough. Portion the dough into small balls.
+      - tl: Maglagay ng isang kutsarita ng malamig na yema sa gitna ng masa, isara, at bilugin.
+        en: Scoop a teaspoon of cooled yema and put it in the middle of the dough, then seal to close and form into a ball.
+      - tl: Magpakulo ng tubig sa kaldero at ihulog ang mga bilog para maluto.
+        en: Boil a pot of water and drop in the balls to cook.
+      - tl: Kapag lumutang na ang mga bilog, hanguin.
+        en: Once the balls float, scoop them out.
+      - tl: Igulong ang mga bilog sa pinaghalong niyog, asukal at linga para hindi magdikit-dikit.
+        en: Roll the balls in a mixture of coconut, sugar and sesame seeds to keep them from sticking together.
+      - tl: Ihain at tangkilikin!
+        en: Serve and enjoy!
