@@ -1,0 +1,93 @@
+title: Chicken Feet Caldereta
+summary:
+  tl: Paa ng manok na pinalambot at niluto sa sarsang kamatis at liver spread, may keso.
+  en: Tender chicken feet cooked in a tomato and liver spread sauce, finished with cheese.
+category: ulam
+tags: [chicken feet, caldereta, chicken]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: paa ng manok, en: chicken feet }
+        note: { tl: nilinis at niluto nang husto, en: cleaned and cooked thoroughly }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: suka o pineapple juice, en: vinegar or pineapple juice }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 2
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad nang pino, en: minced }
+      - amount: 1
+        item: { tl: sibuyas, en: onion }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 500
+        unit: g
+        item: tomato sauce
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: liver spread
+        note: { tl: maliit, en: small }
+      - amount: 2
+        item: { tl: katamtamang laking patatas, en: medium potatoes }
+        note: { tl: hiniwang pakuwadrado, en: cubed }
+      - amount: 2
+        item: { tl: pulang at berdeng bell pepper, en: red and green bell pepper }
+        note: { tl: hiniwang pakuwadrado, en: cubed }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: cheddar cheese, en: cheddar cheese }
+        note: { tl: "ginadgad o hiniwang pakuwadrado", en: "grated or cubed" }
+      - item: { tl: mantika, en: cooking oil }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: sabaw, en: broth }
+        note: { tl: kaunti, en: some }
+      - amount: 1
+        item: { tl: katamtamang laking carrot, en: medium carrot }
+        note: { tl: "hiniwang pakuwadrado (opsyonal)", en: "cubed (optional)" }
+      - amount: 2
+        item: { tl: pulang sili (siling labuyo), en: red chili (siling labuyo) }
+        note: { tl: "tinadtad (opsyonal)", en: "chopped (optional)" }
+      - amount: 2
+        item: { tl: dahon ng laurel, en: bay leaf }
+        note: { tl: "(opsyonal)", en: "(optional)" }
+
+review:
+  - The text, with its "Part 1 / Part 2" layout, reads like a Filipino recipe blog (ourfilipinorecipes style) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The "Part 1 / Part 2" layout was restructured into two step groups (Chicken feet, Caldereta).
+  - Step 3 pours "some broth" (the water the feet were cooked in), which is not listed; it was added to the ingredients without an amount.
+  - The vinegar or pineapple juice and the soy sauce are listed but not used in the steps; the bay leaf is also not used in a step.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Paa ng manok, en: Chicken feet }
+    steps:
+      - tl: Linisin nang mabuti ang paa ng manok.
+        en: Clean the chicken feet thoroughly.
+      - tl: >-
+          Lutuin sa mahinang apoy hanggang sobrang lambot. (Niluluto namin ito nang hindi bababa sa 5
+          oras sa mahinang apoy) o gumamit ng pressure cooker, isang oras o mas kaunti lang para
+          makuha ang lambot na gusto mo.
+        en: >-
+          Cook it in low heat until well done. (We cook it at least 5 hours in low heat) or use a
+          pressure cooker, would only take an hour or less to achieve the right tenderness you want.
+  - title: { tl: Caldereta, en: Caldereta }
+    steps:
+      - tl: Sa kawali, magpainit ng mantika at igisa ang bawang at sibuyas hanggang maging transparent.
+        en: In a pan, heat oil and sauté the garlic and onions until translucent.
+      - tl: Ilagay ang lutong paa ng manok at ipagpatuloy ang paggisa hanggang maging light brown.
+        en: Add the cooked chicken feet and continue sautéing until light brown.
+      - tl: Ibuhos ang kaunting sabaw at tomato sauce, saka pakuluin nang 3 minuto.
+        en: Pour some broth and the tomato sauce, then simmer for 3 minutes.
+      - tl: Ilagay ang liver spread, patatas, carrots, sili at bell pepper, saka lutuin nang 2 minuto.
+        en: Add the liver spread, potatoes, carrots, chili and bell pepper, then cook for 2 minutes.
+      - tl: Timplahan ayon sa panlasa, saka ilagay ang ginadgad na keso. Haluin hanggang matunaw ang keso.
+        en: Adjust the seasoning to taste, then add the grated cheese. Mix until the cheese has melted.
+      - tl: Alisin sa apoy at ihain nang mainit kasama ng mainit na kanin.
+        en: Remove from heat, then serve hot with steamed rice.
