@@ -1,0 +1,50 @@
+title: Suman sa Ibus
+summary:
+  tl: Malagkit na kanin at gata na nakalagay sa tubo ng dahon ng buri at pinakuluan.
+  en: Glutinous rice and coconut milk packed into palm leaf tubes and boiled.
+category: panghimagas
+tags: [suman, ibus, malagkit, coconut, boiled]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: malagkit, en: glutinous rice }
+      - amount: 3
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - item: { tl: tubong lalagyan na gawa sa dahon ng buri, en: palm leaf tube containers }
+      - item: { tl: stick na kawayan, en: bamboo picks }
+        note: { tl: "mga 1/3 ng laki ng toothpick", en: "about 1/3 the size of a toothpick" }
+      - item: { tl: buri, en: buri }
+        note: { tl: "pantali, hiniwang strips", en: "strips, for tying" }
+
+review:
+  - The palm leaf tubes, bamboo picks and buri strips are used in the steps but were not listed; they were added to the ingredients with no amounts.
+  - The water for soaking and boiling is not listed and no amount is given.
+  - The post has no photo credit. The text is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Ibabad ang malagkit sa tubig hanggang mamaga ang mga butil.
+        en: Soak the glutinous rice in water until the grains are swollen.
+      - tl: Hugasan ang bigas at patuyuin.
+        en: Wash the rice and drain.
+      - tl: Ilagay ang asin at gata.
+        en: Add the salt and coconut milk.
+      - tl: Punuin ng 2/3 ang mga tubong lalagyan na gawa sa dahon ng buri.
+        en: Fill 2/3 of the palm tube containers.
+      - tl: Isara ang bukana ng tubo sa pamamagitan ng pagtusok ng stick na kawayan sa magkabilang dulo.
+        en: Close the opening of the tube by pinning the ends together with a bamboo pick.
+      - tl: Itali ang bawat suman ng strips ng buri.
+        en: Tie each suman with strips of buri.
+      - tl: Ayusin sa malalim na kaldero na may tubig at takpan ang mga lalagyan.
+        en: Arrange in a deep kettle with water and cover the containers.
+      - tl: Pakuluin ang suman nang dalawang oras o hanggang maluto.
+        en: Boil the suman for two hours or until cooked.
