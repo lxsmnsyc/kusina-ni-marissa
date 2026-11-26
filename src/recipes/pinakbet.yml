@@ -1,0 +1,89 @@
+title: Pinakbet
+summary:
+  tl: Gulay na may baboy at hipon, niluto sa bagoong.
+  en: Mixed vegetables with pork and shrimp, cooked in shrimp paste.
+category: ulam
+tags: [vegetables, pork, shrimp, bagoong]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 8
+        unit: { tl: piraso, en: piece }
+        item: { tl: katamtamang laking hipon, en: medium shrimp }
+        note: { tl: "nilinis at tinanggalan ng bituka, opsyonal", en: "cleaned and deveined, optional" }
+      - amount: 100
+        unit: { tl: gramo, en: g }
+        item: { tl: liempo, en: pork belly }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        item: { tl: katamtamang laking sibuyas, en: medium onion }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: cooking oil }
+      - amount: 5
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: dinikdik, en: minced }
+      - amount: 1
+        item: { tl: malaking kamatis, en: big tomato }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 1
+        item: { tl: katamtamang laking ampalaya, en: medium ampalaya (bitter gourd) }
+        note: { tl: tinanggalan ng buto at hiniwa, en: seeds removed and sliced }
+      - amount: 1
+        item: { tl: talong, en: eggplant }
+        note: { tl: hiniwa nang pahilis, en: cut into pieces (diagonally) }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: kalabasa, en: squash }
+        note: { tl: hiniwang kuwadrado o hiniwa, en: diced or sliced }
+      - amount: 7
+        unit: { tl: piraso, en: piece }
+        item: { tl: okra, en: okra (lady finger) }
+        note: { tl: "hiniwa nang pahilis sa dalawa, putol ang magkabilang dulo", en: "each sliced diagonally into 2 with both ends cut" }
+      - amount: 5
+        unit: { tl: piraso, en: piece }
+        item: { tl: sitaw, en: string beans }
+        note: { tl: hiniwa, en: cut }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: bagoong, en: shrimp paste (bagoong) }
+        note: { tl: o higit pa ayon sa panlasa, en: or more according to taste }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig o sabaw mula sa pinakuluang balat ng hipon, en: water or broth from boiled shrimp shell/peeling }
+
+review:
+  - >-
+    The text reads like a Filipino food blog post (thebaltik.wordpress.com) and is not in Marissa's
+    usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before
+    publishing publicly.
+  - The post credits the photo to thebaltik.wordpress.com; the text may come from the same site.
+  - The original step numbering jumped from unnumbered steps to "5." and "6."; the steps were renumbered as plain steps.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Sa kawali, magpainit ng mantika at igisa ang bawang, hiniwang kamatis at sibuyas hanggang
+          lumabo ang sibuyas. Idagdag ang baboy at lutuin hanggang mag-brown.
+        en: >-
+          In a pan, heat the cooking oil, saute garlic, tomato slices and onion until onion is
+          translucent. Add pork and cook until browned.
+      - tl: >-
+          Idagdag ang lahat ng iba pang sangkap maliban sa hipon. Haluing mabuti at patuloy na
+          haluin nang 5 minuto.
+        en: >-
+          Add all other ingredients, except the shrimp, mix well while stirring constantly for 5
+          minutes.
+      - tl: >-
+          Ilagay ang tubig o sabaw at ang hipon, takpan at pakuluin, saka hinaan ang apoy at pakuluan
+          nang marahan sa katamtamang init nang 10-15 minuto o hanggang maluto ang mga gulay.
+        en: >-
+          Add water or broth and shrimp then cover and bring to a boil then simmer on medium heat
+          for 10-15 minutes or until vegetables are cooked.
+      - tl: Ihain kasama ng mainit na kanin.
+        en: Serve with hot steamed rice.
