@@ -1,0 +1,59 @@
+title:
+  tl: Guinataang Halaan
+  en: Clams in Coconut Milk
+summary:
+  tl: Halaan na niluto sa gata na may luya, siling labuyo at dahon ng malunggay.
+  en: Clams cooked in coconut milk with ginger, siling labuyo and malunggay leaves.
+category: ulam
+tags: [clams, halaan, seafood, coconut milk, malunggay]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: maliliit na halaan, en: small clams (halaan) }
+      - amount: 2
+        unit: { tl: bungkos, en: bunch }
+        item: { tl: malalaking dahon ng malunggay, en: big malunggay leaves }
+        note: { tl: inalis sa tangkay, en: removed from stem }
+      - amount: 1
+        unit: { tl: hinlalaki, en: thumb }
+        item: { tl: luya, en: ginger }
+        note: { tl: hiniwang pa-strip, en: cut into strips }
+      - amount: 1
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 2
+        item: { tl: katamtamang laking sibuyas, en: medium onions }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 2-3
+        unit: { tl: piraso, en: piece }
+        item: { tl: siling labuyo, en: siling labuyo }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - item: { tl: mantika, en: cooking oil }
+      - item: { tl: asin, en: salt }
+
+review:
+  - The text reads like Eva's Filipino & International Cooking and is not in Marissa's usual style, so it may be copied. It comes right after many posts credited to that page and shares its wording. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - '"malungay" was corrected to "malunggay".'
+  - The post gives no amount of cooking oil or salt.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ilagay ang halaan sa plastic container na may takip, takpan ng tubig at hayaang nakababad nang ilang oras para ilabas ng halaan ang buhangin. Itapon ang tubig-dagat, palitan nang madalas ang tubig, hugasan at salain.
+        en: Place the clams in a plastic container with a lid, cover with water and let sit for several hours to allow the clams to expel sand. Discard the sea water, change the water frequently, wash and drain.
+      - tl: Sa skillet o wok, igisa ang bawang, luya at sibuyas.
+        en: In a skillet or wok, sauté the garlic, ginger and onion.
+      - tl: Ilagay ang siling labuyo at 3 tasa ng gata, pakuluin, saka pakuluin sa mahinang apoy nang 15 hanggang 20 minuto o hanggang mabawasan sa kalahati, at haluin paminsan-minsan para hindi mamuo.
+        en: Add the siling labuyo and 3 cups of the coconut milk, bring to a boil and simmer for 15 to 20 minutes or until the liquid has reduced to half, stirring occasionally to prevent curdling.
+      - tl: Ilagay ang halaan, ang natitirang gata at ang dahon ng malunggay. Lutuin nang 2 hanggang 3 minuto o hanggang bumuka ang lahat ng shell ng halaan.
+        en: Add the clams, the remaining coconut milk and the malunggay leaves. Cook for 2 to 3 minutes or until all the clam shells are open.
+      - tl: Timplahan ng asin kung kailangan. Ihain agad.
+        en: Season with salt to taste as necessary. Serve immediately.
