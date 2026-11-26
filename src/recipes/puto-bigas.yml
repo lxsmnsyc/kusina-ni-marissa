@@ -1,0 +1,53 @@
+title: Puto Bigas
+summary:
+  tl: Puting steamed na gawa sa galapong ng bigas, gata at anis.
+  en: Steamed rice cakes made from rice batter (galapong), coconut milk and anise seed.
+category: panghimagas
+tags: [puto, rice, steamed, kakanin]
+yield: { tl: mga 3 dosena, en: about 3 dozen }
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 6
+        unit: { tl: tasa, en: cup }
+        item: { tl: galapong bigas, en: rice batter (galapong bigas) }
+        note: { tl: "tingnan ang paraan ng paggawa ng galapong bigas", en: "see the method for preparing galapong bigas" }
+      - amount: 1 1/2
+        unit: { tl: kutsara, en: tbsp }
+        item: baking powder
+        note: { tl: "opsyonal, dahil may yeast na ang galapong bigas para umalsa ang puto", en: "optional, since galapong bigas already has trapped yeast to make the puto rise" }
+      - amount: 1 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: refined sugar, en: refined sugar }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: anis, en: anise seed }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+        note: { tl: "tingnan ang paggawa ng gata", en: "see the procedure for preparing coconut milk" }
+      - item: { tl: gadgad na cheddar cheese, en: grated cheddar cheese }
+        note: { tl: pang-topping (opsyonal), en: for topping (optional) }
+      - item: { tl: itlog na maalat, en: salted egg }
+        note: { tl: pang-topping (opsyonal), en: for topping (optional) }
+
+review:
+  - The text reads like a Filipino recipe website or cookbook and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post refers to separate methods for galapong bigas and coconut milk. They were not included.
+  - Banana leaves are used in step 2 but not listed in the ingredients.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Paghaluin ang galapong bigas, asukal at anis. Idagdag ang gata. Batihin gamit ang wire whisk.
+        en: Mix the galapong bigas, sugar and anise seed. Add the coconut milk. Beat with a wire whisk.
+      - tl: Ihanda ang mga muffin pan na may dahon ng saging.
+        en: Prepare muffin pans lined with banana leaves.
+      - tl: Kapag handa na ang mga muffin pan, ibuhos ang halo.
+        en: When the muffin pans are ready, pour in the mixture.
+      - tl: I-steam nang 25-35 minuto. Huwag sobrahan ang pag-steam para hindi tumigas ang balat ng puto.
+        en: Steam for 25-35 minutes. Do not over-steam, so the crust of the puto does not get tough.
+      - tl: Ilagay ang gadgad na cheddar cheese o itlog na maalat sa ibabaw ng puto ilang minuto bago ito maluto.
+        en: Top the puto with grated cheddar cheese or salted egg a few minutes before it is cooked.
