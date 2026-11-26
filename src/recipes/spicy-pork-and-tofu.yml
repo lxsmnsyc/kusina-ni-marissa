@@ -1,0 +1,112 @@
+title: Spicy Pork and Tofu
+summary:
+  tl: Maanghang na giniling na baboy at malambot na tokwa sa sarsang may bean paste at peppercorn.
+  en: Spicy minced pork and silken tofu in a bean paste and peppercorn sauce.
+category: ulam
+tags: [pork, tofu, spicy, stir-fry]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 300
+        unit: g
+        item: { tl: silken tofu, en: silken tofu }
+        note: { tl: isang bloke, en: one block }
+      - amount: 200
+        unit: g
+        item: { tl: giniling na baboy, en: pork mince }
+      - amount: 2 1/2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: groundnut oil (peanut oil), en: groundnut oil (peanut oil) }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: chili oil, en: chili oil }
+      - amount: 2
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: hiniwang pino, en: finely chopped }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: sariwang luya, en: fresh ginger }
+        note: { tl: binalatan at hiniwang pino, en: peeled and finely chopped }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: maanghang na bean paste, en: spicy bean paste }
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: dark brown sugar, en: dark brown sugar }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: peppercorn, en: peppercorns }
+        note: { tl: ininit at dinurog hanggang pulbos, en: toasted then ground to powder }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: light soy sauce, en: light soy sauce }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: Chinese rice wine, en: Chinese rice wine }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: fermented black beans, en: fermented black beans }
+        note: { tl: hinugasan at hiniwang pino, en: rinsed and finely chopped }
+      - amount: 100
+        unit: ml
+        item: { tl: tubig, en: water }
+      - amount: 2
+        item: { tl: dahon ng sibuyas, en: spring onions }
+        note: { tl: hiniwang 1 pulgada ang haba, en: sliced into 1 inch lengths }
+      - item: { tl: asin, en: salt }
+        note: { tl: "kaunting kurot, kung kailangan", en: "tiny pinch, if needed" }
+      - item: { tl: pulang sili, en: red chilli }
+        note: { tl: "hiniwang manipis, pang-garnish (opsyonal)", en: "thinly sliced, to garnish (optional)" }
+
+review:
+  - >-
+    The text reads like a British Chinese-cooking blog (it uses "groundnut oil", "mince" and
+    "Shaohsing") and is not in Marissa's usual style, so it may be copied. A web search
+    (2026-11-26) did not find it. Check before publishing publicly.
+  - '"gloves garlic" was corrected to "cloves garlic", "a minute of so" to "a minute or so" and "add in the toasted" to a capital "Add".'
+  - >-
+    The ingredients list "peppercorns" and the steps say "szechuan peppercorns". The steps say
+    "Shaohsing" for the Chinese rice wine. The wording was kept.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Patuluin ang tubig sa tokwa, hiwain sa maliliit na kubo at itabi.
+        en: Drain the water from the tofu and cut into small cubes then set aside.
+      - tl: Painitin ang wok at ibuhos ang groundnut oil at chili oil.
+        en: Heat up your wok and pour in the groundnut and chili oil.
+      - tl: >-
+          Ilagay ang baboy, hiniwang bawang, luya, spicy bean paste at asukal. I-stir-fry hanggang
+          halos kalahating luto ang baboy.
+        en: >-
+          Add the pork, chopped garlic, ginger and spicy bean paste and sugar. Stir-fry until the
+          pork is just half cooked.
+      - tl: >-
+          Idagdag ang ininit at dinurog na szechuan peppercorns, toyo, Shaohsing at fermented black
+          beans. I-stir-fry nang mga isang minuto.
+        en: >-
+          Add the toasted and ground szechuan peppercorns, soy sauce, Shaohsing and fermented black
+          beans. Stir-fry for a minute or so.
+      - tl: >-
+          Maingat na ilagay ang tokwa at tubig. Haluin nang napakahinay para maihalo ang tokwa sa
+          sarsa at hindi masira ang mga kubo.
+        en: >-
+          Carefully tip in the tofu and the water. Stir very gently to mix the tofu into the sauce
+          being careful not to break the cubes.
+      - tl: >-
+          Hinaan ang apoy at pakuluan nang marahan nang mga 3 hanggang 5 minuto o hanggang lumapot
+          nang bahagya ang sarsa, saka ilagay ang hiniwang dahon ng sibuyas.
+        en: >-
+          Lower the heat and simmer for about 3 to 5 mins or until the sauce thickens up a bit, add
+          in the sliced spring onions.
+      - tl: >-
+          Tikman at lagyan ng kaunting kurot ng asin kung kailangan. Haluin muli nang maingat dahil
+          sa tokwa at ihain kasama ng kanin.
+        en: >-
+          Have a taste and add a small pinch of salt if you need to. Stir again carefully because of
+          the tofu and serve with rice.
+      - tl: Lagyan ng hiniwang pulang sili sa ibabaw kung gusto.
+        en: Garnish with the sliced chilli if you fancy.
