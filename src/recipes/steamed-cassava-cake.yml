@@ -1,0 +1,59 @@
+title:
+  tl: Steamed Cassava Cake
+  en: Steamed Cassava Cake
+summary:
+  tl: Cassava cake na may gata, condensed milk at macapuno, pinasingawan at nilagyan ng keso sa ibabaw.
+  en: Cassava cake with coconut milk, condensed milk and macapuno, steamed and topped with cheese.
+category: panghimagas
+tags: [cassava, macapuno, cheese, steamed, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: { tl: kinudkod na kamoteng kahoy, en: grated cassava }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata o coconut cream, en: coconut cream or coconut milk }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: condensed milk
+        note: { tl: o higit pa kung gustong mas matamis, en: or more if you want it sweeter }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: matamis na macapuno, en: sweet macapuno }
+      - item: { tl: ginayat na keso, en: shredded cheese }
+      - item: { tl: dahon ng saging, en: banana leaf }
+  - title: { tl: Pang-ibabaw, en: Toppings }
+    items:
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: macapuno
+      - item: { tl: tinunaw na mantikilya, en: melted butter }
+      - item: { tl: ginadgad na keso, en: grated cheese }
+
+review:
+  - The text is casual English with "...." punctuation, so it may be Marissa's, but it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The shredded cheese is listed in the main ingredients and again as grated cheese in the toppings; it is only used on top in the steps.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa mangkok, haluing mabuti ang gata, condensed milk at macapuno. Ibuhos ang kinudkod na kamoteng kahoy.
+        en: In a bowl, mix thoroughly the coconut milk, condensed milk and macapuno. Pour in the grated cassava.
+      - tl: Haluin ang lahat hanggang maging creamy.
+        en: Mix all the ingredients until a creamy consistency is achieved.
+      - tl: Painitin ang steamer habang inihahanda ang bilog na baking tray na may linyang dahon ng saging.
+        en: Pre-heat the steamer while preparing a round baking tray lined with banana leaves.
+      - tl: Ibuhos ang cassava mixture sa baking tray, at siguraduhing hindi puno hanggang labi ang tray.
+        en: Pour the cassava mixture into the baking tray, making sure the tray is not filled to the brim.
+      - tl: Takpan ang tray ng dahon ng saging at pasingawan nang 35 minuto. Para malaman kung luto na, tusukin ng kutsilyo o toothpick; kapag malinis ang lumabas, luto na ang cassava.
+        en: Cover the tray with banana leaves and steam for 35 minutes. To test if the cassava is cooked, insert a knife or toothpick; when it comes out clean, the cassava is done.
+      - tl: Tapik-tapikin para matuyo kung may tubig sa ibabaw ng cassava at pahiran ng tinunaw na mantikilya. Ikalat ang macapuno at lagyan ng ginadgad na keso sa ibabaw.
+        en: Pat dry if there is water on the surface of the cassava and brush with melted butter. Spread the macapuno and then top with grated cheese.
+      - tl: Takpan muli ang tray at pasingawan pa nang 3 minuto o hanggang matunaw ang keso.
+        en: Cover the tray again and steam for another 3 minutes or until the cheese has melted.
+      - tl: Ilipat sa serving tray, hiwain at ihain.
+        en: Transfer to a serving tray, slice into serving pieces and serve.
