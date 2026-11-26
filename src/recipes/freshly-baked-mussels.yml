@@ -1,0 +1,70 @@
+title: { tl: Inihurnong Tahong, en: Freshly Baked Mussels (Tahong) }
+summary:
+  tl: Pinakuluang tahong na pinahiran ng butter at bawang, nilagyan ng keso at ibinake.
+  en: Steamed mussels brushed with garlic butter, topped with cheese and baked.
+category: ulam
+tags: [mussels, tahong, seafood, baked, cheese]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: malaking tahong, en: large mussels (tahong) }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: butter, en: butter }
+      - amount: 1/2
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad nang pino, en: finely minced }
+      - item: quickmelt cheese
+        note: { tl: ginadgad, en: grated }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+        note: { tl: pang-steam, en: for steaming }
+
+review:
+  - The text reads like an American cooking blog (oven in deg.F) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The same text appeared in another post of the album that credited only a photo source (intomysnowglobe.blogspot.com).
+  - The 1/2 cup of water for steaming is used in the steps but was not listed; it was added to the ingredients.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Hugasan ang tahong at ilagay sa lalagyang may takip. Lagyan ng tubig na pang-takip at
+          takpan. Hayaan nang ilang oras (buong araw) upang mailabas ng tahong ang buhangin at
+          tubig-dagat. Palitan nang madalas ang tubig, hugasan at patuyuin.
+        en: >-
+          Wash the mussels and place in a container with lid, cover with water and cover, let sit
+          for several hours (entire day) to allow the mussels to expel sand and discard sea water,
+          change water frequently and wash and drain.
+      - tl: >-
+          Ilagay ang tahong sa malaking kawali, lagyan ng 1/2 tasang tubig, pakuluan at haluin
+          paminsan-minsan hanggang bumuka ang lahat ng shell. Alisin sa apoy.
+        en: >-
+          Put the mussels in a large pan, add in 1/2 cup of water, let boil and stir occasionally
+          until all the mussel shells are open, remove from heat.
+      - tl: >-
+          Ihiwalay ang tahong sa sabaw. Itapon ang sabaw at ang mga tahong na hindi bumuka.
+        en: >-
+          Separate the mussels from the liquid, discard the liquid and mussels that did not open.
+      - tl: Ihiwalay at itapon ang takip na walang laman. Itabi ang tahong.
+        en: Separate and discard the top empty shell, keep aside.
+      - tl: >-
+          Sa kawali, tunawin ang butter, ilagay ang bawang at haluin nang isang minuto. Patayin ang
+          apoy at ilipat sa bowl.
+        en: >-
+          In a frying pan melt the butter, add in the garlic and quickly stir cook for a minute,
+          turn off the heat and transfer in a bowl.
+      - tl: >-
+          Ihanay ang tahong sa mababaw na baking pan, pahiran ang bawat tahong ng butter at
+          bawang, at lagyan ng ginadgad na keso sa ibabaw.
+        en: >-
+          Line mussels in a shallow baking pan, brush each mussel with butter-garlic mixture and
+          top with grated cheese.
+      - tl: I-bake nang 3-4 minuto sa 350°F.
+        en: Bake for 3-4 minutes at 350°F.
