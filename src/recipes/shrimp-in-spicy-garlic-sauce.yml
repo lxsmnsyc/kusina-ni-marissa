@@ -1,0 +1,56 @@
+title: Shrimp in Spicy Garlic Sauce
+summary:
+  tl: Hipon na binabad sa lemon soda at kalamansi, niluto sa butter, bawang at hot sauce.
+  en: Shrimp marinated in lemon soda and calamansi, cooked in butter, garlic and hot sauce.
+category: ulam
+tags: [shrimp, seafood, garlic, spicy]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: kg
+        item: { tl: malalaking hipon, en: large shrimp or prawns }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: butter, en: butter }
+      - amount: 6
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: hiniwang pino, en: minced }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: lemon soda, en: lemon soda }
+      - amount: 2
+        item: { tl: kalamansi, en: calamansi }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: hot sauce, en: hot sauce }
+      - item: { tl: asin, en: salt }
+
+review:
+  - The text does not look much like Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - '"1 kl." was read as 1 kg.'
+  - The post gives no amount of salt.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Siguraduhing maayos na naalisan ng tubig ang hipon pagkatapos hugasan at linisin.
+        en: Be sure to drain the shrimp well after washing and cleaning.
+      - tl: Ibabad sa lemon soda at kalamansi. Itabi.
+        en: Marinate in the lemon soda and calamansi. Set aside.
+      - tl: Sa kawali, igisa ang bawang sa butter. Kapag medyo nag-brown na ang bawang, ilagay ang hipon kasama ang katas nito.
+        en: In a pan, sauté the garlic in the butter. When the garlic turns slightly brown, toss in the shrimp with its juice.
+      - tl: Lagyan ng asin ayon sa panlasa. Ilagay ang hot sauce at asukal. Siguraduhing mahaluan nang mabuti. Lutuin nang walang takip nang mga 3 hanggang 5 minuto.
+        en: Add salt to taste. Add the hot sauce and sugar. Make sure to stir well. Cook uncovered for about 3 to 5 minutes.
+      - tl: Pagkatapos, pakuluin hanggang umabot sa gustong lapot ang sarsa.
+        en: Then reduce the sauce to the desired consistency.
+
+notes:
+  - tl: Bagay na bagay ito sa umuusok na puting kanin.
+    en: This recipe is perfect with steaming white rice.
