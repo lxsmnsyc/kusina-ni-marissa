@@ -1,0 +1,40 @@
+title: Tomato Flowers
+summary:
+  tl: Bulaklak na gawa sa balat ng kamatis na pang-design sa mga pritong ulam.
+  en: Flowers made from a tomato peel to decorate fried dishes.
+category: ulam
+tags: [garnish, tomato]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - item: { tl: kamatis, en: tomato }
+      - item: { tl: matalim na kutsilyo, en: sharp knife }
+        note: { tl: gamit, en: tool }
+
+review:
+  - The Tagalog is Marissa's own text. Typos were fixed ("dhil" to "dahil", "lng" to "lang", "duon" to "doon", "maguumpisa" to "mag-uumpisa") and the numbering was cleaned up.
+  - The post says "gaya ng nasa pics" (as in the pictures), but no photo was sent with this recipe.
+  - The sharp knife is listed as a tool in the ingredients, since the post has no ingredients other than the tomato.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Tingnan ang ilalim na bahagi ng kamatis at doon tayo magsisimula.
+        en: Look at the bottom of the tomato. This is where we start.
+      - tl: Sa pinakagitna, doon mag-uumpisang balatan ang kamatis (parang nagbabalat ng santol).
+        en: Start peeling the tomato from the very center (like peeling a santol).
+      - tl: >-
+          Tuloy-tuloy lang para hindi maputol ang thread. Pag nasa dulo na, huwag isasagad dahil iyon
+          ang magiging base natin.
+        en: >-
+          Keep going without stopping so the strip does not break. When you reach the end, do not
+          peel all the way, because that will be the base.
+      - tl: >-
+          Ang pinakaunang pwesto na pinagbalatan ang magiging tip ng bulaklak. I-roll lang papasok
+          para mabuo ang bulaklak, gaya ng nasa pics.
+        en: >-
+          The very first spot you peeled becomes the tip of the flower. Roll it inward to form the
+          flower, as in the pictures.
+      - tl: Maaari na itong idesign sa ating mga piniritong ulam.
+        en: Now you can use it to decorate fried dishes.
