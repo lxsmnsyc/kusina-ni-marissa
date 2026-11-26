@@ -1,0 +1,65 @@
+title:
+  tl: Hipon w/ Mashed Potato
+  en: Shrimp with Mashed Potato
+summary:
+  tl: Minasang patatas na hinaluan ng hipon, itlog at gulay, inihurno sa loaf pan.
+  en: Mashed potato mixed with shrimp, egg and vegetables, baked in a loaf pan.
+category: ulam
+tags: [shrimp, seafood, potato, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: celery
+        note: { tl: tinadtad, en: chopped }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantikilya, en: butter }
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: patatas, en: potato }
+        note: { tl: minasa, en: mashed }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: kintsay, en: kintsay (Chinese celery) }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: sibuyas, en: onion }
+        note: { tl: "tinadtad, pino", en: "chopped, fine" }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: hipon, en: shrimp }
+        note: { tl: tinadtad at nilaga, en: chopped and boiled }
+      - amount: 2
+        item: { tl: itlog, en: eggs }
+        note: { tl: binati, en: beaten }
+      - item: { tl: asin, en: salt }
+      - item: { tl: paminta, en: pepper }
+
+review:
+  - The text reads like a Tagalog cookbook ("SANGKAP / PARAAN" layout, formal wording) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post lists both celery and kintsay, which are the same vegetable. Both were kept as written.
+  - The step says "Timplahan ng pampalasa" (season). The salt and pepper from the list were assumed.
+  - The post gives no oven temperature or baking time ("katamtamang init" only).
+  - The English translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Lutuin ng mga 10 minuto sa mantikilya ang celery at sibuyas.
+        en: Cook the celery and onion in the butter for about 10 minutes.
+      - tl: Ihalo ang patatas at hipon.
+        en: Mix in the potato and shrimp.
+      - tl: Timplahan ng pampalasa.
+        en: Season.
+      - tl: Ihalo rin ang itlog at kintsay. Haluing mabuti.
+        en: Also mix in the egg and kintsay. Stir well.
+      - tl: Ilagay sa minantikang loaf pan.
+        en: Put in a buttered loaf pan.
+      - tl: Ipasok sa pugong may katamtamang init.
+        en: Bake in a moderate oven.
+      - tl: Maaari rin itong lutuin sa pamamagitan ng pagpapasingaw.
+        en: It can also be cooked by steaming.
