@@ -1,0 +1,43 @@
+title:
+  tl: Kinilaw na Tamilok
+  en: Shipworm Kinilaw (Kinilaw na Tamilok)
+summary:
+  tl: Hilaw na tamilok na binabad sa calamansi, suka, sibuyas at sili.
+  en: Raw shipworms (tamilok) dressed in calamansi juice, vinegar, onion and chili.
+category: ulam
+tags: [tamilok, kinilaw, exotic, pulutan, no-cook]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 10-20
+        unit: { tl: piraso, en: piece }
+        item: tamilok
+      - amount: 4
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: sibuyas, en: onion }
+        note: { tl: tinadtad nang pino, en: finely chopped }
+      - amount: 1/2
+        unit: { tl: kutsara, en: tbsp }
+        item: siling labuyo
+        note: { tl: tinadtad, en: chopped }
+      - amount: 4
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: katas ng calamansi, en: calamansi juice }
+        note: { tl: bagong piga, en: freshly squeezed }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: suka, en: vinegar }
+
+review:
+  - The text reads like a recipe site (the "Kinilaw na Tamilok (Woodworm) Ingredients / Procedures" headings match the kusinamaster blog's Adobong Dagang Bukid post in the same album) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Tamilok (shipworm) is eaten raw; check that the source is clean and fresh.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Hugasan ang tamilok at alisin ang matigas na bahagi sa ulo.
+        en: Wash the tamilok and remove the hard portion in the head.
+      - tl: Ilagay ang nalinis na tamilok sa isang mangkok at idagdag ang iba pang sangkap. Haluing mabuti.
+        en: Put the cleaned tamilok in a bowl and add the remaining ingredients. Mix well.
