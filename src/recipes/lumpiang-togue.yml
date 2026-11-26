@@ -1,0 +1,155 @@
+title:
+  tl: Lumpiang Togue
+  en: Bean Sprout Spring Rolls
+summary:
+  tl: Lumpiang prito na may togue, giniling na baboy at gulay, may sawsawang suka.
+  en: Fried spring rolls filled with bean sprouts, ground pork and vegetables, with a vinegar dip.
+category: merienda
+tags: [togue, pork, lumpia, fried, spring roll]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Lumpia, en: Lumpia }
+    items:
+      - amount: 1/4
+        unit: { tl: kilo, en: kg }
+        item: { tl: togue, en: bean sprouts }
+      - amount: 1
+        item: { tl: patatas, en: potato }
+        note: { tl: "binalatan at hiniwang pahaba at manipis (mga 1 tasa)", en: "peeled and julienned (about 1 cup)" }
+      - amount: 1
+        item: { tl: katamtamang laking carrot, en: medium carrot }
+        note: { tl: binalatan at hiniwang pahaba at manipis, en: peeled and julienned }
+      - item: { tl: green beans, en: green beans }
+        note: { tl: "isang dakot, tinanggalan ng dulo at hiniwang manipis (mga 1 tasa)", en: "a handful, ends removed and sliced thinly (about 1 cup)" }
+      - amount: 1/4
+        unit: { tl: kilo, en: kg }
+        item: { tl: giniling na baboy, en: ground pork }
+      - amount: 1
+        item: { tl: maliit na sibuyas, en: small onion }
+        note: { tl: hiniwang pino, en: chopped }
+      - amount: 4
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: dinikdik, en: minced }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tuyong hipon, en: dried shrimp }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: toyo, en: soy sauce }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - amount: 24
+        unit: { tl: piraso, en: piece }
+        item: { tl: balat ng lumpia, en: spring roll wrapper }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for deep frying }
+  - title: { tl: Sawsawan, en: Dip }
+    items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: suka, en: vinegar }
+      - amount: 1/8
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: sibuyas, en: onion }
+        note: { tl: hiniwang pino, en: minced }
+      - amount: 1/8
+        unit: { tl: tasa, en: cup }
+        item: { tl: bawang, en: garlic }
+        note: { tl: hiniwang pino, en: minced }
+      - amount: 1
+        unit: { tl: piraso, en: piece }
+        item: { tl: Thai pepper o siling labuyo, en: Thai pepper or siling labuyo }
+        note: { tl: "hiniwa, opsyonal", en: "chopped, optional" }
+
+review:
+  - >-
+    The text reads like a recipe from a Filipino cooking site (magluto.com) and is not in Marissa's
+    usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before
+    publishing publicly.
+  - The post credits the photo to magluto.com; the text may come from the same site.
+  - '"been sprouts" was corrected to "bean sprouts", "filing" to "filling" and "Tbsp" to tbsp.'
+  - The salt in the dip is listed but the dip step does not use it.
+  - The steps were split into groups for the lumpia and the dip.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Lumpia, en: Lumpia }
+    steps:
+      - tl: >-
+          Sa kawali o wok sa katamtamang init, igisa ang bawang hanggang bahagyang pumula. Idagdag
+          ang sibuyas at igisa hanggang lumabo.
+        en: >-
+          In a wok or large skillet over medium heat, saute garlic until light brown. Add onions and
+          saute until translucent.
+      - tl: >-
+          Idagdag ang giniling na baboy at igisa nang 3 minuto o hanggang wala nang pulang bahagi.
+          Timplahan ng mga 1/2 kutsarita ng asin at 1/8 kutsarita ng bagong durog na paminta.
+          Haluing mabuti. Lutuin nang mga 3 minuto o hanggang lumambot ang baboy.
+        en: >-
+          Add ground pork and saute for 3 minutes or until there's no more red part showing. Season
+          with about 1/2 teaspoon of salt and 1/8 tsp freshly ground pepper. Mix well. Cook for about
+          3 minutes or until pork is tender.
+      - tl: >-
+          Idagdag ang togue, green beans, patatas at carrots. Haluin hanggang maghalo nang mabuti.
+          Ilagay ang toyo at tuyong hipon. Patuloy na haluin hanggang pantay ang pagkakahalo. Lutuin
+          nang mga 5 minuto.
+        en: >-
+          Add the bean sprouts, green beans, potatoes and carrots. Stir until well combined. Add soy
+          sauce and dried shrimps. Continue stirring until well distributed. Cook for about 5
+          minutes.
+      - tl: >-
+          Timplahan ng asin at paminta ayon sa panlasa. Haluin hanggang maghalo nang mabuti. Lutuin
+          pa nang isang minuto. Alisin sa apoy.
+        en: >-
+          Season with salt and pepper to suit your taste. Mix until well incorporated with other
+          ingredients. Cook for another minute. Remove from heat.
+      - tl: >-
+          Ilipat sa salaan para maalis ang sobrang likido. Hayaang lumamig nang tuluyan.
+        en: >-
+          Transfer to a colander to drain excess liquid. Allow to completely cool down.
+      - tl: >-
+          Ihanda ang mga balat. Maglagay ng mga 1/4 tasa ng halo sa ibabang gilid ng bawat balat.
+          Pagulungin na parang sobre: unang itupi ang ibabang gilid sa ibabaw ng palaman, saka ang
+          kaliwang gilid, saka ang kanang gilid, at saka igulong hanggang sa itaas na gilid.
+        en: >-
+          Prepare the wrappers. Spoon about 1/4 cup of the mixture on the lower edge of each wrapper.
+          Begin to fold egg roll like an envelope: first, fold over the lower edge over the filling,
+          then the left edge, then the right edge, then roll up to the top edge.
+      - tl: >-
+          Para isara ang balat, basain lang ang itaas na gilid ng tubig. Ginamit ko ang sabaw na
+          nakuha sa pagsala ng niluto. Ilagay ang nabalot na lumpia sa platito. Ulitin hanggang maubos
+          ang palaman.
+        en: >-
+          To seal the wrapper just moisten the top edge with water. I used the sauce I got from
+          draining the cooked mixture. Place the wrapped egg roll on a platter. Repeat until all the
+          filling mixture is used up.
+      - tl: >-
+          Magpainit ng sapat na mantika sa kawali sa katamtamang init. Ilagay ang lumpia nang isa-isa
+          sa mainit na mantika, nakababa ang tahi (para hindi bumuka), at mabilis na baliktarin para
+          maging malutong ang balat at hindi dumikit sa ibang lumpia sa kawali.
+        en: >-
+          Heat enough oil in a frying pan over medium high heat. Place egg roll one at a time into
+          hot oil, with the seam down (this will keep it from unraveling) and then quickly turn the
+          egg roll to ensure the skin crisp up and does not stick to other egg rolls in the pan.
+      - tl: >-
+          Ayusin ang init para marahang kumukulo ang mantika sa paligid ng lumpia. Mga 4 na minuto
+          ang pagluto sa bawat isa. Kalugin ang lumpia sa ibabaw ng kawali para matanggal ang sobrang
+          mantika. Ilagay sa ibabaw ng ilang patong ng paper towel para tumulo ang mantika.
+        en: >-
+          Adjust heat so that the oil is bubbling gently and not too vigorously around the egg
+          rolls. Each egg roll will take about 4 minutes to cook. Shake the egg roll over the pan to
+          help remove the excess oil. Place egg roll on layers of paper towels to drain.
+  - title: { tl: Sawsawan, en: Dip }
+    steps:
+      - tl: >-
+          Sa maliit na mangkok, haluin ang suka, dinikdik na bawang, sibuyas at Thai pepper o siling
+          labuyo. Haluin hanggang pantay.
+        en: >-
+          In a small bowl, just mix vinegar, minced garlic, onions and Thai Pepper or siling labuyo.
+          Mix until well combined.
