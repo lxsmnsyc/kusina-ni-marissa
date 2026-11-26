@@ -1,0 +1,69 @@
+title: Fettuccine and Scallop
+summary:
+  tl: Fettuccine na may scallops, kabute at Parmesan sa sarsang olive oil at bawang.
+  en: Fettuccine with scallops, mushrooms and Parmesan in an olive oil and garlic sauce.
+category: kanin-at-pansit
+tags: [scallop, pasta, fettuccine, seafood]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kahon, en: box }
+        item: { tl: fettuccine pasta, en: fettuccine pasta }
+      - amount: 6
+        unit: oz
+        item: Parmesan cheese
+        note: { tl: ginayat, en: grated }
+      - amount: 1
+        unit: lb
+        item: { tl: scallops, en: scallops }
+      - amount: 1/4
+        unit: lb
+        item: { tl: organic na kabute, en: organic mushrooms }
+      - amount: 1
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+        note: { tl: dinurog, en: crushed }
+      - amount: 1
+        item: { tl: katamtamang sibuyas, en: medium onion }
+        note: { tl: pino ang hiwa, en: minced }
+      - amount: 1
+        item: { tl: maliit na pulang bell pepper, en: small red bell pepper }
+        note: { tl: hiniwang maliliit na cubes, en: cut into small cubes }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: olive oil, en: olive oil }
+      - item: { tl: basil, en: basil leaves }
+        note: { tl: "isa o dalawang kurot, sariwa o tuyo", en: "a pinch or two, fresh or dry" }
+      - item: { tl: asin, en: salt }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - >-
+    The text reads like a recipe from an overseas cooking site and is not in Marissa's usual
+    style, so it may be copied. It came right after many posts in the same album credited to
+    "Eva's Filipino & International Cooking". A web search (2026-11-26) did not find it. Check
+    before publishing publicly.
+  - >-
+    Guessed typo corrections: "fettucinni paste" to "fettuccine pasta", "6 0z." to "6 oz",
+    "tblsp." to "tbsp". Bell pepper is named twice in the step; the second mention was dropped.
+  - >-
+    "1 garlic head" was kept as a whole head, as written. The post does not say how to boil the
+    pasta.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Igisa ang bawang, sibuyas, bell pepper at kabute sa olive oil.
+        en: Saute the garlic, onion, bell pepper and mushroom in olive oil.
+      - tl: >-
+          Pagkalipas ng ilang minuto, idagdag ang scallops at haluin nang isa pang minuto, saka
+          alisin sa apoy.
+        en: >-
+          A few minutes later, add the scallops and stir for another minute, then remove from heat.
+      - tl: >-
+          Idagdag ang nilagang al dente na fettuccine at ang Parmesan cheese. Haluing mabuti at
+          ihain.
+        en: Add the boiled al dente fettuccine and the Parmesan cheese, stir well and serve.
