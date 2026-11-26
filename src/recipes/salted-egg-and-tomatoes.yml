@@ -1,0 +1,40 @@
+title:
+  tl: Salted Egg at Kamatis
+  en: Salted Egg and Tomatoes
+summary:
+  tl: Simpleng salad ng maalat na itlog, kamatis at pipino.
+  en: A simple salad of salted eggs, tomatoes and cucumber.
+category: ulam
+tags: [salted-egg, tomato, salad, no-cook]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: piraso, en: piece }
+        item: { tl: maalat na itlog, en: salted eggs }
+        note: { tl: binalatan, en: peeled }
+      - amount: 3
+        item: { tl: katamtamang laking hinog na kamatis, en: medium ripe tomatoes }
+        note: { tl: hiniwang pakuwadrado, en: cubed }
+      - amount: 1/2
+        item: { tl: pipino, en: cucumber }
+        note: { tl: binalatan at hiniwang pakuwadrado, en: peeled and cubed }
+      - item: { tl: parsley, en: parsley }
+        note: { tl: hiniwa (optional), en: chopped (optional) }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: apple cider vinegar
+
+review:
+  - The post credits the photo to thepeachkitchen.com; the text may come from the same site. A web search (2026-11-26) did not find it.
+  - The "grin emoticon" at the end of the post was removed.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Pagsama-samahin ang lahat ng sangkap sa isang serving bowl at haluing mabuti.
+        en: Combine all ingredients in a serving bowl and mix thoroughly.
+      - tl: Maaaring palamigin bago ihain.
+        en: Can be cooled before serving.
