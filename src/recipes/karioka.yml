@@ -1,0 +1,46 @@
+title: Karioka
+summary:
+  tl: Bilog na malagkit na harina na piniprito, binalot sa caramel at tinuhog.
+  en: Round glutinous rice flour balls fried, coated in caramel and skewered.
+category: merienda
+tags: [karioka, glutinous rice, fried, caramel]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: harina ng malagkit, en: glutinous rice flour }
+      - amount: 1/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: brown sugar
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantika, en: oil }
+        note: { tl: pamprito, en: for frying }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: tubig, en: water }
+        note: { tl: para sa caramel, en: for the caramel }
+
+review:
+  - The tablespoon of water for the caramel is in the steps but not in the ingredient list; it was added.
+  - A web search (2026-11-26) did not find the text. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Paghaluin ang harina ng malagkit at tubig para maging dough. Hatiin sa 15 piraso at hubugin ang bawat isa na bilog.
+        en: Combine the glutinous rice flour and water to form a dough. Divide into 15 pieces and shape each piece round.
+      - tl: Magpainit ng mantika sa kawali at iprito ang bawat piraso hanggang mag-light brown. Iahon ang mga naprito na at patuluin ang sobrang mantika.
+        en: Heat the oil in a pan and fry each piece until light brown. Scoop out the browned pieces and drain excess oil.
+      - tl: Alisin ang mantika sa kawali at ilagay ang brown sugar at isang kutsarang tubig. Pakuluan hanggang maging malapot na sirup ang caramel.
+        en: Remove the oil from the pan and put in the brown sugar and a tablespoon of water. Boil until the caramel becomes syrupy.
+      - tl: Ibalik ang pritong karioka sa kawali at balutang mabuti ng caramel.
+        en: Add the fried karioka back to the pan and coat well with the caramel.
+      - tl: Tuhugin ang tatlong piraso ng karioka sa isang patpat at ihain.
+        en: Skewer three pieces of karioka on a stick and serve.
