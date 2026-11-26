@@ -1,0 +1,109 @@
+title: Gumbo with Okra and Tomatoes
+summary:
+  tl: Makapal na gumbo ng manok, sausage at lamang-dagat na hinahain sa ibabaw ng kanin.
+  en: A thick gumbo of chicken, sausage and seafood served over rice.
+category: ulam
+tags: [gumbo, shrimp, seafood, sausage, chicken]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: vegetable oil, en: vegetable oil }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: all purpose flour, en: all purpose flour }
+      - amount: 1
+        unit: lb
+        item: { tl: manok, en: chicken pieces }
+      - amount: 1
+        unit: lb
+        item: { tl: "large shrimp, bay scallops, oysters", en: "large shrimp, bay scallops, oysters" }
+      - amount: 1
+        unit: lb
+        item: Andouille sausage
+      - amount: 32
+        unit: oz
+        item: { tl: chicken broth, en: chicken broth }
+      - amount: 2
+        item: { tl: bell pepper, en: bell peppers }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 3
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin at paminta, en: salt and pepper }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: cayenne pepper
+        note: { tl: "dagdagan o bawasan", en: "more or less" }
+      - item: { tl: parsley, en: parsley }
+        note: { tl: tinadtad, en: chopped }
+      - item: { tl: green onions, en: green onions }
+        note: { tl: "isang bungkos, tinadtad", en: "a bunch, chopped" }
+      - item: { tl: sibuyas, en: onion }
+      - item: { tl: tubig, en: water }
+      - item: { tl: kanin, en: rice }
+        note: { tl: panlagay sa ilalim, en: to serve under }
+
+review:
+  - >-
+    The text reads like an American Cajun cooking blog ("Stir like hell") and is not in Marissa's
+    usual style, so it may be copied. It came right after many posts in the same album credited to
+    "Eva's Filipino & International Cooking". A web search (2026-11-26) did not find it. Check
+    before publishing publicly.
+  - >-
+    The title says okra and tomatoes, but neither is in the ingredients or the steps. Check with
+    the source.
+  - >-
+    Onion and water are used in step 1 but not listed; they were added to the ingredients with no
+    amount. Rice is used in the last step and was also added.
+  - >-
+    Chopped parsley is listed but not used in the steps. "Use this broth as a part of your chicken
+    broth" is unclear. The shrimp, scallop and oyster line was kept as one ingredient.
+  - >-
+    The post does not say when to add the garlic. "Chicken pieces" and "1#" were read as 1 lb.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Sa malaking kaldero, igisa ang sibuyas at bell peppers. Idagdag ang sausage at i-brown.
+          Ilagay ang tubig, pampalasa at manok; pakuluan hanggang maluto ang manok.
+        en: >-
+          In a large pot, saute onions and peppers. Add sausage and brown. Add water, spices, and
+          chicken; simmer until the chicken is cooked through.
+      - tl: >-
+          Kung buto-buto ang manok, palamigin ito at himayin ngayon. Gamitin ang sabaw na ito bilang
+          bahagi ng chicken broth.
+        en: >-
+          If you use chicken on the bone you can cool it and pull it now. Use this broth as a part
+          of your chicken broth.
+      - tl: >-
+          Simulan ang gumbo sa paggawa ng roux. Gumamit ng makapal na kawali at haluin ang harina at
+          mantika hanggang maging cocoa brown, makapal at makinis.
+        en: >-
+          Start the gumbo by making your roux. Use a heavy skillet and stir together flour and oil
+          until it is a cocoa brown and thick, smooth consistency.
+      - tl: >-
+          Magdagdag ng kaunting sabaw sa kawali para lumabnaw ang roux, saka ibuhos sa malaking
+          kaldero. Haluing mabuti. Ilagay ang chicken broth at haluin pa hanggang walang buo-buo.
+        en: >-
+          You will want to start adding some broth to the skillet to thin your roux, then pour it
+          into the big pot. Stir like hell. Add chicken broth, stir some more until there are no
+          clumps.
+      - tl: Takpan at pakuluin nang mahina. Makakatulong ito para lumapot ang gumbo.
+        en: Cover and simmer. This will help to thicken the gumbo.
+      - tl: >-
+          Ilagay ang nilinis na hipon at scallops, at lutuin sa katamtamang apoy hanggang pumula ang
+          hipon (10 minuto). Ilagay ang oysters sa huli. Alisin sa apoy at hayaang nakatayo nang 10
+          minuto.
+        en: >-
+          Add cleaned shrimp and scallops, cooking on medium heat till shrimp are pink (10
+          minutes). Add the delicate oysters last. Remove from heat. Let stand for 10 minutes.
+      - tl: Ihain sa malaking mangkok sa ibabaw ng isang scoop ng kanin, at lagyan ng green onions.
+        en: Serve in a large bowl on top of a scoop of rice, with a garnish of green onions.
