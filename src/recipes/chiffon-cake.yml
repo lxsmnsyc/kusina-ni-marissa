@@ -1,0 +1,91 @@
+title: Chiffon Cake
+summary:
+  tl: Magaan at malambot na chiffon cake na inihurno sa tube pan.
+  en: A light, soft chiffon cake baked in a tube pan.
+category: panghimagas
+tags: [cake, chiffon, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Batter, en: Batter }
+    items:
+      - amount: 2 1/2
+        unit: { tl: tasa, en: cup }
+        item: cake flour
+        note: { tl: sinala, en: sifted }
+      - amount: 3
+        unit: { tl: kutsarita, en: tsp }
+        item: baking powder
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantika, en: oil }
+        note: { tl: "mantika ng gulay o mais", en: "vegetable oil or corn oil" }
+      - amount: 7
+        item: { tl: pula ng itlog, en: egg yolks }
+        note: { tl: nasa room temperature, en: at room temperature }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: malamig na tubig, en: cold water }
+  - title: Meringue
+    items:
+      - amount: 7
+        item: { tl: puti ng itlog, en: egg whites }
+        note: { tl: nasa room temperature, en: at room temperature }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: cream of tartar
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+
+review:
+  - The text reads like a Filipino baking blog and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The stray label "(Cooking Measurements)" was removed. "scrap" was corrected to "scrape".
+  - The two sugar amounts were split into the batter and the meringue to match the steps.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - en: Preheat oven to 350°F. Prepare 10-inch ungreased tube pan.
+        tl: Painitin ang oven sa 350°F. Ihanda ang 10-pulgadang tube pan na walang grasa.
+      - en: Sift together the flour, sugar, baking powder and salt in a bowl.
+        tl: Salain nang magkasama ang harina, asukal, baking powder at asin sa isang bowl.
+      - en: >-
+          Make a well at the center and add oil, egg yolks, water and vanilla. Beat until smooth
+          and no lumps occur. Set aside.
+        tl: >-
+          Gumawa ng butas sa gitna at ilagay ang mantika, pula ng itlog, tubig at vanilla. Batihin
+          hanggang makinis at walang buo-buo. Itabi.
+      - en: >-
+          Using a stand mixer or electric hand mixer, beat egg whites until frothy. Add the cream
+          of tartar. Continue to beat on high until soft peaks begin to form. Add sugar very
+          gradually and continuously beating until meringue is glossy and stiff.
+        tl: >-
+          Gamit ang stand mixer o electric hand mixer, batihin ang puti ng itlog hanggang bumula.
+          Idagdag ang cream of tartar. Ipagpatuloy ang pagbati sa mataas na bilis hanggang
+          magsimulang mabuo ang malalambot na tuktok. Idagdag nang unti-unti ang asukal habang
+          patuloy na bumabati hanggang makintab at matigas ang meringue.
+      - en: >-
+          Gently fold the egg yolk mixture into the meringue until well blended, ensuring that you
+          scrape the bottom of the bowl as you fold.
+        tl: >-
+          Dahan-dahang i-fold ang halo ng pula ng itlog sa meringue hanggang maghalo nang mabuti.
+          Siguraduhing kinakayod ang ilalim ng bowl habang nagfo-fold.
+      - en: Pour into prepared ungreased tube pan.
+        tl: Ibuhos sa inihandang tube pan na walang grasa.
+      - en: Bake until golden and middle springs back when touched for about 45 minutes.
+        tl: I-bake nang mga 45 minuto, hanggang gintuin at bumalik ang gitna kapag pinindot.
+      - en: Invert onto the neck of a bottle.
+        tl: Itaob sa leeg ng bote.
+      - en: Cool completely upside down.
+        tl: Hayaang lumamig nang lubusan habang nakataob.
