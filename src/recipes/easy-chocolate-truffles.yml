@@ -1,0 +1,71 @@
+title: Easy Chocolate Truffles
+summary:
+  tl: Napakadaling chocolate truffles na binalot sa niyog, mani o sprinkles.
+  en: Very easy chocolate truffles rolled in coconut, peanuts or sprinkles.
+category: panghimagas
+tags: [chocolate, truffles, no-bake]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: semi-sweet chocolate chips
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: sweetened condensed milk
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla extract
+  - title: { tl: Pambalot, en: For the Decoration }
+    items:
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: coconut flakes, en: coconut flakes }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tinadtad na mani, en: chopped peanuts }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: chocolate sprinkles
+      - amount: 60
+        item: mini cake liners
+        note: { tl: opsyonal, en: optional }
+
+review:
+  - The text reads like a Taste of Home style web recipe and is not in Marissa's usual style, so it may be copied. The post credits the photo to tasteofhome.com; the text may come from the same site. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post gives "1 1/2 chopped peanuts" and "1 1/2 chocolate sprinkles" with no unit. Cups were assumed, matching the coconut flakes.
+  - The size of the can of sweetened condensed milk is not given.
+  - The closing line "There you so...enjoy this yummy treat" with the heart emoticon was removed. "Makes 60" was moved to notes.
+  - This is a different recipe from the existing Chocolate Truffles, so it has its own title.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - en: >-
+          Put chocolate chips in a bowl and place on a double boiler to melt slowly on medium heat.
+          Stir until chocolate is liquidy.
+        tl: >-
+          Ilagay ang chocolate chips sa isang bowl at ipatong sa double boiler para matunaw nang
+          dahan-dahan sa katamtamang apoy. Haluin hanggang maging likido ang tsokolate.
+      - en: >-
+          Add sweetened condensed milk to melted chocolate chips then add the vanilla extract. Mix
+          well and make sure everything is well combined.
+        tl: >-
+          Ilagay ang sweetened condensed milk sa natunaw na chocolate chips, saka idagdag ang
+          vanilla extract. Haluing mabuti at siguraduhing maayos na magkahalo ang lahat.
+      - en: Place mixture inside the refrigerator for 2 hours.
+        tl: Ilagay ang halo sa ref nang 2 oras.
+      - en: >-
+          After 2 hours, grab a spoonful of the mixture and using your hand, shape it into a ball
+          then just roll it into any or each of the decorative ingredients. Place on a mini cake
+          liner (optional).
+        tl: >-
+          Pagkatapos ng 2 oras, kumuha ng isang kutsara ng halo at gamit ang kamay, bilugin ito,
+          saka igulong sa alinman o bawat isa sa mga pambalot. Ilagay sa mini cake liner
+          (opsyonal).
+
+notes:
+  - en: Makes 60.
+    tl: Makakagawa ng 60.
