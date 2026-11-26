@@ -1,0 +1,86 @@
+title:
+  tl: Suman sa Lihiya
+  en: Suman sa Lihiya
+summary:
+  tl: Malagkit na bigas na hinaluan ng lihiya, binalot sa dahon ng saging at pinakuluan, hinahain na may niyog, asukal at latik.
+  en: Glutinous rice mixed with lye water, wrapped in banana leaves and boiled, served with grated coconut, sugar and latik.
+category: panghimagas
+tags: [suman, glutinous rice, lye water, banana leaf, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: malagkit na bigas, en: glutinous rice }
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: lihiya, en: lye water }
+      - item: { tl: inihandang dahon ng saging, en: prepared banana leaves }
+      - item: { tl: manipis na sinulid na koton, en: thin cotton string }
+  - title: { tl: Panlahok, en: Condiments }
+    items:
+      - item: { tl: kinudkod na niyog, en: grated coconut }
+      - item: { tl: brown sugar, en: brown sugar }
+      - item: latik
+  - title: { tl: Latik, en: Latik }
+    items:
+      - amount: 1
+        unit: can
+        item: { tl: gata, en: coconut milk }
+        note: { tl: 400 ml, en: 400 ml }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: asukal, en: sugar }
+      - item: { tl: asin, en: salt }
+        note: { tl: kurot, en: a pinch }
+
+review:
+  - The text reads like a Panlasang Pinoy-style recipe post (measurements in inches, long numbered method) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Restructured into step groups (Suman, Latik) and a separate Latik ingredient group, which was taken from the "Cooking Latik" section.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Suman, en: Suman }
+    steps:
+      - tl: Gupitin o hatiin ang dahon ng saging sa dalawang laki (pawang tantiya) - isa na 9 x 11 pulgada at ang isa pa na 5 x 5 pulgada.
+        en: Cut or separate banana leaves into two sizes (all approximates) - one 9 x 11-inch size and the other 5 x 5-inch.
+      - tl: Ibabad ang malagkit na bigas sa tubig nang mga 1-2 oras.
+        en: Soak the glutinous rice in water for about 1-2 hours.
+      - tl: Patuluin at ihalo ang lihiya. Dapat itong maging madilaw (depende sa lakas ng lihiya); kung hindi, magdagdag ng kaunting lihiya nang paunti-unti hanggang maging madilaw. Haluing mabuti.
+        en: Drain and mix in the lye water. It should turn yellowish (this depends on the strength of the lye water); if not, add more lye water a little at a time until it turns yellowish. Mix well.
+      - tl: Ilagay ang malaking dahon nang pahaba sa mesa, nakatihaya ang ilalim. Ilagay ang mas maliit na dahon sa ibabaw nito, nakataob ang itaas, na kapantay ng malaking dahon o nakaturo ang isang sulok sa makitid na gilid ng malaking dahon.
+        en: Put the big leaf lengthwise on a working surface, topside down. Then put the smaller one on top of it, topside up, aligned with the bigger piece or with one of the corners pointing to the narrow side of the bigger piece.
+      - tl: Maglagay ng mga 3 kutsara ng pinaghalong malagkit sa mas maliit na dahon.
+        en: Place about 3 tablespoonfuls of the glutinous rice mixture on the smaller piece of leaf.
+      - tl: Hawakan ang dalawang mahabang gilid ng malaking dahon at pagdikitin. Tiklupin o irolyo ang gilid na iyon para takpan ang bigas (mga 3 tiklop na kalahating pulgada). Magiging mahaba at makitid na ito.
+        en: Grab the 2 long sides of the bigger piece and bring them together. Fold or roll that side to enclose the rice (about 3 half-inch folds). It is now long and narrow shaped.
+      - tl: Tiklupin ang ibabang 1/4 ng balot papunta sa gitna.
+        en: Fold about the lower 1/4 of the parcel towards the center.
+      - tl: Habang mahigpit na hawak ang tiniklop na dulo, itayo ito at pukpukin sa mesa para sumiksik ang bigas, at kung kailangan ay magdagdag ng bigas sa bukas na dulo.
+        en: While firmly holding the folded end of the parcel, put it upright and tap it on the table to pack in the rice and, if need be, add more rice through the open end.
+      - tl: Tiklupin ang itaas na dulo papunta sa gitna. Dapat ay may balot kang mga 5 x 2 pulgada ang laki.
+        en: Fold the top end towards the center. You should have a parcel about 5 x 2-inches in size.
+      - tl: Gumawa pa ng isa na halos kasing-laki.
+        en: Make another one of roughly the same size.
+      - tl: Pagpares ang dalawang ito na magkadikit ang mga tiklop.
+        en: Pair these two with the folded sides together.
+      - tl: Gamit ang manipis na sinulid na koton, itali nang mahigpit ang dalawang dulo.
+        en: Using thin cotton string, tie the two ends together tightly.
+      - tl: Ilagay ang mga nabuong suman sa malaking kaldero at buhusan ng tubig na sapat para matakpan ang suman.
+        en: Place the assembled pieces in a big pot and add enough water to cover the suman.
+      - tl: Pakuluan, pagkatapos hinaan ang apoy at pakuluin nang mahina nang mga 1 1/2 oras.
+        en: Bring to a boil, then lower the heat and simmer for about 1 1/2 hours.
+      - tl: Ihain nang mainit o malamig na may kinudkod na niyog at asukal.
+        en: Serve warm or cold with grated coconut and sugar.
+  - title: { tl: Latik, en: Latik }
+    steps:
+      - tl: Ilagay ang 2 kutsarang asukal at kurot ng asin sa 400 ml na lata ng gata sa kawali o kawa (mas mainam na non-stick). Haluin hanggang matunaw ang asukal at asin.
+        en: Add 2 tbsp sugar and a pinch of salt to a 400 ml can of coconut milk in a wok or pan (preferably non-stick). Stir until the sugar and salt are dissolved.
+      - tl: Pakuluan, pagkatapos hinaan ang apoy at pakuluin nang mahina hanggang lumabas ang mantika at dumikit sa ilalim ang latik.
+        en: Bring to a boil, then lower the heat and simmer until it renders oil and the sediments (the latik) start to stick to the bottom.
+      - tl: Sa puntong ito, bantayang mabuti at haluin nang madalas (madali itong masunog) at prituhin ang latik hanggang maging golden brown.
+        en: At this point watch it very closely and stir frequently (it burns easily) and fry the sediments until golden brown.
+      - tl: Hanguin sa mantika gamit ang pansalang may butas. Ihain kasama ng suman.
+        en: Remove from the oil with a slotted spoon. Serve with the suman.
