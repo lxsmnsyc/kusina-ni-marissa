@@ -1,0 +1,47 @@
+title: Sumang Kamoteng Kahoy
+summary:
+  tl: Gadgad na kamoteng kahoy at niyog na binalot sa dahon ng saging at pinakuluan.
+  en: Grated cassava and coconut wrapped in banana leaves and boiled.
+category: panghimagas
+tags: [kakanin, cassava, banana leaf, coconut]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: ginadgad na kamoteng kahoy, en: grated cassava }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: ginadgad na niyog, en: grated coconut }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - item: { tl: dahon ng saging, en: banana leaves }
+      - item: { tl: tubig, en: water }
+        note: { tl: sapat para lubugan ang binalot, en: enough to cover the wrapped cassava }
+
+review:
+  - The text reads like a Pinoy Hapagkainan recipe ("Cooking Directions") and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Water is used in the steps but not listed; it was added to the ingredients.
+  - The post lists "1 cup coconut" and the steps say "grated coconut"; it was read as grated coconut.
+  - The post does not say how many sumans it makes.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Ipasa sa apoy ng kalan ang magkabilang gilid ng dahon ng saging para madaling itupi.
+        en: Pass the banana leaves over the stove on both sides to make them easy to fold.
+      - tl: Sa isang bowl, paghaluin ang ginadgad na kamoteng kahoy, ginadgad na niyog at asukal hanggang maghalo nang mabuti.
+        en: In a bowl, mix the grated cassava, grated coconut and sugar until well blended.
+      - tl: Maglatag ng 2 piraso ng ginupit na dahon ng saging (ilagay ang maliit sa ibabaw ng mas malaki) sa patag na lugar.
+        en: Lay 2 pieces of cut banana leaves (small on top of the bigger one) on a flat surface.
+      - tl: Kumuha ng 1/4 tasa ng halo at balutin nang mahigpit, para maging manipis na roll.
+        en: Scoop 1/4 cup of the mixture and wrap tightly to make a thin roll.
+      - tl: Sa malalim na kaserola, lagyan ng ginupit na dahon ng saging at patungan ng mga binalot na halo.
+        en: In a deep cooking pan, line with cut banana leaves and layer in the wrapped cassava mixture.
+      - tl: Lagyan ng tubig na mas mataas kaysa sa mga binalot.
+        en: Add water, enough to go above the wrapped cassava mixture.
+      - tl: Lutuin sa malakas na apoy nang mga isang oras o hanggang maluto.
+        en: Cook over high heat for about an hour or until done.
