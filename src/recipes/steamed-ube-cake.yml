@@ -1,0 +1,56 @@
+title: Steamed Ube Cake
+summary:
+  tl: Pinasingaw na mga cake na gawa sa ube, malagkit na harina at gata, nilagyan ng niyog.
+  en: Steamed cakes made with purple yam, sweet rice flour and coconut milk, topped with coconut.
+category: panghimagas
+tags: [cake, ube, steamed, coconut]
+yield: { tl: 3 dosenang cake, en: 3 dozen cakes }
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: ube, en: purple yam }
+        note: { tl: "hinugasan, binalatan at hiniwa nang kubo", en: "washed, peeled and cubed" }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: malagkit na harina, en: sweet rice flour }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - amount: 4
+        unit: { tl: kutsara, en: tbsp }
+        item: baking powder
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: gadgad na niyog, en: grated coconut }
+
+review:
+  - The text reads like an American cooking site recipe (Allrecipes style) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - 4 tablespoons of baking powder is a lot for this amount of batter; check the amount.
+  - The yield line "Makes 3 dozen cakes." was moved to the yield field.
+  - The steps were split into one or two sentences each.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Takpan ng tubig ang ube at pakuluan hanggang lumambot. Alisin ang tubig at ipasa sa ricer. Durugin hanggang makinis.
+        en: Cover the yams with water and boil until tender or soft. Drain and put through a ricer. Mash until smooth.
+      - tl: Paghaluin ang harina at tubig sa isang bowl para makabuo ng makapal na batter.
+        en: Mix the flour and water in a bowl to form a thick batter.
+      - tl: Idagdag ang asukal at ang dinurog na ube. Haluing mabuti. Salain para matanggal ang mga buo-buo.
+        en: Add the sugar and mashed yams. Blend well. Strain to remove lumps.
+      - tl: Idagdag ang gata at baking powder at haluing mabuti.
+        en: Add the coconut milk and the baking powder and mix well.
+      - tl: Ibuhos ang halo sa mga greased na muffin pan hanggang 2/3 puno at i-steam sa kumukulong tubig nang mga 30 minuto, o hanggang malinis ang toothpick na itinusok.
+        en: Pour the mixture into greased muffin pans to 2/3 full and steam over boiling water about 30 minutes, or until a toothpick inserted comes out clean.
+      - tl: Ihain nang mainit, maligamgam o room temperature, nilagyan sa ibabaw ng niyog.
+        en: Serve hot, warm or at room temperature, topped with coconut.
