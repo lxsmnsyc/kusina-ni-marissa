@@ -1,0 +1,110 @@
+title: Langka Cheesecake
+summary:
+  tl: Baked cheesecake na may langka sa loob at ibabaw, may graham crust.
+  en: A baked cheesecake with jackfruit in the filling and on top, on a graham crust.
+category: panghimagas
+tags: [cheesecake, langka, jackfruit, graham, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Crust, en: Crust }
+    items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: graham cracker crumbs
+        note: { tl: 168 g, en: 168 g }
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantikilya, en: butter }
+        note: { tl: "tinunaw, 168 g", en: "melted, 168 g" }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: asukal, en: sugar }
+        note: { tl: "granulated, 38 g", en: "granulated, 38 g" }
+  - title: { tl: Filling, en: Filling }
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: cream cheese
+        note: { tl: 234 g, en: 234 g }
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: condensed milk
+      - amount: 3
+        item: { tl: pula ng itlog, en: egg yolks }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: cream, en: cream }
+        note: { tl: "makapal, 118 g", en: "thick, 118 g" }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: cornstarch
+        note: { tl: 64 g, en: 64 g }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: langkang minatamis, en: langka preserves }
+        note: { tl: "dinurog na pino (pureed), 127 g", en: "pureed, 127 g" }
+      - amount: 3
+        item: { tl: puti ng itlog, en: egg whites }
+      - amount: 2/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+        note: { tl: "granulated, 133 g", en: "granulated, 133 g" }
+  - title: { tl: Topping, en: Topping }
+    items:
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: langkang minatamis, en: langka preserves }
+        note: { tl: "hiniwa, 64 g", en: "slices, 64 g" }
+      - amount: 1 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: gelatin
+        note: { tl: "unflavored, 5 g", en: "unflavored, 5 g" }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: cream, en: cream }
+        note: { tl: "all-purpose, malamig, 236 g", en: "all-purpose, chilled, 236 g" }
+
+review:
+  - The text reads like a Filipino baking blog or a cookbook with US and gram measures and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post lists 3/4 cup butter as 168 g, the same as 2 cups of graham crumbs; one of the gram figures may be wrong. Gram figures were kept in the notes as written.
+  - The post says "pre-heated 350ºF over 40 minutes"; it was read as "oven 40 minutes".
+  - The post says "Eggyolks" and "Eggwhites"; they were written as egg yolks and egg whites.
+  - The post gives the topping cream as "Cream, all-purpose, chilled" and the filling cream as "Cream, thick"; they were kept as written.
+  - The steps were grouped under short titles (Crust, Filling, Topping).
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Crust, en: Crust }
+    steps:
+      - tl: Pagsamahin ang crumbs, mantikilya at asukal. Idiin ang halo sa 9-inch na pie pan. I-bake sa preheated na oven sa 350 °F nang 5 minuto. Palamigin, saka i-chill.
+        en: Combine the crumbs, butter and sugar. Press the mixture into a 9-inch pie pan. Bake in a preheated 350 °F oven for 5 minutes. Cool, then chill.
+  - title: { tl: Filling, en: Filling }
+    steps:
+      - tl: Sa isang bowl, batihin ang cream cheese.
+        en: In a bowl, beat the cream cheese.
+      - tl: Ihalo ang gatas, pula ng itlog, makapal na cream, cornstarch at vanilla. Haluing mabuti.
+        en: Blend in the milk, egg yolks, cream (thick), cornstarch and vanilla. Blend well.
+      - tl: Idagdag ang langkang minatamis. Haluing mabuti. Itabi.
+        en: Add the langka preserves. Blend well. Set aside.
+      - tl: Sa isa pang bowl, batihin ang puti ng itlog hanggang mabuo ang soft peaks.
+        en: In another bowl, beat the egg whites until soft peaks form.
+      - tl: Unti-unting idagdag ang asukal hanggang mabuo ang stiff peaks. I-fold sa cream cheese mixture.
+        en: Add the sugar gradually until stiff peaks form. Fold into the cream cheese mixture.
+      - tl: Ibuhos sa inihandang crust. I-bake sa preheated na oven sa 350 °F nang 40 minuto. Palamigin. Ihanda ang topping.
+        en: Pour into the prepared crust. Bake in a preheated 350 °F oven for 40 minutes. Cool. Prepare the topping.
+  - title: { tl: Topping, en: Topping }
+    steps:
+      - tl: Ayusin ang hiniwang langka sa ibabaw ng pie.
+        en: Arrange the langka slices on top of the pie.
+      - tl: Tunawin ang gelatin sa tubig. Lutuin sa mahinang apoy. Palamigin. Kapag medyo buo na, ibuhos sa ibabaw ng inayos na langka.
+        en: Dissolve the gelatin in the water. Cook over low heat. Cool. When slightly set, pour over the arranged langka slices.
+      - tl: Batihin ang malamig na cream sa mataas na bilis ng electric mixer hanggang dumoble ang volume. Ilagay sa pastry bag at i-pipe ang gustong disenyo sa ibabaw ng pie. I-chill ang pie hanggang ihain.
+        en: Beat the chilled cream at high speed of an electric mixer until double in volume. Place in a pastry bag and pipe the desired design onto the pie surface. Chill the pie until serving time.
