@@ -1,0 +1,114 @@
+title: Yema Cake
+summary:
+  tl: Chiffon cake na may yema (milk custard) na palaman at balot.
+  en: A chiffon cake filled and covered with yema (milk custard) frosting.
+category: panghimagas
+tags: [cake, chiffon, yema, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Batter ng Cake, en: Cake Batter }
+    items:
+      - amount: 2 1/2
+        unit: { tl: tasa, en: cup }
+        item: cake flour
+      - amount: 3
+        unit: { tl: kutsarita, en: tsp }
+        item: baking powder
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantika ng gulay, en: vegetable oil }
+      - amount: 6
+        item: { tl: pula ng itlog, en: egg yolks }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: buong gatas, en: whole milk }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: lemon extract
+  - title: Meringue
+    items:
+      - amount: 6
+        item: { tl: puti ng itlog, en: egg whites }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: cream of tartar
+  - title: { tl: Yema Frosting, en: Yema Frosting }
+    items:
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: { tl: evaporated milk, en: evaporated milk }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: { tl: condensed milk, en: condensed milk }
+      - amount: 6
+        item: { tl: pula ng itlog, en: egg yolks }
+      - item: { tl: gadgad na keso, en: grated cheese }
+        note: { tl: pang-garnish, en: for garnish }
+
+review:
+  - The text follows the Pinoy Hapagkainan template (one-line steps, "Cooking Tips") and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Grated cheese is used in the garnish step but was not listed; it was added to the ingredients.
+  - The sizes of the cans and of the cake pan are not given.
+  - The oven temperature is given as 347 F (about 175 C).
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Cake, en: Cake }
+    steps:
+      - tl: Ilagay ang cake flour, baking powder at asin sa mixing bowl, haluin at salain.
+        en: Put the cake flour, baking powder and salt in a mixing bowl, mix and sift.
+      - tl: Sa hiwalay na bowl, pagsamahin ang pula ng itlog, asukal, gatas at lemon essence.
+        en: In a separate bowl, put together the egg yolks, sugar, milk and lemon essence.
+      - tl: Batihin sa mabagal na bilis o haluin gamit ang wire whisk hanggang maging makinis.
+        en: Beat on slow speed or mix with a wire whisk until smooth.
+      - tl: Pagsamahin ang tuyo at basang halo, ipagpatuloy ang paghalo hanggang maging maayos. Itabi.
+        en: Combine the dry and wet mixtures and keep mixing until well blended. Set aside.
+      - tl: Sa hiwalay na bowl, paghaluin ang puti ng itlog at cream of tartar.
+        en: In a separate bowl, mix the egg whites and cream of tartar.
+      - tl: Unti-unting idagdag ang asukal at ipagpatuloy ang pagbati hanggang matigas pero hindi tuyo.
+        en: Gradually add the sugar and keep beating until stiff but not dry.
+      - tl: Pagsamahin ang halo ng harina at ang halo ng puti ng itlog.
+        en: Combine the flour mixture and the egg white mixture.
+      - tl: Dahan-dahang idagdag ang mantika ng gulay at i-fold gamit ang rubber spatula.
+        en: Slowly add the vegetable oil and fold with a rubber spatula.
+      - tl: Lagyan ng liner o grasa ang cake pan at ibuhos ang halo.
+        en: Line or grease a cake pan and pour in the mixture.
+      - tl: I-bake sa preheated na oven sa 347 °F nang 40 minuto.
+        en: Bake in a preheated oven at 347 °F for 40 minutes.
+  - title: { tl: Yema Frosting, en: Yema Frosting }
+    steps:
+      - tl: Sa mababaw na kawali, pagsamahin ang condensed milk, evaporated milk at pula ng itlog.
+        en: In a shallow pan, combine the condensed milk, evaporated milk and egg yolks.
+      - tl: Lutuin sa mahinang apoy habang patuloy na hinahalo hanggang lumapot.
+        en: Cook over low heat, stirring continuously, until thick.
+  - title: { tl: Pagdekorasyon, en: Decoration }
+    steps:
+      - tl: Hatiin nang pahalang ang chiffon cake para magkaroon ng dalawang parihabang cake.
+        en: Slice the chiffon cake in half horizontally to make two rectangular layers.
+      - tl: Pahiran ng yema frosting ang ibabaw ng unang hati ng chiffon cake.
+        en: Spread part of the yema frosting on top of the first half of the chiffon cake.
+      - tl: Ibalik ang kalahati ng cake at balutin ang buong cake ng custard.
+        en: Put back the other half of the cake and cover the whole cake with the custard.
+      - tl: Lagyan ng gadgad na keso at ihain kasama ng mainit o malamig na inumin.
+        en: Garnish with grated cheese and serve with hot or cold drinks.
+
+notes:
+  - tl: Isa pang paraan ng paggawa ng custard, maglagay ng metal na mixing bowl sa ibabaw ng kaserola na may umuusok na tubig, at haluin palagi hanggang lumapot.
+    en: Another way of making the custard is to place a metal mixing bowl over a casserole with steaming water, stirring constantly until the mixture thickens.
+  - tl: Kapag ifo-fold ang meringue sa batter, huwag haluin. Hiwain at i-fold sa tamang timpla ng oras, dahil kapag masyadong mabagal ay magiging matubig ang halo.
+    en: When folding the meringue into the batter, do not stir. Cut and fold with good timing, since going too slowly makes the mixture watery.
+  - tl: Hayaang umabot sa room temperature ang puti ng itlog bago batihin. Hindi bubula nang maayos ang malamig na puti ng itlog.
+    en: Let the egg whites come to room temperature before whipping. Cold egg whites will not peak or foam.
+  - tl: Puwedeng pamalit ang all-purpose flour sa cake flour, pero medyo magaspang ang magiging cake.
+    en: All-purpose flour can be used instead of cake flour, but the cake will be a bit granulated.
