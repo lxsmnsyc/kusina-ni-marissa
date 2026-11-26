@@ -1,0 +1,59 @@
+title:
+  tl: Daing na Bangus
+  en: Marinated Milkfish (Daing na Bangus)
+summary:
+  tl: Bangus na ibinabad sa suka at bawang magdamag, tinuyo at pinirito.
+  en: Milkfish marinated overnight in vinegar and garlic, dried and then fried.
+category: ulam
+tags: [bangus, milkfish, fish, seafood, marinated, fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        item: { tl: malaking bangus, en: large milkfish (bangus) }
+        note: { tl: o higit pa, en: or more }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: suka, en: vinegar }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: puting paminta, en: white pepper }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: bawang, en: garlic }
+        note: { tl: hiniwang pino, en: chopped }
+      - item: { tl: asin, en: salt }
+      - item: { tl: kamatis, en: tomatoes }
+        note: { tl: "hiniwa, pang-garnish", en: "cut, for garnish" }
+
+review:
+  - The text reads like a how-to article or blog post and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Salt is used in the marinade step but is not listed, and the post gives no amount. It was added to the ingredients without an amount.
+  - Frying oil is not listed, and the post gives no frying time or oven temperature. Nothing was added.
+  - The tomatoes for garnish were added to the ingredients from the last step ("You may garnish with cut tomatoes").
+  - The title "HOW TO MAKE DAING NA BANGUS" was shortened to the dish name.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Tanggalin ang kaliskis ng isda, ang tinik sa gulugod at bituka, pati ang hasang.
+        en: Remove the scales of the fish and remove the backbones and entrails, including the gills.
+      - tl: Hugasan nang mabuti ang isda sa umaagos na tubig.
+        en: Wash the fish properly in running water.
+      - tl: Pagsamahin ang suka, asin, toyo, puting paminta at bawang para sa marinade.
+        en: Combine the vinegar, salt, soy sauce, white pepper and garlic to make the marinade.
+      - tl: Ibabad ang bangus sa marinade magdamag.
+        en: Marinate the bangus overnight.
+      - tl: Alisin ang isda sa marinade at patuyuin sa oven hanggang matuyo.
+        en: Drain the fish and dry it in the oven until dry.
+      - tl: Balutin ang isda sa tin foil at i-freeze kapag malamig na.
+        en: Wrap the fish in tin foil and freeze once cooled.
+      - tl: Kapag lulutuin na, i-thaw muna ang isda at iprito bago kainin.
+        en: When ready to cook, thaw the fish first and fry before eating.
+      - tl: Ihain nang mainit. Maaaring lagyan ng hiniwang kamatis bilang garnish.
+        en: Serve hot. You may garnish with cut tomatoes.
