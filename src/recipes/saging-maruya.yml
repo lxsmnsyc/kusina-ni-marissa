@@ -1,0 +1,53 @@
+title: Saging Maruya
+summary:
+  tl: Hiniwang saging na saba na isinawsaw sa batter, piniprito at ginugulong sa asukal.
+  en: Sliced saba bananas dipped in batter, fried and rolled in sugar.
+category: merienda
+tags: [banana, saba, fried, sweet]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Batter, en: Batter }
+    items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: harina, en: flour }
+      - amount: 3/4
+        unit: { tl: kutsarita, en: tsp }
+        item: baking powder
+      - amount: 1/4
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1
+        item: { tl: itlog, en: egg }
+        note: { tl: optional, en: optional }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: gatas, en: milk }
+  - items:
+      - amount: 3
+        item: { tl: hinog na saba, en: ripe saba bananas }
+        note: { tl: binalatan at hiniwa nang pahaba, en: peeled and sliced lengthwise }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantika, en: vegetable oil }
+      - item: { tl: harina, en: flour }
+        note: { tl: pang-dredge, en: for dredging }
+      - item: { tl: asukal, en: sugar }
+
+review:
+  - The post credits the photo to carolynsyaya.blogspot.com; the text may come from the same site. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The sugar has no amount.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa isang bowl, salain ang harina, baking powder at asin. Idagdag ang gatas at itlog, at batihin hanggang makinis.
+        en: In a bowl, sift together the flour, baking powder and salt. Add the milk and egg, and beat until smooth.
+      - tl: Painitin ang mantika sa kawali (o malaking kasirola) sa katamtamang apoy.
+        en: Heat the oil in a frying pan (or a large saucepan) over medium heat.
+      - tl: Pakonti-konti, igulong ang hiwa ng saging sa harina at isawsaw sa batter. Iprito sa mainit na mantika hanggang maging golden brown.
+        en: In batches, roll the banana slices in flour and then dip in the batter. Fry in hot oil until golden brown.
+      - tl: Patuluin sa paper towel. Igulong sa asukal. Ilagay sa serving dish at ihain.
+        en: Drain on paper towels. Roll in sugar. Place in a serving dish and serve.
