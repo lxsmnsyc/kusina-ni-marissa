@@ -1,0 +1,59 @@
+title:
+  tl: Ginataang Labong
+  en: Bamboo Shoots in Coconut Milk
+summary:
+  tl: Labong at maliliit na hipon sa gata, may saluyot.
+  en: Bamboo shoots and small shrimp in coconut milk, with saluyot.
+category: ulam
+tags: [labong, bamboo shoots, shrimp, coconut milk, saluyot]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/4
+        unit: { tl: kilo, en: kg }
+        item: { tl: labong, en: bamboo shoots }
+      - amount: 1/4
+        unit: { tl: kilo, en: kg }
+        item: { tl: maliliit na hipon, en: small shrimp }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: kakang gata, en: pure coconut milk (kakang gata) }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: manipis na gata, en: thin coconut milk }
+      - amount: 1
+        item: { tl: maliit na sibuyas, en: small onion }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: saluyot, en: saluyot }
+        note: { tl: nilinis, en: cleaned }
+      - item: { tl: asin, en: salt }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - >-
+    The text is plain and short, but it is not clearly in Marissa's casual style, so it may be
+    copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - '"Boiled the bamboo shoots" was corrected to "Boil the bamboo shoots".'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Pakuluan ang labong hanggang lumambot. Kung malambot na, alisin ang tubig at palitan ng
+          manipis na gata. Pakuluin, saka ilagay ang hipon, asin at sibuyas. Pakuluan nang marahan
+          hanggang halos luto na.
+        en: >-
+          Boil the bamboo shoots until tender, if it's already tender remove the water, then replace
+          it with light coconut milk, bring to boil then put the shrimps, salt and onion, simmer until
+          it's almost done.
+      - tl: >-
+          Ilagay ang saluyot at pakuluan nang marahan nang 2 minuto, saka ilagay ang kakang gata.
+          Pakuluan nang isang minuto, saka patayin ang apoy.
+        en: >-
+          Put the saluyot and simmer for 2 minutes then put the pure coconut milk, simmer for a
+          minute then turn off the heat.
+      - tl: Ihain nang mainit.
+        en: Serve hot.
