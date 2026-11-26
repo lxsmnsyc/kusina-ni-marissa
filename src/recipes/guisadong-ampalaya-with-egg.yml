@@ -1,0 +1,74 @@
+title:
+  tl: Guisadong Ampalaya with Egg
+  en: Sautéed Bitter Gourd with Egg
+summary:
+  tl: Ginisang ampalaya na may hipon at itlog.
+  en: Sautéed bitter gourd with shrimp and egg.
+category: ulam
+tags: [ampalaya, shrimp, egg, sauteed]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        item: { tl: katamtamang laking ampalaya, en: medium bitter gourd (ampalaya) }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: hipon, en: shrimp }
+        note: { tl: binalatan at tinanggalan ng bituka, en: peeled and deveined }
+      - amount: 3
+        item: { tl: katamtamang laking itlog, en: medium eggs }
+        note: { tl: binati, en: beaten }
+      - amount: 1
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: dinikdik, en: minced }
+      - amount: 1
+        item: { tl: katamtamang laking sibuyas, en: medium onion }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 2
+        item: { tl: katamtamang laking kamatis, en: medium tomatoes }
+        note: { tl: hiniwa, en: sliced }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig o chicken stock, en: water or chicken stock }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: cooking oil }
+
+review:
+  - >-
+    The text reads like a Filipino recipe site and is not in Marissa's usual style, so it may be
+    copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post credits the photo to vozzog.dreamv1b.com; the text may come from the same site.
+  - '"glove garlic" was corrected to "clove garlic" and "tbspoon" to tbsp.'
+  - The salt for the ampalaya (step 1) has no amount.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Linisin ang ampalaya, hiwain at alisin ang buto. Hiwaing manipis at budburan ng asin,
+          saka haluing mabuti para mabawasan ang pait.
+        en: >-
+          Clean ampalaya, cut and remove seeds. Slice thinly and sprinkle with salt and mix well, to
+          lessen the bitter taste.
+      - tl: Ilagay ang hiniwang ampalaya sa mangkok na may mainit na tubig at itabi nang ilang minuto.
+        en: Put slice ampalaya in a bowl with hot water and set aside for a few minutes.
+      - tl: Sa wok, magpainit ng mantika at igisa ang bawang, sibuyas at kamatis.
+        en: In a wok, heat cooking oil and saute garlic, onion and tomatoes.
+      - tl: Idagdag ang piniga at sinalang ampalaya at haluin nang 5 minuto.
+        en: Add drained ampalaya and stir for 5 minutes.
+      - tl: Ilagay ang tubig o chicken stock at pakuluin.
+        en: Add water or chicken stock and bring to a boil.
+      - tl: Pakuluan nang marahan nang 5 minuto pa o hanggang maluto ang ampalaya.
+        en: Simmer for another 5 minutes or until ampalaya is done.
+      - tl: Idagdag ang hipon at haluin nang 5 minuto pa.
+        en: Add shrimps and stir for another 5 minutes.
+      - tl: Ilagay ang binating itlog at lutuin nang 2 minuto pa.
+        en: Add beaten eggs and cook for another 2 minutes.
+      - tl: Timplahan ng asin at paminta. Ihain nang mainit kasama ng kanin.
+        en: Salt and pepper to taste. Serve hot with rice.
