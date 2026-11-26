@@ -1,0 +1,58 @@
+title: Ginataang Monggo
+summary:
+  tl: Matamis na ginataan ng monggo at malagkit na bigas.
+  en: A sweet coconut milk dessert of mung beans and sticky rice.
+category: merienda
+tags: [monggo, coconut-milk, sticky-rice, sweet]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: malagkit, en: sticky rice (malagkit) }
+        note: { tl: hinugasan, en: washed }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: monggo, en: mung beans (monggo) }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1
+        unit: can
+        item: { tl: gata, en: coconut milk }
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: butil ng mais, en: corn kernels }
+        note: { tl: opsyonal, en: optional }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla extract
+        note: { tl: opsyonal, en: optional }
+
+review:
+  - The text reads like a Filipino recipe site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - '"Crushed the monggo" was corrected to "Crush the monggo" (guessed imperative form).'
+  - The size of the can of coconut milk is not given.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa kawali, i-toast ang monggo hanggang maging brown at mabango.
+        en: In a pan, toast the monggo until roasted and brown.
+      - tl: Durugin ang monggo gamit ang rolling pin o bote. Itabi.
+        en: Crush the monggo using a rolling pin or bottle. Set aside.
+      - tl: Sa kaserola, paghaluin ang bigas, inihaw na monggo, tubig at gata.
+        en: In a casserole, mix the rice, roasted monggo, water and coconut milk.
+      - tl: Lutuin sa mahinang apoy hanggang halos masipsip ang gata. Haluin paminsan-minsan.
+        en: Cook on low heat until the coconut milk is almost absorbed. Stir occasionally.
+      - tl: >-
+          Idagdag ang asukal, butil ng mais at vanilla extract at haluing mabuti. Alisin sa apoy.
+          Ilipat sa serving bowl at ihain nang mainit.
+        en: >-
+          Add the sugar, corn kernels and vanilla extract and stir well. Remove from heat. Transfer
+          to a serving bowl and serve hot.
