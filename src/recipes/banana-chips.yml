@@ -1,0 +1,71 @@
+title: Banana Chips
+summary:
+  tl: Manipis na hiwa ng saging na saba na pinirito hanggang malutong, maalat o matamis.
+  en: Thin slices of saba bananas deep-fried until crisp, salted or sweetened.
+category: merienda
+tags: [banana, saba, chips, fried, snack]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 5
+        item: { tl: hilaw na saging na saba, en: raw saba bananas }
+        note: { tl: binalatan, en: peeled }
+      - item: { tl: mantika, en: oil }
+        note: { tl: pamprito, en: for deep-frying }
+      - item: { tl: asin, en: salt }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: brown sugar, en: brown sugar }
+        note: { tl: para sa matamis na chips, en: for sweetened chips }
+
+review:
+  - The post says "instead of salt in step 7". The paste of water and salt is step 7 only when the steps are counted in order, so it was reworded to "instead of the salt paste".
+  - The post numbers only step 13 ("13. Fry again..."). The numbers were dropped.
+  - The salted iced water in the first step is not listed, and the sugar solution for the sweetened chips has no amounts.
+  - The sweetened-chips steps were put in a separate step group.
+  - The post says "Chop the bananas"; it likely means slice, and the wording was kept. "Easily peel" was kept as written.
+  - The text reads like a recipe site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Balatan nang madali ang mga saging at ilagay sa maalat na yelong tubig.
+        en: Easily peel the bananas and put them in salted iced water.
+      - tl: Hiwain nang manipis, mga kalahati hanggang isang milimetro ang bawat hiwa.
+        en: Chop the bananas thinly, around half a millimeter to one millimeter each slice.
+      - tl: Ibabad sa tubig nang 10 minuto at patuyuin ang tubig nang lubusan.
+        en: Keep in water for 10 minutes and then drain out the water completely.
+      - tl: Ilipat sa kitchen cloth para matanggal ang basa.
+        en: Transfer to a kitchen cloth to remove the moisture.
+      - tl: Painitin ang mantika hanggang magsimulang umusok.
+        en: Heat the oil till it starts fuming.
+      - tl: Iprito ang mga hiwa hanggang halos malutong. Kaunting hiwa lang ang ilagay sa bawat prito.
+        en: Deep-fry the slices till almost crisp. Add a few slices at a time.
+      - tl: Gumawa ng paste na may 1/2 kutsaritang tubig at 1/4 kutsaritang asin.
+        en: Prepare a paste of 1/2 tsp water and 1/4 tsp salt.
+      - tl: Ilagay ang paste sa mantika. Ito ang magpapalutong sa mga hiwa.
+        en: Add this paste to the oil. This will make the slices crispier.
+      - tl: Ulitin para sa natitirang mga hiwa.
+        en: Repeat the procedure for the remaining slices.
+      - tl: Patuyuin ang chips sa absorbent paper.
+        en: Drain the chips on absorbent paper.
+      - tl: Palamigin at itago sa lalagyang hindi pinapasukan ng hangin.
+        en: Cool and store them in an airtight container.
+  - title: { tl: Matamis, en: Sweetened }
+    steps:
+      - tl: >-
+          Kung gusto ng matamis, sa halip na ang paste ng asin, ibabad sa inihandang sugar solution
+          nang dalawa hanggang tatlong minuto.
+        en: >-
+          If you want to make the sweetened kind, instead of the salt paste, soak in your prepared
+          sugar solution for around two to three minutes.
+      - tl: Salain nang mabuti sa colander.
+        en: Drain well in your colander.
+      - tl: Iprito muli sa mantika hanggang golden brown o hanggang tumigil ang pagbubula.
+        en: Fry again in cooking oil until golden brown or when the bubbling ceases.
+      - tl: >-
+          Patuyuin at palamigin sa mga tray na may absorbent paper. Itago sa selyadong garapon o
+          plastic.
+        en: >-
+          Drain, and cool in trays with absorbent paper. Keep in sealed jars or plastic bags.
