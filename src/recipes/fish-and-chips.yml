@@ -1,0 +1,66 @@
+title: Fish and Chips
+summary:
+  tl: Piniritong fillet ng cream dory na binalot sa harina at itlog, may kasamang french fries.
+  en: Deep-fried cream dory fillets coated in flour and egg, served with fries.
+category: ulam
+tags: [fish, dory, fried, potato]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 750
+        unit: g
+        item: { tl: fillet ng isda (cream dory ang ginamit), en: fish fillets (cream dory used) }
+        note: { tl: hiniwa na pang-serve, en: cut into serving pieces }
+      - amount: 2
+        unit: { tl: piraso, en: piece }
+        item: { tl: patatas, en: potatoes }
+        note: { tl: nilinis at hiniwa, en: cleaned and sliced }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: harina, en: flour }
+      - amount: 2
+        item: { tl: hilaw na itlog, en: raw eggs }
+        note: { tl: binati, en: beaten }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for frying }
+
+review:
+  - The text reads like a filipinostylerecipe post and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The "Part 1 / Part 2" layout was restructured into step groups titled Coating and Frying.
+  - The garlic-mayo dip is served with the dish but is not listed and no recipe is given.
+  - '"Prepare beaten eggs into a separate bowls" was reworded as "Put the beaten eggs in a separate bowl", and "untilgolden" was corrected to "until golden".'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Pagbabalot, en: Coating }
+    steps:
+      - tl: Sa bowl, paghaluin ang harina, asin at paminta. Itabi.
+        en: In a bowl, combine flour, salt and pepper then mix well. Set aside.
+      - tl: Ilagay ang binating itlog sa hiwalay na bowl.
+        en: Put the beaten eggs in a separate bowl.
+      - tl: Ibalot ang fillet sa pinaghalong harina at kalugin para matanggal ang sobrang harina.
+        en: Dredge fish fillet into flour mixture then shake off to remove excess flour.
+      - tl: Isawsaw sa binating itlog at ibalot ulit sa harina para matakpan ang lahat ng gilid.
+        en: Dip in beaten eggs and dredge again into flour mixture to coat all sides.
+      - tl: Gawin ito sa lahat ng natitirang fillet. Itabi.
+        en: Repeat the steps for remaining fish fillets. Set aside.
+  - title: { tl: Pagprito, en: Frying }
+    steps:
+      - tl: >-
+          Sa kawali, magpainit ng sapat na mantika at iprito nang malalim ang bawat fillet nang 3-5
+          minuto o hanggang mag-golden brown. Ihango sa paper towel at itabi.
+        en: >-
+          In a pan, heat enough oil then deep fry each fish fillet for 3-5 minutes or until golden
+          brown. Drain on paper towel and set aside.
+      - tl: >-
+          Sa parehong kawali, iprito nang malalim ang patatas nang 3 minuto. Ihango sa paper towel
+          at itabi.
+        en: >-
+          In the same frying pan, deep fry potatoes for 3 minutes then drain on paper towel and set
+          aside.
+      - tl: Ilipat ang fillet at fries sa serving plate at ihain kasama ng garlic-mayo dip.
+        en: Transfer fish fillets and fries into serving plate then serve with garlic-mayo dip.
