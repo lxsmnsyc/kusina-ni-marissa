@@ -1,0 +1,43 @@
+title: Kalamay na Pinipig
+summary:
+  tl: Pinipig na niluto sa gata at asukal hanggang lumapot, nilagyan ng tinustang niyog sa ibabaw.
+  en: Pinipig cooked in coconut milk and sugar until thick, topped with toasted coconut.
+category: panghimagas
+tags: [pinipig, coconut, kakanin, sticky]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: litro, en: liter }
+        item: pinipig
+      - amount: 2
+        item: { tl: niyog, en: coconuts }
+      - amount: 1
+        unit: { tl: puswelo, en: cup }
+        item: { tl: asukal, en: sugar }
+
+review:
+  - The text reads like an old Tagalog cookbook ("puswelo") and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post is written in old-style Tagalog and uses "puswelo" for cup; it is converted to cup in English.
+  - The post spells "pinipig" as "piniping"; this was corrected as a typo.
+  - The post does not say how to toast the coconut. The toasted topping is the grated coconut left after squeezing out the milk (sapal).
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Kudkurin at pigain ang niyog upang makakuha ng 3 puswelong gata.
+        en: Grate and squeeze the coconuts to get 3 cups of coconut milk.
+      - tl: Ibabad ng ilang sandali ang pinipig sa 1.5 puswelong gata.
+        en: Soak the pinipig for a short while in 1 1/2 cups of the coconut milk.
+      - tl: Pakuluan sa kawali ang nalalabing gata na kasama na ang asukal. Huwag lulubayan ang paghalo.
+        en: Boil the remaining coconut milk with the sugar in a pan. Keep stirring.
+      - tl: Pagkulo, ihulog ang ibinabad na pinipig. Hinaan ang apoy.
+        en: When it boils, add the soaked pinipig. Lower the heat.
+      - tl: Huwag ding lulubayan ang paghalo hanggang sa lumapot at magmantika nang bahagya ang kalamay.
+        en: Keep stirring until the kalamay thickens and turns slightly oily.
+      - tl: Isalin sa bandeha.
+        en: Transfer to a tray.
+      - tl: Budburan sa ibabaw ng tinustang niyog (sapal ng ginatang niyog).
+        en: Sprinkle toasted coconut (the pulp left after squeezing the milk) on top.
