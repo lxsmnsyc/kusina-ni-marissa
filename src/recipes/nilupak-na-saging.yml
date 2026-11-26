@@ -1,0 +1,42 @@
+title: Nilupak na Saging
+summary:
+  tl: Pinakuluang saging na saba na dinurog kasama ng niyog at asukal, hinulma at inihain sa dahon ng saging.
+  en: Boiled saba bananas mashed with young coconut and sugar, molded and served on banana leaves.
+category: panghimagas
+tags: [banana, saba, coconut, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 15
+        unit: { tl: piraso, en: piece }
+        item: { tl: pinakuluang saging (saba), en: boiled saba bananas }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: ginayat na batang niyog, en: grated young coconut }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: brown sugar
+        note: { tl: o higit pa ayon sa panlasa, en: or more to taste }
+      - item: butter o margarine
+        note: { tl: pang-pahid sa molde, en: to coat the mold }
+      - item: { tl: dahon ng saging, en: banana leaves }
+        note: { tl: isterilisado, en: sterilized }
+
+review:
+  - The post credits the photo to capalonga.blogspot.com; the text may come from the same site. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post says to serve on "round shaped banana leaves" and does not say how to sterilize them.
+  - The word almiris in step 1 is a mortar and pestle, as the post says.
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Gilingin o durugin ang pinakuluang saging gamit ang almires.
+        en: Grind or crush the boiled bananas with an almires (mortar and pestle).
+      - tl: Idagdag ang ginayat na niyog at asukal. Gilingin o durugin muli para maghalo nang mabuti.
+        en: Add the grated coconut and sugar. Grind or crush again to mix very well.
+      - tl: Ilagay sa molde na pinahiran ng margarine o butter.
+        en: Put in a mold coated with margarine or butter.
+      - tl: Ihain sa bilog na dahon ng saging.
+        en: Serve on round-shaped banana leaves.
