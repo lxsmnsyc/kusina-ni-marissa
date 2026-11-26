@@ -1,0 +1,61 @@
+title: Shakoy
+subtitle: Bitso-bitso
+summary:
+  tl: Pinilipit na tinapay na piniprito at binabalot sa asukal, masarap na merienda.
+  en: Twisted yeast dough fried and coated in sugar, a good merienda.
+category: merienda
+tags: [shakoy, bitso-bitso, yeast, fried, sweet]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: harina, en: flour }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: maligamgam na tubig, en: lukewarm water }
+      - amount: 1
+        item: { tl: itlog, en: egg }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: butter
+        note: { tl: "malamig, hiniwa na pakuwadrado", en: "cold, cut into cubes" }
+      - amount: 1
+        unit: { tl: pack, en: pack }
+        item: yeast
+        note: { tl: 1 kutsarita, en: 1 teaspoon }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - item: { tl: asukal, en: sugar }
+        note: { tl: "dagdag, pang-coat", en: "extra, for coating" }
+      - item: { tl: mantika, en: oil }
+        note: { tl: "pamprito, mas maganda kung may deep fryer", en: "for frying, better with a deep fryer" }
+
+review:
+  - The post credits the photo to forum.philboxing.com; the text may come from the same site. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post says "like the picture on top", but no photo was sent with this recipe.
+  - The post says 1 pack yeast (1 teaspoon yeast); it is kept as pack with a note of 1 teaspoon.
+  - The post's intro line "How about SHAKOY (bitso-bitso) for merienda?" was used for the title and summary.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa malaking bowl, paghaluin ang harina, asukal, yeast, asin at butter. Haluing mabuti hanggang maghalo ang lahat.
+        en: In a large bowl, combine the flour, sugar, yeast, salt and butter. Mix well until everything is incorporated.
+      - tl: Ilagay ang itlog at maligamgam na tubig at simulang paghaluin.
+        en: Add the egg and the lukewarm water and start mixing together.
+      - tl: Masahin ang dough sa malinis at may harinang ibabaw hanggang makinis at malastiko. Hayaang umalsa nang 1-2 oras.
+        en: Knead the dough on a clean floured surface until smooth and elastic. Let it rise for 1-2 hours.
+      - tl: Hatiin ang dough sa 14 na piraso. Igulong ang bawat piraso na hugis sigarilyo at pilipitin.
+        en: Divide the dough into 14 pieces. Roll each piece into a cigar shape and twist it.
+      - tl: Hayaang umalsa nang 20-30 minuto. (Sapat na oras para painitin ang deep fryer sa katamtamang hina.)
+        en: Let it rise for 20-30 minutes. (Enough time to heat the deep fryer on medium low.)
+      - tl: Iprito nang mga 1-2 minuto bawat gilid. Palamigin. Ilagay sa plastic bag na may asukal at kalugin.
+        en: Fry for about 1-2 minutes on each side. Let it cool. Put in a plastic bag with sugar and shake it.
+      - tl: Pinakamasarap kapag mainit pa, kasama ng paboritong inumin tulad ng kape o mainit na tsokolate.
+        en: Best served hot with your favorite drinks, like coffee or hot chocolate.
