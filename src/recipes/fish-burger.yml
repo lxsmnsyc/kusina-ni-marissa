@@ -1,0 +1,57 @@
+title: Fish Burger
+summary:
+  tl: Tinadtad na isda na hinaluan ng biskotso, itlog at sibuyas, binilog at piniprito.
+  en: Minced fish mixed with bread crumbs, egg and onion, shaped into patties and fried.
+category: ulam
+tags: [fish, patty, fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: libra, en: lb }
+        item: { tl: isda (matigas na laman), en: fish (firm flesh) }
+      - amount: 1/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: gatas, en: milk }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: parsley
+      - amount: 3/4
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: biskotso, en: bread crumbs }
+        note: { tl: dinikdik, en: crushed }
+      - amount: 1
+        item: { tl: itlog, en: egg }
+      - amount: 1
+        item: { tl: sibuyas, en: onion }
+        note: { tl: pino ang hiwa, en: finely chopped }
+      - item: { tl: arina, en: flour }
+      - item: tomato sauce
+      - item: { tl: paminta, en: pepper }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for frying }
+
+review:
+  - The text reads like an old Tagalog cookbook and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Pepper and oil for frying are used in the steps but not listed. They were added with no amounts.
+  - Tomato sauce is listed but not used in the steps. It was assumed to be the dipping sauce ("sawsawan").
+  - No amount is given for the flour.
+  - The English translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Tadtarin nang pino ang isda matapos alisan ng tinik.
+        en: Remove the bones from the fish, then mince it finely.
+      - tl: Ilagay ang biskotsong dinikdik sa gatas at saka isama sa isdang hinaluan na ng itlog, sibuyas, parsley, asin at paminta.
+        en: Soak the crushed bread crumbs in the milk, then add to the fish already mixed with the egg, onion, parsley, salt and pepper.
+      - tl: Bilu-bilugin nang katamtaman ang laki.
+        en: Shape into medium-sized rounds.
+      - tl: Igulong sa arina at saka prituhin.
+        en: Roll in flour, then fry.
+      - tl: Ihain nang mainit at may kasamang sawsawan.
+        en: Serve hot with a dipping sauce.
