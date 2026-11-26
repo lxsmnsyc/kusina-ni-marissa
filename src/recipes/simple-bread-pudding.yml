@@ -1,0 +1,89 @@
+title: Simple Bread Pudding
+summary:
+  tl: Lumang tinapay na binabad sa gatas at itlog, hinaluan ng harina at kanela, at inihurno.
+  en: Old bread soaked in milk and eggs, mixed with flour and cinnamon, and baked.
+category: merienda
+tags: [bread pudding, bread, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: A
+    items:
+      - amount: 6
+        unit: { tl: tasa, en: cup }
+        item: { tl: lumang tinapay, en: old bread }
+        note: { tl: dinurog sa maliliit na piraso, en: crushed into small pieces }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: evaporated milk
+        note: { tl: malaki, en: big }
+  - title: B
+    items:
+      - amount: 3
+        item: { tl: itlog, en: eggs }
+      - amount: 2/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 6
+        unit: { tl: kutsara, en: tbsp }
+        item: margarine
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla
+  - title: C
+    items:
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: baking powder
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1/3
+        unit: { tl: tasa, en: cup }
+        item: all purpose flour
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: cinnamon powder
+  - title: { tl: Opsyonal, en: Optional }
+    items:
+      - item: { tl: pasas o mansanas, en: raisins or apples }
+        note: { tl: opsyonal, en: optional }
+
+review:
+  - Marissa's own style. A second post (Bread Pudding with Strawberry Jam) is the same recipe with the jam variation; it is in notes.
+  - The post does not say what to do with the raisins or apples (assumed folded into the mixture).
+  - The post does not say to grease the pan or muffin liners.
+  - The strawberry jam version (7 cups bread, 4 eggs) comes from the second post, not this one.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: A
+    steps:
+      - tl: Paghaluin ang A. Itabi nang 5 minuto.
+        en: Mix A. Set aside for 5 minutes.
+  - title: B
+    steps:
+      - tl: Paghaluin ang B.
+        en: Mix B.
+      - tl: Paghaluin ang A at B.
+        en: Mix A and B.
+  - title: C
+    steps:
+      - tl: Paghaluin ang C, saka ihalo sa pinagsamang A at B.
+        en: Mix C, then mix it into the combined A and B.
+      - tl: Maaaring dagdagan ng pasas o mansanas (opsyonal).
+        en: You can add raisins or apples (optional).
+  - title: { tl: Pag-bake, en: Baking }
+    steps:
+      - tl: I-bake sa pre-heated na oven sa 350F nang 20 minuto.
+        en: Bake in a preheated oven at 350F for 20 minutes.
+      - tl: Puwedeng gumamit ng baking pan o muffin liners.
+        en: You can use a baking pan or muffin liners.
+
+notes:
+  - tl: >-
+      Bersyon na may strawberry jam: 7 tasang tinapay at 4 na itlog, at nilagyan ko ng strawberry jam
+      sa gitna.
+    en: >-
+      Strawberry jam version: 7 cups bread and 4 eggs, and I add strawberry jam in the middle.
