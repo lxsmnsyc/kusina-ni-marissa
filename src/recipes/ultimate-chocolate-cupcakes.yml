@@ -1,0 +1,99 @@
+title: Ultimate Chocolate Cupcakes
+summary:
+  tl: Chocolate cupcakes na gawa sa mayonnaise at yogurt, may chocolate buttercream.
+  en: Chocolate cupcakes made with mayonnaise and yogurt, topped with chocolate buttercream.
+category: panghimagas
+tags: [cupcake, chocolate, baked]
+yield: { tl: 22 cupcakes, en: 22 cupcakes }
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Para sa cupcakes, en: For the cupcakes }
+    items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: all purpose flour
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: cocoa powder
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: baking soda
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: baking powder
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: coffee powder
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: yogurt
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: mayonnaise
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla extract
+  - title: { tl: Para sa icing, en: For the icing }
+    items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: powdered sugar
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantikilya, en: butter }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: vanilla extract
+      - amount: 5
+        unit: { tl: piraso, en: piece }
+        item: Malagos unsweetened chocolate
+        note: { tl: tableta, en: tablets }
+  - title: { tl: Pang-topping, en: For topping }
+    items:
+      - item: { tl: chocolate syrup, en: chocolate syrup }
+        note: { tl: opsyonal, en: optional }
+      - item: chocolate sprinkles
+        note: { tl: opsyonal, en: optional }
+      - item: chocolate chips
+        note: { tl: opsyonal, en: optional }
+
+review:
+  - The text reads like a Philippine baking blog and shares its layout with the Dulce de Leche Cupcakes post. It is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post lists "1/2 yoghurt" with no unit; it was read as 1/2 cup, which matches "1 cup water" mixed with it. Please check.
+  - Typos fixed (yohgurt, unsweetend, "fat 350F" to "at 350F"). "Coffee" in step 1 was read as the coffee powder.
+  - The optional toppings (chocolate syrup, sprinkles, chips) were moved into a "For topping" group.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: Cupcakes
+    steps:
+      - tl: Salain nang magkakasama ang all purpose flour, cocoa powder, baking soda, baking powder at coffee powder. Itabi.
+        en: Sift together the all purpose flour, cocoa powder, baking soda, baking powder and coffee powder. Set aside.
+      - tl: Sa maliit na bowl, paghaluin ang tubig at yogurt. Itabi din.
+        en: In a small bowl, mix the water and yogurt. Also set aside.
+      - tl: Sa malaking bowl, paghaluin ang mayonnaise, asukal at vanilla hanggang maging makinis.
+        en: In a big bowl, mix the mayonnaise, sugar and vanilla until smooth.
+      - tl: Idagdag ang isang-katlo ng halo ng harina sa halo ng mayonnaise.
+        en: Add a third of the flour mixture to the mayonnaise mixture.
+      - tl: Idagdag ang kalahati ng halo ng tubig at yogurt.
+        en: Add 1/2 of the water and yogurt mixture.
+      - tl: Ulitin ang huling dalawang hakbang hanggang maidagdag na lahat ng halo ng harina at ng tubig at yogurt sa halo ng mayonnaise.
+        en: Repeat the last two steps until all the flour mixture and the water and yogurt mixture have been added to the mayonnaise mixture.
+      - tl: Lagyan ng cupcake liner ang mga cupcake pan. Gagawa ang batter ng 22 cupcakes. Punuin ang bawat 3 oz na cupcake liner ng 1/4 tasang batter.
+        en: Line cupcake pans with cupcake liners. The batter will make 22 cupcakes. Fill each 3 oz cupcake liner with 1/4 cup batter.
+      - tl: I-bake nang 12-15 minuto sa 350 °F.
+        en: Bake for 12-15 minutes at 350 °F.
+  - title: Icing
+    steps:
+      - tl: Tunawin ang unsweetened chocolate at hayaang lumamig. Paghaluin ang mantikilya, vanilla extract at tinunaw na unsweetened chocolate. Salain ang powdered sugar at unti-unting idagdag sa halo ng mantikilya.
+        en: Melt the unsweetened chocolate and let it cool. Mix together the butter, vanilla extract and melted unsweetened chocolate. Sift the powdered sugar and slowly add it to the butter mixture.
+      - tl: (Opsyonal) Para dekorasyunan, buhusan ng chocolate syrup at lagyan ng chocolate chips at sprinkles sa ibabaw.
+        en: (Optional) To decorate, drizzle with chocolate syrup and top with chocolate chips and sprinkles.
