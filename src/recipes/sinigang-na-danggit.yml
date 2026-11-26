@@ -1,0 +1,73 @@
+title:
+  tl: Sinigang na Danggit
+  en: Rabbitfish Sinigang
+summary:
+  tl: Sinigang na danggit na may kamatis at talbos ng kamote, inasim sa sampalok.
+  en: Rabbitfish simmered in a tamarind broth with tomatoes and sweet potato tops.
+category: sabaw
+tags: [danggit, fish, seafood, sinigang, sour]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: kilo, en: kg }
+        item: { tl: danggit, en: rabbitfish (danggit) }
+        note: { tl: nilinis, en: cleaned }
+      - amount: 1
+        unit: { tl: pakete, en: pack }
+        item: { tl: sinigang sa sampaloc mix, en: sinigang sa sampaloc mix }
+        note: { tl: o 10 piraso ng sampalok, en: or 10 pieces tamarind (sampaloc) }
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+        note: { tl: o hugas-bigas, en: or rice washing }
+      - amount: 4
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: hiniwang pino, en: minced }
+      - amount: 1
+        item: { tl: sibuyas, en: onion }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        unit: { tl: hinlalaki, en: thumb }
+        item: { tl: luya, en: ginger }
+        note: { tl: manipis na hiniwa, en: sliced thinly }
+      - amount: 2
+        item: { tl: kamatis, en: tomatoes }
+        note: { tl: hinati, en: halved }
+      - amount: 1
+        unit: { tl: bungkos, en: bunch }
+        item: { tl: talbos ng kamote, en: potato tops (talbos ng kamote) }
+        note: { tl: o petchay, en: or petchay }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: olive oil, en: olive oil }
+      - item: { tl: asin o patis, en: salt or fish sauce }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: durog na paminta, en: ground pepper }
+      - item: { tl: siling haba, en: green chili }
+
+review:
+  - The text reads like an English-language recipe site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Step 5 uses green chili, but it is not listed and has no amount. It was added to the ingredients without an amount.
+  - Step 3 says "tamarind juice", but no step makes it. It probably comes from the sampaloc or the sinigang mix.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa isang kaldero, painitin ang olive oil at igisa ang bawang, sibuyas, luya at kamatis.
+        en: In a pot, heat the olive oil and sauté the garlic, onion, ginger and tomatoes.
+      - tl: Ibuhos ang tubig at pakuluin. Ilagay ang isda, takpan at pakuluin sa mahinang apoy nang 3 minuto.
+        en: Pour in the water and bring to a boil. Add the fish, cover and simmer for 3 minutes.
+      - tl: Ilagay ang katas ng sampalok at pakuluin pa nang 4 na minuto.
+        en: Add the tamarind juice and simmer for another 4 minutes.
+      - tl: Timplahan ng paminta, asin o patis ayon sa panlasa.
+        en: Season with pepper, and salt or fish sauce to taste.
+      - tl: Ilagay ang siling haba at talbos ng kamote at pakuluin pa nang 1 minuto.
+        en: Add the green chili and potato tops and simmer for another 1 minute.
+      - tl: Ilipat sa serving bowl at ihain nang mainit.
+        en: Transfer to a serving bowl and serve hot.
