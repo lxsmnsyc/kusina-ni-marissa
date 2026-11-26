@@ -1,0 +1,58 @@
+title: Lechetin
+summary:
+  tl: Leche flan na may gulaman, gawa sa gatas at pula ng itlog.
+  en: A leche flan set with gulaman, made from milk and egg yolks.
+category: panghimagas
+tags: [leche flan, gulaman, egg yolk, milk]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 4
+        item: { tl: pula ng itlog, en: egg yolks }
+      - amount: 1
+        unit: { tl: malaking lata, en: big can }
+        item: condensed milk
+      - amount: 1
+        unit: { tl: malaking lata, en: big can }
+        item: Alaska evaporated milk
+      - amount: 4-5
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1
+        unit: { tl: pakete, en: pack }
+        item: Mr. Gulaman Unflavored
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: puting asukal, en: white sugar }
+        note: { tl: "1 tasa sa halo, 1 tasa sa karamel", en: "1 cup for the mixture, 1 cup for the caramel" }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: vanilla essence
+        note: { tl: o katas ng dahon ng dayap, en: or lime leaf juice }
+      - item: { tl: tubig, en: water }
+        note: { tl: "kaunti, para sa karamel", en: "a little, for the caramel" }
+
+review:
+  - The text is laid out like a Pinoy Hapagkainan recipe and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - "'4 eggs (eggyolk)' was read as 4 egg yolks."
+  - The "a little water" for the caramel was in the steps but not listed; it was added to the ingredients.
+  - The post says "dahon ng dayap" for the alternative to vanilla; it was translated as lime leaf (likely the juice of dayap, a lime).
+  - The post does not say how many llanera it fills or how long to cook the gulaman.
+  - The English translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Sa isang bowl, paghaluin ang itlog, condensed milk, evaporated milk, 1 tasang asukal at vanilla essence. Batihing mabuti.
+        en: In a bowl, mix the eggs, condensed milk, evaporated milk, 1 cup of sugar and vanilla essence. Beat well.
+      - tl: Gumawa ng caramelized sugar gamit ang 1 tasa pang asukal. Lagyan ng kaunting tubig. Ilagay sa mga llanera.
+        en: Make caramelized sugar with the other 1 cup of sugar. Add a little water. Pour into the llanera.
+      - tl: Sa isang kaserola, lutuin ang gulaman sa 4-5 tasang tubig. Hayaan hanggang kumulo.
+        en: In a saucepan, cook the gulaman in 4-5 cups of water. Let it come to a boil.
+      - tl: Ilagay ang pinaghalong sangkap (itlog at gatas) sa pinakuluang gulaman. Hinaan ang apoy ng kalan.
+        en: Add the egg and milk mixture to the boiled gulaman. Lower the heat.
+      - tl: Haluin nang haluin hanggang sa pakiramdam ninyo ay mabigat na ang paghalo.
+        en: Keep stirring until the stirring starts to feel heavy.
+      - tl: Hanguin sa mga llanera na may caramelized sugar. Palamigin hanggang ma-set.
+        en: Pour into the llanera with the caramelized sugar. Let cool until set.
