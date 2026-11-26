@@ -1,0 +1,62 @@
+title: { tl: Salad ng Lato, en: Seaweed Salad }
+summary:
+  tl: Sariwang lato na hinaluan ng sibuyas at kamatis, may maanghang na suka o calamansi.
+  en: Fresh lato mixed with onion and tomato, with spicy vinegar or calamansi.
+category: ulam
+tags: [lato, seaweed, salad, no-cook]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: sariwang lato, en: fresh lato }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: sibuyas, en: onions }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: kamatis, en: tomatoes }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: maanghang na suka o katas ng calamansi, en: spicy vinegar or calamansi juice }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1/4
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: itim na paminta, en: black pepper }
+        note: { tl: durog, en: ground }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asukal, en: sugar }
+        note: { tl: optional, en: optional }
+      - item: { tl: maalat na itlog, en: salted eggs }
+        note: { tl: "hiniwa, pantopping", en: "sliced, for topping" }
+      - item: { tl: hilaw na mangga, en: green mangoes }
+        note: { tl: "ginadgad, pantopping", en: "grated, for topping" }
+
+review:
+  - The text reads like a filipinostylerecipe post and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The salted eggs and green mangoes used as toppings in step 4 are not listed; they were added to the ingredients without amounts.
+  - The title "Seaweed Salad" was kept for English; "Salad ng Lato" was written during conversion.
+  - Step 4 was punctuated as "Serve immediately, topped with ...".
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Hugasang mabuti ang lato at patuyuin. I-refrigerate nang 15 minuto.
+        en: Wash lato thoroughly then drain. Refrigerate for 15 minutes.
+      - tl: Sa bowl, pagsamahin ang lato, sibuyas at kamatis.
+        en: In a bowl, combine lato, onions and tomatoes.
+      - tl: >-
+          Sa maliit na bowl, paghaluin ang maanghang na suka, asin, paminta at asukal. Ihain bilang
+          sawsawan o ihalo sa lato salad.
+        en: >-
+          In a small bowl, combine spicy vinegar, salt, pepper and sugar. Serve as dipping sauce or
+          combine in lato salad.
+      - tl: Ihain agad, nilagyan ng hiniwang maalat na itlog o ginadgad na hilaw na mangga sa ibabaw.
+        en: Serve immediately, topped with sliced salted eggs or grated green mangoes.
