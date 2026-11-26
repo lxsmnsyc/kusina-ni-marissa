@@ -1,0 +1,75 @@
+title: Churros With Hot Choco
+summary:
+  tl: Piniritong churros na ginulong sa brown sugar, ihain na may mainit na tablea.
+  en: Fried churros rolled in brown sugar, served with hot tablea chocolate.
+category: merienda
+tags: [churros, chocolate, fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Churros, en: Churros }
+    items:
+      - amount: 250
+        unit: g
+        item: flour
+      - item: { tl: asin, en: salt }
+        note: { tl: kurot, en: a pinch }
+      - amount: 200
+        unit: ml
+        item: { tl: tubig, en: water }
+      - amount: 50
+        unit: g
+        item: { tl: unsalted butter, en: unsalted butter }
+      - item: { tl: mantika, en: oil }
+        note: { tl: pamprito, en: for frying }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: brown sugar
+        note: { tl: pang-dust, en: for dusting }
+      - item: { tl: piping bag na may malaking star tip, en: piping bag with large star tip }
+        note: { tl: gamit, en: equipment }
+  - title: { tl: Hot chocolate, en: Hot chocolate }
+    items:
+      - amount: 1-2
+        unit: { tl: kutsara, en: tbsp }
+        item: brown sugar
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: tablea
+        note: { tl: ginadgad, en: grated }
+      - amount: 1/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: cream, en: cream }
+      - amount: 1
+        unit: { tl: patak, en: drop }
+        item: vanilla extract
+      - amount: 1
+        unit: { tl: piraso, en: stick }
+        item: cinnamon
+
+review:
+  - The text reads like a recipe-site or brand page (with an "Equipment" line) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The hot chocolate steps do not use the brown sugar (1-2 tbsp); it is listed but unused.
+  - The post does not give a frying temperature or time.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Churros, en: Churros }
+    steps:
+      - tl: Para sa churros mix, tunawin ang butter sa kawali sa mahinang apoy. Ilagay ang tubig at pakuluin.
+        en: To make the churros mix, melt the butter in a pan on low heat. Add the water and bring to the boil.
+      - tl: Ibuhos ang mainit na likido sa mangkok na may harina at haluing mabuti hanggang maging makinis na paste. I-chill ang churros mix nang 15-20 minuto.
+        en: Pour the hot liquid into a bowl containing the flour and stir well to make a smooth paste. Chill the churros mix for 15-20 mins.
+      - tl: Ilagay ang churros mix sa piping bag na may malaking star tip. Kapag mainit na ang mantika, i-pipe ang 5-7 pulgada ng mix diretso sa kawali.
+        en: Place the churros mix into a piping bag with a large star tip. When the oil is hot, pipe 5-7 inches of the mix directly into the pan.
+      - tl: Iprito ang churros hanggang maluto at maging ginintuan.
+        en: Fry the churros until they are cooked through and golden.
+      - tl: Alisin ang churros sa kawali at igulong sa asukal. Ihain na may mainit na tsokolate.
+        en: Take the churros out of the pan and roll them in sugar. Serve the churros with hot chocolate.
+  - title: { tl: Hot chocolate, en: Hot chocolate }
+    steps:
+      - tl: Pakuluin ang cream, cinnamon stick at vanilla extract.
+        en: Bring the cream, cinnamon stick and vanilla extract to a boil.
+      - tl: Alisin ang cinnamon stick, saka ilagay ang ginadgad na tsokolate at haluin hanggang matunaw. Ihain kasama ng churros.
+        en: Remove the cinnamon stick, then add the grated chocolate and mix until it melts. Serve with churros.
