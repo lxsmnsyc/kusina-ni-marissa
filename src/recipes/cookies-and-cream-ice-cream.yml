@@ -1,0 +1,36 @@
+title: Cookies and Cream Ice Cream
+summary:
+  tl: Ice cream na gawa sa all purpose cream, gatas at dinurog na Oreo.
+  en: Ice cream made with all purpose cream, milk and crushed Oreo cookies.
+category: panghimagas
+tags: [ice-cream, oreo, no-cook, frozen]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: box
+        item: all purpose cream
+      - amount: 1
+        unit: can
+        item: { tl: condensed milk, en: condensed milk }
+        note: { tl: malaki, en: big }
+      - amount: 1
+        unit: can
+        item: { tl: evaporated milk, en: evaporated milk }
+        note: { tl: malaki, en: big }
+      - item: Oreo cookies
+        note: { tl: dinurog, en: crushed }
+
+review:
+  - The amount of Oreo cookies is not given.
+  - '"Combined all ingredients" was corrected to "Combine all ingredients".'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Pagsamahin ang lahat ng sangkap.
+        en: Combine all the ingredients.
+      - tl: I-freeze.
+        en: Freeze it.
