@@ -1,0 +1,127 @@
+title: Toasted Siopao
+summary:
+  tl: Inihurnong siopao na may giniling na baboy na palaman.
+  en: Baked siopao filled with a sweet-savory ground pork filling.
+category: merienda
+tags: [siopao, pork, baked, dough]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Masa, en: Dough }
+    items:
+      - amount: 5
+        unit: { tl: tasa, en: cup }
+        item: all-purpose flour
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: evaporated milk
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: Royal
+        note: { tl: soda (Royal Tru-Orange), en: soda (Royal Tru-Orange) }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: maligamgam na tubig, en: lukewarm water }
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: yeast
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+  - title: { tl: Palaman, en: Filling }
+    items:
+      - amount: 1/2
+        unit: { tl: kilo, en: kg }
+        item: { tl: giniling na baboy, en: ground pork }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1
+        unit: { tl: piraso, en: piece }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: minced }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: paminta, en: black pepper }
+      - amount: 125
+        unit: ml
+        item: cornstarch
+      - amount: 125
+        unit: ml
+        item: { tl: harina, en: flour }
+      - amount: 4
+        unit: ml
+        item: { tl: asin, en: salt }
+  - title: { tl: Pagbuo, en: Assembly }
+    items:
+      - item: { tl: itlog, en: egg }
+        note: { tl: isa sa bawat siopao, en: one per siopao }
+      - item: wax paper
+
+review:
+  - The text reads like a school or blog recipe and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - "'Royal' is the soda Royal Tru-Orange."
+  - Step 18 puts "the egg" in the filling, but no egg is listed. It was probably a hard-boiled egg. An egg item and wax paper (used in step 19) were added to the ingredients; please confirm the egg.
+  - The lukewarm water is not used in the steps. It may be meant to dissolve the yeast in step 1.
+  - Step 4 says "warm milk"; the evaporated milk is not heated earlier.
+  - "'1 pc garlic' may mean 1 whole head or 1 clove. Left as '1 piece'."
+  - Salt is measured as 4 ml and the flour and cornstarch as 125 ml each, as in the post.
+  - The oven is 150 degrees Celsius, as in the post. The post gives no time for baking beyond 30-40 minutes.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Masa, en: Dough }
+    steps:
+      - tl: Paghaluin ang yeast at asukal sa hiwalay na bowl.
+        en: Mix the yeast and sugar in a separate bowl.
+      - tl: Itabi ang halo nang 5 minuto.
+        en: Set the mixture aside for 5 minutes.
+      - tl: Ilagay ang sinalang harina sa mixing bowl.
+        en: Place the sifted flour in the mixing bowl.
+      - tl: Idagdag ang halo ng yeast at maligamgam na gatas.
+        en: Add the yeast mixture and warm milk.
+      - tl: Haluin ito.
+        en: Then stir it.
+      - tl: Idagdag ang natitirang harina sa halo para tumigas ito.
+        en: Add the remaining flour to the mixture to make it stiff.
+      - tl: Ilagay ang Royal sa halo habang hinahalo.
+        en: Pour in the Royal while stirring.
+      - tl: Ilagay ang masa sa bahagyang may harinang lamesa para masahin.
+        en: Put the dough on a slightly floured kneading board.
+      - tl: Diinan at itupi ang masa para maging makinis.
+        en: Press, then fold the dough to make it smooth.
+      - tl: Gawing bilog ang masa at ilagay sa malaking mixing bowl na may grasa.
+        en: Form the dough into a ball and place it in a large greased mixing bowl.
+      - tl: Takpan ng basang tuwalya at hayaang umalsa nang 1 oras.
+        en: Cover with a moist towel and let it rise for 1 hour.
+  - title: { tl: Palaman, en: Filling }
+    steps:
+      - tl: Paghaluin ang lahat ng sangkap, maliban sa harina at cornstarch, sa malaking kaserola.
+        en: Mix all the ingredients, except the flour and cornstarch, in a large saucepan.
+      - tl: Kapag malapit nang maluto ang palaman, idagdag ang harina at cornstarch.
+        en: When the filling is about to be cooked, add the flour and the cornstarch.
+      - tl: Kapag luto na, alisin sa apoy at salain. Puwedeng gamitin ang sarsa ng palaman bilang sawsawan.
+        en: When it is cooked, remove from heat and drain. The sauce from the filling can be used as the sauce.
+  - title: { tl: Pagbuo, en: Assembly }
+    steps:
+      - tl: Kapag tumaas na ang masa, suntukin ito.
+        en: When the dough has risen, punch it down.
+      - tl: Itupi at suntukin nang paulit-ulit.
+        en: Fold and punch repeatedly.
+      - tl: Sukatin ang 55 g ng masa.
+        en: Measure 55 g of dough.
+      - tl: Patagin ang masa, saka ilagay ang palaman at ang itlog sa gitna.
+        en: Flatten the dough, then place the filling and the egg at the center.
+      - tl: Pagdikitin ang mga gilid, saka ilagay ang wax paper sa ilalim o sa ibabaw ng tiklop.
+        en: Meet the edges, then put the wax paper at the bottom or on top of the seal.
+      - tl: Pagkatapos ng 30 minutong proofing, i-bake nang 30-40 minuto sa 150 degrees Celsius.
+        en: After 30 minutes of proofing, bake for 30-40 minutes at 150 degrees Celsius.
+      - tl: Alisin ang toasted siopao sa oven at ihain nang mainit.
+        en: Remove the toasted siopao from the oven and serve while hot.
