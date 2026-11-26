@@ -1,0 +1,79 @@
+title: Fish Fillet
+summary:
+  tl: Piniritong hiwa ng lapu-lapu na may biskotso, kasama ng sweet and sour sauce.
+  en: Breaded and fried strips of grouper served with a sweet and sour sauce.
+category: ulam
+tags: [fish, lapu-lapu, fried, sweet and sour]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        item: { tl: katamtamang laking lapu-lapu o labahita, en: medium grouper (lapu-lapu) or labahita }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: biskotso, en: bread crumbs }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: calamansi juice
+      - amount: 3
+        item: { tl: itlog, en: eggs }
+        note: { tl: binati, en: beaten }
+      - item: { tl: asin, en: salt }
+      - item: { tl: paminta, en: pepper }
+      - item: { tl: betsin, en: MSG }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for frying }
+  - title: { tl: Sweet and Sour Sauce, en: Sweet and Sour Sauce }
+    items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: cornstarch
+      - amount: 1 1/2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: asukal, en: sugar }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: pineapple juice
+      - item: { tl: suka, en: vinegar }
+      - item: { tl: toyo, en: soy sauce }
+      - item: { tl: margarina, en: margarine }
+
+review:
+  - The text reads like an old Tagalog cookbook and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Oil for frying is used in the steps but not listed. It was added with no amount.
+  - No amounts are given for the vinegar, soy sauce and margarine in the sauce.
+  - The sauce was moved into its own step group.
+  - The English translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Isda, en: Fish }
+    steps:
+      - tl: Linisin maigi ang isda at balatan. Tanggalan ng tinik ng isda.
+        en: Clean the fish well and skin it. Remove the bones.
+      - tl: Hiwain ang laman ng maliliit na pahaba.
+        en: Cut the flesh into small strips.
+      - tl: Lamasin ng calamansi juice, asin, paminta at betsin.
+        en: Rub with the calamansi juice, salt, pepper and MSG.
+      - tl: Isawsaw ang isda sa itlog at biskotso.
+        en: Dip the fish in the egg, then in the bread crumbs.
+      - tl: Prituhin ang isda.
+        en: Fry the fish.
+      - tl: Ihaing kasama ang sweet and sour sauce sa tabi.
+        en: Serve with the sweet and sour sauce on the side.
+  - title: { tl: Sarsa, en: Sauce }
+    steps:
+      - tl: Tunawin sa 1/2 tasang tubig ang 2 kutsarang cornstarch at 1 1/2 kutsarang asukal.
+        en: Dissolve the 2 tbsp cornstarch and 1 1/2 tbsp sugar in the 1/2 cup water.
+      - tl: Haluing maigi hanggang lumapot.
+        en: Stir well until thick.
+      - tl: Idagdag ang 1/2 tasang pineapple juice.
+        en: Add the 1/2 cup pineapple juice.
+      - tl: Timplahan ng suka, toyo at margarina.
+        en: Season with vinegar, soy sauce and margarine.
+      - tl: Pakuluan sa mahinang apoy at halu-haluin ng 2 minuto.
+        en: Simmer on low heat, stirring, for 2 minutes.
