@@ -1,0 +1,71 @@
+title: Brazo de Mercedes
+summary:
+  tl: Inihurnong meringue na pinahiran ng custard na yema at ibinilot.
+  en: A baked meringue sheet spread with a custard filling and rolled up.
+category: panghimagas
+tags: [meringue, custard, baked, roll]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: Meringue
+    items:
+      - amount: 10
+        item: { tl: puti ng itlog, en: egg whites }
+      - amount: 1 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: vanilla extract
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: cream of tartar
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: confectioner's sugar
+        note: { tl: pang-wisik sa ibabaw, en: for sprinkling on top }
+  - title: { tl: Palaman, en: Filling }
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: condensed milk
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: evaporated milk
+      - amount: 8
+        item: { tl: pula ng itlog, en: egg yolks }
+      - item: { tl: kinayod na balat ng lemon, en: lemon zest }
+        note: { tl: puwede ring isama ang balat, en: you could opt to add the rind as well }
+
+review:
+  - The text reads like a recipe blog and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The oven temperature "400 degrees" was kept as written (probably 400 F). "forsting" was read as "for frosting" and used as the sprinkling sugar at the end.
+  - The post has no baking time and no baking pan size.
+  - The last baking step was cut off ("Bring it back to the oven and until the surface is slightly brown"). It was completed as "bake until the surface is slightly brown".
+  - "'Double broiler' was kept as the post wrote it (double boiler)."
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: Meringue
+    steps:
+      - tl: Painitin ang oven sa 400 degrees. Batihin ang puti ng itlog at cream of tartar hanggang matigas.
+        en: Preheat the oven to 400 degrees. Beat the egg whites and the cream of tartar together until stiff.
+      - tl: Unti-unting idagdag ang asukal at vanilla extract. Huwag sobrahan ang pagbati.
+        en: Add the sugar gradually, then the vanilla extract. Do not overbeat.
+      - tl: Ikalat ang halo sa malaking baking tray na may parchment paper. I-bake hanggang mag-brown.
+        en: Spread the egg mixture on a large baking tray lined with parchment paper. Bake until brown.
+  - title: { tl: Palaman, en: Filling }
+    steps:
+      - tl: Paghaluin ang lahat ng sangkap at i-simmer sa double boiler. Patuloy na haluin hanggang lumapot at maging creamy ang halo.
+        en: Mix all the ingredients and simmer on a double boiler. Keep stirring until the mixture reduces to a thick and creamy mixture.
+      - tl: Idagdag ang lemon zest at ipagpatuloy ang paghalo.
+        en: Add the lemon zest and continue stirring.
+  - title: { tl: Pagbuo, en: Assembly }
+    steps:
+      - tl: Ikalat ang palaman sa meringue at i-roll nang magkasama.
+        en: Spread the filling on the sheet of meringue and roll them together.
+      - tl: Ibalik sa oven at i-bake hanggang bahagyang mag-brown ang ibabaw.
+        en: Bring it back to the oven and bake until the surface is slightly brown.
+      - tl: Wisikan ng sagana ng confectioner's sugar.
+        en: Sprinkle a generous amount of confectioner's sugar.
