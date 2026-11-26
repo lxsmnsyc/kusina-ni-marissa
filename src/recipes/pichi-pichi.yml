@@ -1,0 +1,43 @@
+title:
+  tl: Pichi-Pichi
+  en: Pichi-Pichi
+summary:
+  tl: Pinasingawang kamoteng kahoy na may buko juice at asukal, ginulong sa kinudkod na niyog.
+  en: Steamed cassava with coconut juice and sugar, rolled in grated coconut.
+category: panghimagas
+tags: [cassava, coconut, steamed, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: pakete, en: pack }
+        item: { tl: frozen na kinudkod na kamoteng kahoy, en: frozen grated cassava }
+        note: { tl: "16 onsa o 2 tasa, tinunaw", en: "16 ounces or 2 cups, thawed" }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig ng buko, en: coconut juice }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: kinudkod na matandang niyog, en: grated mature coconut }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: lihiya, en: lye water }
+
+review:
+  - The text reads like a Kawaling Pinoy recipe (the post's title says "Kawaling Pinoy style") and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The molds are used in the steps but not listed; they were left out of the ingredients.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa mangkok, paghaluin ang kamoteng kahoy, tubig ng buko at asukal. Haluing mabuti hanggang matunaw ang asukal. Idagdag ang lihiya at haluing mabuti.
+        en: In a bowl, combine the cassava, coconut juice and sugar. Mix well until the sugar is dissolved. Add the lye water and mix well.
+      - tl: Ibuhos ang timpla sa mga indibidwal na molde at ayusin ang mga molde sa steamer. Pasingawan nang mga 50 minuto hanggang 1 oras o hanggang maging translucent.
+        en: Pour the mixture into individual molds and arrange the molds in a steamer. Steam for about 50 minutes to 1 hour or until translucent.
+      - tl: Hanguin sa steamer at palamigin nang mga 30 hanggang 40 minuto. Alisin ang pichi-pichi sa molde at igulong sa niyog hanggang mabalot.
+        en: Remove from the steamer and allow to cool for about 30 to 40 minutes. Remove the pichi-pichi from the molds and roll in the coconut to fully coat.
