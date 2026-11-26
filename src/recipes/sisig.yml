@@ -1,0 +1,83 @@
+title: Sisig
+summary:
+  tl: Tinadtad na ulo ng baboy na may atay, sibuyas at sili, inihain sa sizzling plate.
+  en: Chopped pig's head with liver, onion and chili, served on a sizzling plate.
+category: ulam
+tags: [pork, sisig, sizzling]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: kilo, en: kg }
+        item: { tl: ulo ng baboy, en: pig's head }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: oil }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: sibuyas, en: onion }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: siling labuyo, en: bird's eye chili }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: atay, en: liver }
+        note: { tl: "inihaw, tinadtad", en: "grilled, chopped" }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: patis, en: fish sauce }
+        note: { tl: pantimpla, en: for seasoning }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: sukang puti, en: white vinegar }
+      - amount: 1/2
+        unit: { tl: piraso, en: piece }
+        item: pork bouillon cube
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: paminta, en: pepper }
+        note: { tl: dinurog, en: crushed }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1
+        unit: { tl: piraso, en: piece }
+        item: { tl: itlog, en: egg }
+        note: { tl: hilaw, en: raw }
+      - item: liquid seasoning
+
+review:
+  - The text reads like a Tagalog cookbook or recipe site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Liquid seasoning is used in the steps but is not listed in the ingredients, and no amount is given. It was added to the ingredients.
+  - 'The ingredient "patis pantimpla" was read as fish sauce for seasoning.'
+  - The post does not say how long to boil the pig's head.
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ihawin ang ulo ng baboy para matanggal ang mga balahibo.
+        en: Grill the pig's head to remove the hair.
+      - tl: Pakuluan ito hanggang sa lumambot.
+        en: Boil it until tender.
+      - tl: Tadtarin ang laman.
+        en: Chop the meat.
+      - tl: Sa kawali, painitin ang mantika at igisa ang bawang, sibuyas, sili, laman ng baboy at atay.
+        en: In a pan, heat the oil and sauté the garlic, onion, chili, pork and liver.
+      - tl: Timplahan ng patis, suka, liquid seasoning, bouillon at paminta.
+        en: Season with fish sauce, vinegar, liquid seasoning, bouillon and pepper.
+      - tl: Ibuhos ang tubig.
+        en: Pour in the water.
+      - tl: Pakuluin at hayaang lumambot ng husto ang baboy.
+        en: Bring to a boil and let the pork get very tender.
+      - tl: Ihain sa pinainit na sizzling plate.
+        en: Serve on a heated sizzling plate.
+      - tl: Lagyan ng hilaw na itlog at ihalo.
+        en: Top with the raw egg and mix.
