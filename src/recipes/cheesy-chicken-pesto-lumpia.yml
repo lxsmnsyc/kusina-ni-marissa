@@ -1,0 +1,79 @@
+title: Cheesy Chicken Pesto Lumpia
+summary:
+  tl: Lumpia na may palamang manok, pesto, cream at keso, prinito hanggang golden brown.
+  en: Spring rolls filled with chicken, basil pesto, cream and cheese, fried until golden brown.
+category: merienda
+tags: [chicken, lumpia, pesto, cheese, fried, pulutan]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Pesto, en: Pesto }
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: dahon ng basil, en: basil leaves }
+      - amount: 1
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: olive oil
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+  - title: { tl: Palaman at balot, en: Filling and wrapping }
+    items:
+      - amount: 2
+        unit: { tl: piraso, en: piece }
+        item: { tl: boneless na chicken breast, en: boneless chicken breast }
+        note: { tl: hiniwa nang maliliit na cube, en: cut into small cubes }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: olive oil
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: cream
+      - amount: 1/3
+        unit: { tl: tasa, en: cup }
+        item: quick melt cheese
+        note: { tl: hiniwa nang maliliit na cube, en: cut into small cubes }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: harina, en: flour }
+      - amount: 1
+        unit: { tl: pakete, en: pack }
+        item: spring roll wrapper
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: cornstarch
+        note: { tl: tinunaw sa 1 kutsarang tubig, en: dissolved in 1 tbsp water }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for deep-frying }
+
+review:
+  - The text reads like a magazine recipe (the previous post in the album credits yummy.ph's "10 easy-prep pulutan recipes") and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Oil for deep-frying is used in the steps but not listed; it was added without an amount.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Sa blender, paghaluin ang dahon ng basil, bawang at olive oil. Gilingin hanggang maging
+          creamy. Timplahan ng asin at paminta.
+        en: >-
+          In a blender, mix together the basil leaves, garlic and olive oil. Process until a creamy
+          mixture forms. Season with salt and pepper to taste.
+      - tl: >-
+          Lutuin ang manok sa mantika. Idagdag ang basil mixture at cream. Alisin sa apoy at ilipat
+          sa mangkok. Idagdag ang keso at harina.
+        en: >-
+          Cook the chicken cubes in oil. Add the basil mixture and cream. Remove from heat and
+          transfer to a bowl. Add the cubed cheese and flour.
+      - tl: >-
+          Maglagay ng isang kutsarang palaman sa spring roll wrapper at ibalot, isinasara ang
+          gilid gamit ang tinunaw na cornstarch.
+        en: >-
+          Place a tablespoon of filling on a spring roll wrapper and roll, sealing the edges with
+          the cornstarch-water mixture.
+      - tl: Iprito nang lubog sa mantika hanggang golden brown. Patuluin sa paper towel.
+        en: Deep-fry the rolls until golden brown. Drain on paper towels.
