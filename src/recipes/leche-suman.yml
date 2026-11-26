@@ -1,0 +1,89 @@
+title: Leche Suman
+summary:
+  tl: Dalawang patong na panghimagas ng leche flan sa ibaba at suman na malagkit na may itlog at condensed milk sa ibabaw.
+  en: A two-layer dessert of caramel leche flan topped with sticky rice mixed with eggs and condensed milk.
+category: panghimagas
+tags: [leche flan, suman, glutinous rice, steamed, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Leche flan, en: Leche flan }
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: brown sugar
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 6
+        item: { tl: pula ng itlog, en: egg yolks }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: condensed milk
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: evaporated milk
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: balat o katas ng lemon, en: lemon zest or juice }
+  - title: { tl: Suman, en: Suman }
+    items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: malagkit, en: glutinous rice }
+        note: { tl: pinakuluan na, en: pre-boiled }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: condensed milk
+      - amount: 4
+        item: { tl: buong itlog, en: whole eggs }
+
+review:
+  - The text follows the Pinoy Hapagkainan template and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post lists "1/2 water" and "1condensed milk 1 evaporated milk" without units; read as 1/2 cup water and 1 can each.
+  - The unit of the evaporated milk and condensed milk in the flan is a guess (can), as the suman part says "1 Can".
+  - The steps say "pre-boiled glutinous rice", but the ingredient list does not say to pre-boil it, and no boiling step is given.
+  - The 4 egg whites left from the flan are not used in the post.
+  - Step 6 says to fill only 1/2 of each mould with custard, as written.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Leche flan, en: Leche flan }
+    steps:
+      - tl: Sa isang kasirola, paghaluin ang tubig at brown sugar. Pakuluan hanggang mag-caramelize ang asukal.
+        en: In a saucepan, mix the water and brown sugar. Boil until the sugar caramelizes.
+      - tl: Ibuhos ang caramel sa mga molde at ikalat sa ilalim. Palamigin.
+        en: Pour the caramel into the moulds and spread on the bottom. Let it cool.
+      - tl: Ihiwalay ang pula sa puti ng itlog; ang pula lang ang gagamitin sa recipe na ito.
+        en: Separate the egg yolks from the whites; only the yolks are used in this recipe.
+      - tl: Sa isang bowl, dahan-dahang paghaluin nang mabuti ang pula ng itlog, condensed milk at evaporated milk.
+        en: In a bowl, gently and thoroughly mix the yolks, condensed milk and evaporated milk.
+      - tl: Idagdag ang lemon at haluing dahan-dahan at mabuti para hindi magkabula ang halo.
+        en: Add the lemon and stir gently and thoroughly to avoid bubbles in the mixture.
+      - tl: Dahan-dahang punuin ang kalahati ng molde ng custard mixture.
+        en: Gently fill half of each mould with the custard mixture.
+      - tl: Pasingawan nang mga 35-45 minuto at palamigin.
+        en: Steam for about 35-45 minutes and let it cool.
+  - title: { tl: Suman, en: Suman }
+    steps:
+      - tl: Sa isang bowl, paghaluin ang itlog at condensed milk.
+        en: In a bowl, mix together the eggs and condensed milk.
+      - tl: Haluing dahan-dahan at mabuti.
+        en: Stir gently and thoroughly.
+      - tl: Idagdag ang pinakuluan nang malagkit at haluin hanggang maghalo nang mabuti.
+        en: Add the pre-boiled glutinous rice and stir to mix in well.
+  - title: { tl: Huling pagsingaw, en: Final steaming }
+    steps:
+      - tl: Ibuhos ang suman mixture sa ibabaw ng naluto nang leche flan hanggang mapuno ang mga molde.
+        en: Pour the suman mixture on top of the steamed leche flan, filling the moulds to the top.
+      - tl: Pasingawan nang mga 20-25 minuto at palamigin.
+        en: Steam for about 20-25 minutes and let it cool.
+
+notes:
+  - tl: Ibuhos ang custard mixture sa molde gamit ang salaan.
+    en: Pour the custard mixture into the mould through a strainer.
+  - tl: Takpan ng cheesecloth habang nagsisingaw.
+    en: Cover with cheesecloth when steaming.
+  - tl: Huwag sobrang lutuin ang malagkit.
+    en: Do not overcook the glutinous rice.
