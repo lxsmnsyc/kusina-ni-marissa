@@ -1,0 +1,39 @@
+title:
+  tl: Banana Choco-Choco Desserts
+  en: Banana Choco-Choco Dessert
+summary:
+  tl: Hiniwang saging na binudburan ng Milo o Ovaltine at nilagyan ng chocolate syrup, ni-chill bago ihain.
+  en: Sliced banana sprinkled with Milo or Ovaltine and drizzled with chocolate syrup, chilled before serving.
+category: panghimagas
+tags: [banana, chocolate, no-cook, chilled]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 3
+        unit: { tl: piraso, en: piece }
+        item: { tl: malaking saging, en: large bananas }
+      - amount: 1
+        unit: { tl: sachet, en: sachet }
+        item: Milo o Ovaltine powder drink
+      - item: chocolate syrup
+
+review:
+  - The post is in a casual Taglish-English mix and may be Marissa's, but it may also be copied ("Enjoy!!!!" closer was removed). A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The type of banana is not stated.
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - title: { tl: Para i-assemble, en: To assemble }
+    steps:
+      - tl: Hiwain o i-slice ang saging at ilagay sa isang plato.
+        en: Slice the bananas and place them on a plate.
+      - tl: Budburan ng Milo o Ovaltine powder ang ibabaw ng saging.
+        en: Sprinkle Milo or Ovaltine powder over the bananas.
+      - tl: Lagyan din sa ibabaw ng chocolate syrup.
+        en: Add chocolate syrup on top as well.
+      - tl: I-chill ng mga 30 minuto bago ihain.
+        en: Chill for about 30 minutes before serving.
+      - tl: Ihain nang medyo malamig.
+        en: Serve slightly cold.
