@@ -1,0 +1,50 @@
+title:
+  tl: Labong at Saluyot na may Hipon
+  en: Bamboo Shoots and Saluyot with Shrimps
+summary:
+  tl: Sabaw ng labong, hipon at saluyot na may siling berde.
+  en: A soup of bamboo shoots, shrimp and saluyot with green chili.
+category: sabaw
+tags: [shrimp, bamboo shoots, saluyot, soup]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: labong, en: bamboo shoots }
+        note: { tl: hiniwang pahaba, en: cut in strips }
+      - amount: 1
+        item: { tl: maliit na tali ng saluyot, en: small bundle of saluyot }
+      - amount: 200
+        unit: g
+        item: { tl: maliliit na hipon, en: small shrimps }
+      - amount: 2
+        item: { tl: maliit na siling berde, en: small green chili }
+      - amount: 800
+        unit: ml
+        item: { tl: tubig, en: water }
+      - item: { tl: asin, en: salt }
+      - item: patis
+      - item: Magic Sarap
+
+review:
+  - The text is in English and reads like a recipe blog post, not Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The 800 ml of water is only in the steps. It was added to the ingredients.
+  - The Tagalog translation was written during conversion, including the title.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Sa kumukulong 800 mililitrong tubig, ilagay ang labong at lutuin ng 15 minuto.
+        en: In 800 milliliters of boiling water, put the bamboo shoots and cook for 15 minutes.
+      - tl: Kapag malambot na, magdagdag ng asin at patis.
+        en: When tender, add salt and patis.
+      - tl: Idagdag ang hipon. Pakuluan sa mahinang apoy ng 2 minuto.
+        en: Add the shrimps. Simmer for 2 minutes.
+      - tl: Idagdag ang saluyot at Magic Sarap.
+        en: Then add the saluyot and Magic Sarap.
+      - tl: Idagdag ang siling berde at pakuluan sa mahinang apoy ng 5 minuto pa.
+        en: Add the green chili and simmer for another 5 minutes.
+      - tl: Tikman at ihain.
+        en: Taste and serve.
