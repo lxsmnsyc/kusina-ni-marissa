@@ -1,0 +1,129 @@
+title: Sansrival
+summary:
+  tl: Mga patong ng almond meringue na may mantikilyang palaman at balot.
+  en: Layers of almond meringue wafers with a buttery egg yolk filling and frosting.
+category: panghimagas
+tags: [cake, almond, meringue, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Meringue, en: Meringue }
+    items:
+      - amount: 10
+        item: { tl: puti ng itlog, en: egg whites }
+        note: { tl: nasa room temperature, en: at room temperature }
+      - amount: 1/4
+        unit: { tl: kutsarita, en: tsp }
+        item: cream of tartar
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: almonds
+        note: { tl: pinong tinadtad, en: finely chopped }
+  - title: { tl: Palaman at Balot, en: Filling and Frosting }
+    items:
+      - amount: 6
+        item: { tl: pula ng itlog, en: egg yolks }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: light corn syrup
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: tubig, en: water }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 2
+        unit: { tl: stick, en: stick }
+        item: { tl: mantikilya, en: butter }
+        note: { tl: "nasa room temperature, 1/2 lb", en: "at room temperature, 1/2 lb" }
+  - title: Topping
+    items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: almonds
+        note: { tl: pinong tinadtad, en: finely chopped }
+  - title: { tl: Panlinya, en: For Lining }
+    items:
+      - item: parchment paper
+      - item: { tl: harina, en: flour }
+        note: { tl: pang-harina sa papel, en: for flouring the paper }
+      - item: { tl: mantikilya o mantika, en: butter or grease }
+        note: { tl: pang-grasa sa papel, en: for greasing the paper }
+
+review:
+  - The text reads like an American cooking blog (Reynolds foil, "cookie sheets", "jelly roll pan") and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post skips step 8 (it is marked "[8 missing in post]"). The bake step is kept as its own step and the following steps keep the post's numbering order.
+  - Parchment paper, flour and grease are used in the steps but were not listed; they were added to the ingredients in a separate group.
+  - >-
+    The post says "of tartar" in step 6; it was corrected to "cream of tartar". Spacing was fixed in steps 3 and 10.
+  - The "ground almonds" in step 7 are taken to be the 2 cups of finely chopped almonds in the ingredients.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Palaman at Balot, en: Filling and Frosting }
+    steps:
+      - en: Beat egg yolks until it turns light yellow.
+        tl: Batihin ang pula ng itlog hanggang maging mapusyaw na dilaw.
+      - en: Heat corn syrup, sugar and water over low heat. Cook for 2 minutes after it boils.
+        tl: Initin ang corn syrup, asukal at tubig sa mahinang apoy. Lutuin nang 2 minuto pagkakulo.
+      - en: >-
+          Pour the syrup into the egg yolk slowly while beating on medium speed. Set aside to cool
+          down.
+        tl: >-
+          Dahan-dahang ibuhos ang syrup sa pula ng itlog habang bumabati sa katamtamang bilis.
+          Itabi para lumamig.
+      - en: Cream softened butter and gradually beat in cooled yolk mixture. Set aside.
+        tl: >-
+          Batihin ang malambot na mantikilya at unti-unting ihalo ang pinalamig na halo ng pula ng
+          itlog. Itabi.
+  - title: { tl: Meringue, en: Meringue }
+    steps:
+      - en: Preheat oven to 325F. Line three cookie sheets or jelly roll pan with parchment paper.
+        tl: >-
+          Painitin ang oven sa 325F. Lagyan ng parchment paper ang tatlong cookie sheet o jelly
+          roll pan.
+      - en: >-
+          Generously grease and flour the parchment paper (very important so the meringue will not
+          stick; if you use the Reynolds Release foil, then you don't have to grease and flour).
+        tl: >-
+          Lagyan nang sagana ng grasa at harina ang parchment paper (napakahalaga para hindi
+          dumikit ang meringue; kung gagamit ng Reynolds Release foil, hindi na kailangang lagyan
+          ng grasa at harina).
+      - en: >-
+          Beat egg whites and cream of tartar until soft peaks form. Add sugar a tablespoon at a
+          time, beating well after each addition. Beat until stiff.
+        tl: >-
+          Batihin ang puti ng itlog at cream of tartar hanggang mabuo ang malalambot na tuktok.
+          Idagdag ang asukal nang isang kutsara bawat beses, at batihing mabuti pagkatapos ng bawat
+          lagay. Batihin hanggang tumigas.
+      - en: Fold in ground almonds and spread evenly on the cookie sheets about 1/4 inch thick.
+        tl: >-
+          I-fold ang dinurog na almond at ikalat nang pantay sa mga cookie sheet nang mga 1/4
+          pulgada ang kapal.
+      - en: Bake for about 30 minutes or until golden brown.
+        tl: I-bake nang mga 30 minuto o hanggang maging golden brown.
+      - en: >-
+          Cut the wafer into desired size while still warm. Peel off the paper or foil. If the
+          parchment paper is sticking, cover with damp towel for a minute or so.
+        tl: >-
+          Hiwain ang wafer sa gustong laki habang mainit pa. Alisin ang papel o foil. Kung dumidikit
+          ang parchment paper, takpan ng basang tuwalya nang mga isang minuto.
+  - title: { tl: Pagbuo, en: Assembly }
+    steps:
+      - en: >-
+          Spread the frosting thinly on top of each meringue and stack another meringue, repeat with
+          the layering. Don't put too much frosting in each layer or you wouldn't have enough to
+          frost the outside of the Sans Rival.
+        tl: >-
+          Pahiran nang manipis ng frosting ang ibabaw ng bawat meringue at patungan ng isa pang
+          meringue; ulitin ang pagpapatong. Huwag masyadong damihan ang frosting sa bawat patong
+          para may sapat pang pambalot sa labas ng Sans Rival.
+      - en: >-
+          Sprinkle chopped almonds on the top and sides. Chill in the fridge for a couple of
+          hours.
+        tl: >-
+          Budburan ng tinadtad na almond ang ibabaw at gilid. Palamigin sa ref nang ilang oras.
