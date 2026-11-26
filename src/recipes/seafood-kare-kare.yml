@@ -1,0 +1,76 @@
+title: Seafood Kare Kare
+summary:
+  tl: Kare-kare na pusit, hipon at tahong sa malapot na sabaw ng seafood.
+  en: Kare-kare of squid, shrimp and mussels in a thick seafood broth.
+category: ulam
+tags: [squid, shrimp, mussels, seafood, kare-kare, peanut butter]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 6
+        unit: { tl: piraso, en: piece }
+        item: { tl: pusit, en: squid }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: hipon, en: shrimp }
+      - amount: 1
+        unit: lb
+        item: { tl: tahong, en: mussels }
+      - amount: 2
+        item: { tl: talong, en: eggplants }
+      - amount: 1/2
+        unit: lb
+        item: { tl: sitaw, en: string beans }
+      - amount: 3
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+      - amount: 1
+        item: { tl: sibuyas, en: onion }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: peanut butter, en: peanut butter }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: cornstarch, en: cornstarch }
+      - amount: 1
+        unit: { tl: pakete, en: pack }
+        item: { tl: atsuete powder, en: annatto powder }
+        note: { tl: 1/3 oz, en: 1/3 oz }
+      - item: { tl: asin at paminta, en: salt and pepper }
+      - item: { tl: mantika, en: cooking oil }
+
+review:
+  - The text reads like an English-language recipe site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The ingredients list cornstarch, but step 3 says "dissolved rice flour". The tips say cornstarch or powdered toasted rice can replace the thickener. Rice flour is not listed.
+  - Step 1 says to "loop" 2 pieces of string beans, but the list gives 1/2 lb of string beans. It is unclear whether only 2 beans are looped (tied into loops) or all of them. The wording was kept.
+  - Salt and pepper are listed but no step uses them.
+  - The intro says to serve with salted shrimp (bagoong), which is not listed as an ingredient.
+  - The intro sentence was used as the basis for the summary. The Cooking Tips were put in the notes.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: I-loop ang 2 piraso ng sitaw, i-blanch nang ilang minuto at itabi.
+        en: Loop 2 pieces of string beans, blanch for a few minutes and set aside.
+      - tl: Pakuluin ang ilang hipon, tahong at lahat ng pusit, salain at itabi ang sabaw sa kalan sa katamtamang apoy.
+        en: Boil some shrimp, mussels and all the squid, drain and keep the broth on the stove at medium heat.
+      - tl: Ilagay ang peanut butter at tinunaw na rice flour sa sabaw para lumapot.
+        en: Add the peanut butter and dissolved rice flour to the broth to thicken it.
+      - tl: Magpainit ng mantika sa kawali, ilagay ang atsuete powder at haluin nang ilang minuto hanggang matunaw.
+        en: Heat the oil in a pan, add the annatto powder and stir for a couple of minutes or until it dissolves.
+      - tl: Igisa ang bawang at sibuyas sa atsuete oil, ilagay ang hipon at tahong at lutuin nang 5 minuto.
+        en: Sauté the garlic and onion in the annatto oil, add the shrimp and mussels and cook for 5 minutes.
+      - tl: Ilagay ang hiniwang talong at ang pinalapot na sabaw ng seafood.
+        en: Add the sliced eggplants and the thickened seafood sauce.
+      - tl: Takpan at lutuin nang mga 5 hanggang 7 minuto o hanggang kalahating luto ang gulay.
+        en: Cover and cook for about 5 to 7 minutes or until the vegetables are half-done.
+
+notes:
+  - tl: Magtabi ng 1 tasa ng sabaw ng seafood, gamitin kung masyadong malapot ang sarsa.
+    en: Keep 1 cup of seafood broth, to use if the sauce turns out too thick.
+  - tl: Ang cornstarch o durog na tinustang bigas ay puwedeng ipalit na pampalapot ng sarsa.
+    en: Cornstarch or powdered toasted rice can replace the thickener for the sauce.
+  - tl: Huwag sobrang lutuin ang pusit.
+    en: Do not overcook the squid.
