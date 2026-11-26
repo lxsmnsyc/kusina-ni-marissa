@@ -1,0 +1,81 @@
+title: Chewy Brownies
+summary:
+  en: Chewy chocolate brownies made with melted butter and chocolate chips, with walnuts.
+  tl: Chewy na chocolate brownies na may tinunaw na butter at chocolate chips, at may walnuts.
+category: panghimagas
+tags: [chocolate, baked, walnut]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 3/4
+        unit: { en: cup, tl: tasa }
+        item: { en: flour, tl: harina }
+      - amount: 1
+        unit: { en: cup, tl: tasa }
+        item: chocolate chips
+      - amount: 1/4
+        unit: { en: cup, tl: tasa }
+        item: cocoa powder
+      - amount: 1
+        unit: { en: cup, tl: tasa }
+        item: { en: sugar, tl: asukal }
+      - amount: 3
+        item: { en: eggs, tl: itlog }
+      - amount: 1/2
+        unit: { en: cup, tl: tasa }
+        item: walnuts
+        note: { en: "finely chopped", tl: "pinong hiniwa" }
+      - amount: 3/4
+        unit: { en: pack, tl: pakete }
+        item: butter
+
+review:
+  - The post credits the photo to ocado.com; the text may come from the same site. A web search (2026-11-26) did not find it.
+  - The butter amount is "3/4 of a pack" and the pack size is not given. Check with Marissa.
+  - The pan size was written as 9'x9' and was read as 9 x 9 inches.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - en: Pre-heat the oven to 325°F (160°C).
+        tl: I-preheat ang oven sa 325°F (160°C).
+      - en: >-
+          Prepare a 9 x 9 inch square pan lined with parchment paper. You can also use a non-stick
+          baking pan.
+        tl: >-
+          Ihanda ang 9 x 9 pulgadang parisukat na pan na nilagyan ng parchment paper. Maaari ring
+          gumamit ng non-stick na baking pan.
+      - en: >-
+          Put the butter into a double boiler to melt it slowly. When the butter has fully melted,
+          add the chocolate chips. Melt and mix thoroughly.
+        tl: >-
+          Ilagay ang butter sa double boiler para dahan-dahang matunaw. Kapag tuluyan nang
+          natunaw ang butter, idagdag ang chocolate chips. Tunawin at haluing mabuti.
+      - en: >-
+          Add the sugar and fully incorporate it with the rest of the mixture before removing from
+          heat. Set aside to cool down.
+        tl: >-
+          Idagdag ang asukal at haluing mabuti kasama ng iba pang halo bago alisin sa apoy.
+          Itabi para lumamig.
+      - en: When the mixture has fully cooled down, add the eggs one at a time. Whisk and mix thoroughly.
+        tl: >-
+          Kapag tuluyan nang lumamig ang halo, idagdag ang mga itlog nang isa-isa. Batihin at
+          haluing mabuti.
+      - en: >-
+          Add the flour and cocoa powder. Mix thoroughly to form a smooth batter. Then add the
+          walnuts and mix.
+        tl: >-
+          Idagdag ang harina at cocoa powder. Haluing mabuti hanggang maging makinis na batter.
+          Saka idagdag ang walnuts at haluin.
+      - en: >-
+          Place the batter in the prepared square pan and bake for 35 minutes. Cool before slicing
+          into square serving pieces.
+        tl: >-
+          Ilagay ang batter sa inihandang parisukat na pan at i-bake nang 35 minuto. Palamigin
+          bago hiwain sa parisukat na piraso.
+
+notes:
+  - en: Can be stored in a tightly sealed jar for up to 5 days.
+    tl: Maaaring itabi sa mahigpit na nakasarang garapon nang hanggang 5 araw.
