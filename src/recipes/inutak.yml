@@ -1,0 +1,81 @@
+title: Inutak
+summary:
+  tl: Malagkit na kakanin mula Pateros na may dalawang patong, ube at puti, at inihaw na niyog sa ibabaw.
+  en: A two-layer sticky rice cake from Pateros, purple yam and white, with broiled coconut cream on top.
+category: panghimagas
+tags: [inutak, kakanin, ube, glutinous rice, coconut]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: malagkit na harina, en: glutinous rice flour }
+      - amount: 1/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: ube powder, en: purple yam powder }
+      - amount: 6
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: vanilla flavor, en: vanilla flavor }
+      - item: { tl: food coloring, en: food coloring }
+        note: { tl: konti, en: some }
+      - item: { tl: asin, en: salt }
+        note: { tl: kurot, en: a pinch }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamahid sa llanera, en: for brushing the pan }
+      - item: { tl: coconut cream, en: coconut cream }
+        note: { tl: pang-ibabaw, en: for topping }
+
+review:
+  - The post follows the Pinoy Hapagkainan template (one-line description and "Cooking Tips") and credits the photo to foodspotting.com; the text may come from either. It is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Cooking oil and coconut cream are used in the steps but were not listed; they were added to the ingredients with no amounts.
+  - Food coloring is listed but not used in the steps.
+  - The post says "fired with charcoal on top" in the tips. The wording was kept; it likely means fire or hot coals on top.
+  - The tips say coconut sport. It was kept as written; it probably means macapuno.
+  - The line "here's how to prepare..." was left out of the steps. The intro about Pateros went into the summary.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Sa malaking mangkok, paghaluin ang malagkit na harina, asukal at gata.
+        en: In a large bowl, mix together the glutinous rice flour, sugar and coconut milk.
+      - tl: Haluing mabuti, ilagay ang vanilla at asin, at hatiin sa dalawang bahagi.
+        en: Mix until well combined, then add the vanilla and salt, and divide into 2 portions.
+      - tl: Ilagay ang ube powder sa isang bahagi.
+        en: Add the purple yam powder to one portion.
+      - tl: Ihanda ang llanera o baking pan at pahiran ng kaunting mantika.
+        en: Prepare a llanera or baking pan and brush with a bit of cooking oil.
+      - tl: Ibuhos ang halong ube sa makapal na kawali.
+        en: Pour the purple yam mixture into a thick pan.
+      - tl: Painitin sa katamtamang apoy at haluin nang tuloy-tuloy hanggang mamantika at makinis.
+        en: Turn the heat to medium and stir constantly until oily and smooth.
+      - tl: Ilipat ang lutong halo sa isang pan at patagin gamit ang pinahiran ng mantikang metal na kutsara.
+        en: Transfer the cooked mixture to a pan and flatten with an oiled metal spoon.
+      - tl: Lutuin ang ikalawang bahagi (puti) hanggang mamantika at makinis.
+        en: Cook the 2nd portion (white) until oily and smooth.
+      - tl: Ilagay ang puting halo sa ibabaw ng ube at idiin para pumantay.
+        en: Put the white mixture on top of the purple yam mixture and press to flatten.
+      - tl: Lagyan ng coconut cream sa ibabaw at i-broil sa 500F hanggang maging golden brown ang ibabaw.
+        en: Top with coconut cream and broil at 500F until the topping is golden brown.
+
+notes:
+  - tl: >-
+      Kung walang oven, gumamit ng metal sheet na kayang takpan ang pan at lagyan ng uling na may
+      apoy sa ibabaw. Huwag kalimutang lagyan ng wire na hawakan.
+    en: >-
+      If the oven is unavailable, use a metal sheet that can cover the pan and fired with charcoal
+      on top. Don't forget to put a wire handle.
+  - tl: >-
+      Puwedeng gamitin sa ilalim ang chocolate, keso, mais o coconut sport, na may kulay at lasa.
+    en: >-
+      Chocolate, cheese, corn and coconut sport are some flavors that can be used for the bottom,
+      colored with flavored texture.
+  - tl: Ihain nang mainit at lagyan ng ice cream at coconut sport sa ibabaw.
+    en: Serve hot and topped with ice cream and coconut sport.
