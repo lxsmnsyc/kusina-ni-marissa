@@ -1,0 +1,50 @@
+title:
+  tl: Alpahol
+  en: Alpahol
+summary:
+  tl: Kamote, gabi at sago na niluto sa gata at hinaluan ng kakang gata.
+  en: Sweet potato, taro and sago cooked in coconut milk and finished with coconut cream.
+category: panghimagas
+tags: [sweet potato, taro, sago, coconut, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: kamote, en: sweet potato }
+        note: { tl: hiniwa, en: cut up }
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: gabi, en: taro }
+        note: { tl: hiniwa, en: cut up }
+      - amount: 2
+        item: { tl: niyog, en: coconuts }
+        note: { tl: kinudkod, en: grated }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: sago
+      - amount: 1
+        unit: { tl: dahon, en: leaf }
+        item: pandan
+      - item: { tl: asukal, en: sugar }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - Another post in the album, "Alpahor / Pinindot", is a fuller version of this recipe.
+  - The post is cut off at "kapag hahanguin n"; the step was completed as "kapag hahanguin na", following the same ending in Ginatang Mais.
+  - The pandan leaf is listed but not used in the steps; it is probably meant to go in with the coconut milk.
+  - The sugar has no amount; "to taste" was added from "timplahan ng asukal".
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Gatain ang niyog at ibukod ang kakang gata, at gatain ulit.
+        en: Extract the coconut milk and set the first extract (kakang gata) aside, then extract again.
+      - tl: Isalang ang malabnaw na gata at pagkulo ay ihulog ang hiniwang kamote, gabi at sago.
+        en: Heat the thin coconut milk and, when it boils, add the cut sweet potato, taro and sago.
+      - tl: Timplahan ng asukal.
+        en: Season with sugar.
+      - tl: Isama ang kakang gata kapag hahanguin na.
+        en: Stir in the kakang gata when about to take it off the heat.
