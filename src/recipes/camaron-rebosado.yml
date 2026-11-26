@@ -1,0 +1,69 @@
+title: Camaron Rebosado
+summary:
+  tl: Hipon na ibinabad sa lemon, binalot sa batter at piniritong malutong.
+  en: Shrimp marinated in lemon, dipped in batter and deep-fried until crisp.
+category: ulam
+tags: [shrimp, seafood, fried, battered]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: kilo, en: kg }
+        item: { tl: hipon, en: shrimp }
+        note: { tl: binalatan at walang ulo, en: peeled and headless }
+      - amount: 1
+        unit: { tl: piraso, en: piece }
+        item: lemon
+      - amount: 8
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: harina, en: flour }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: cornstarch
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 2
+        unit: { tl: piraso, en: piece }
+        item: { tl: hilaw na itlog, en: raw eggs }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: sariwang gatas, en: fresh milk }
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for deep frying }
+
+review:
+  - The text reads like a Panlasang Pinoy-style recipe site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The sweet and sour sauce is served with the dish but is not listed and no recipe is given.
+  - The step "Add the eggs and milk stir until..." was punctuated as "Add the eggs and milk, then stir until...".
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ibabad ang hipon sa katas ng lemon nang 30 minuto.
+        en: Marinate the shrimp in lemon juice for 30 minutes.
+      - tl: Sa mixing bowl, paghaluin ang harina, cornstarch at asin.
+        en: Combine flour, cornstarch, and salt in a mixing bowl then mix well.
+      - tl: Ilagay ang itlog at gatas at haluin hanggang pantay ang pagkakahalo.
+        en: Add the eggs and milk, then stir until all the ingredients are well distributed.
+      - tl: Magpainit ng kawali at ilagay ang mantika.
+        en: Heat a pan and pour in the cooking oil.
+      - tl: >-
+          Kapag mainit na ang mantika, isawsaw ang hipon sa batter (huwag takpan ang buntot) at
+          iprito hanggang maging dark yellow ang labas at maging malutong.
+        en: >-
+          When the oil is hot enough, dip a piece of shrimp in the batter (leave the tail
+          uncovered) then deep-fry until the color of the outer part turns dark yellow and the
+          texture becomes crispy.
+      - tl: >-
+          Ahunin sa kawali o fryer at ilagay sa plato na may paper towel (para masipsip ang sobrang
+          mantika).
+        en: >-
+          Remove from the pan or fryer then place in a plate with paper towel (this will absorb
+          excess oil).
+      - tl: Ihain kasama ng sweet and sour sauce.
+        en: Serve with sweet and sour sauce.
