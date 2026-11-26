@@ -1,0 +1,91 @@
+title: { tl: Prawn/Langustine Tempura, en: Prawn/Langoustine Tempura }
+summary:
+  tl: Hipon na binalot sa magaan na batter ng sparkling water at piniritong malutong, hinahain sa salad.
+  en: Prawns in a light sparkling-water batter, fried golden and served on a bed of salad.
+category: ulam
+tags: [prawn, seafood, tempura, fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Batter, en: Batter }
+    items:
+      - amount: 200
+        unit: g
+        item: { tl: plain flour, en: plain flour }
+      - amount: 1
+        unit: { tl: maliit na bote, en: small bottle }
+        item: { tl: sparkling water, en: sparkling water }
+      - amount: 4
+        item: { tl: scallions, en: scallions }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        item: { tl: sili, en: chilli }
+        note: { tl: "tinadtad, opsyonal", en: "chopped, optional" }
+      - item: { tl: asin at paminta, en: salt and pepper }
+  - title: { tl: Hipon, en: Prawns }
+    items:
+      - amount: 6
+        item: { tl: hipon, en: prawns/shrimp }
+        note: { tl: "binalatan at hinugasan, kada tao", en: "peeled and washed, per person" }
+      - item: { tl: mixed salad ayon sa gusto, en: mixed salad of your choice }
+        note: { tl: hinugasan at tinadtad, en: washed and chopped }
+      - item: { tl: vegetable o sunflower oil, en: vegetable or sunflower oil }
+        note: { tl: pamprito, en: for cooking }
+
+review:
+  - >-
+    The text reads like a British cooking site (it says "grammes" and "kitchen towel") and is not in
+    Marissa's usual style, so it may be copied. It came right after many posts in the same album
+    credited to "Eva's Filipino & International Cooking". A web search (2026-11-26) did not find
+    it. Check before publishing publicly.
+  - >-
+    The post refers to "the sweet chilli dressing from the Warm Chicken & Bacon Salad", which is
+    another recipe on its source site and is not in this collection. It is kept as a note.
+  - >-
+    Typos fixed: "sunflour" to "sunflower", "absorbe" to "absorb". The line "6 peeled and washed
+    prawns/shrimp per person" sat under "Method" and was moved into the ingredients with the salad
+    and oil.
+  - The scallop variation was quoted in the post and is kept as a note.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Ilagay ang sparkling water sa freezer at palamigin hanggang magsimulang mabuo ang ice
+          crystals.
+        en: Place the sparkling water in the freezer and chill until ice crystals start to form.
+      - tl: >-
+          Ilagay ang harina sa mangkok at gumawa ng butas sa gitna. Ibuhos ang 3/4 ng pinalamig na
+          tubig at haluin gamit ang tinidor hanggang maging magaan na batter.
+        en: >-
+          Put the flour into a bowl and make a well in the centre. Pour in 3/4 of the chilled water
+          and stir with a fork until you get a light batter.
+      - tl: >-
+          Dagdagan ng tubig o harina kung kailangan. Huwag mag-alala kung may kaunting buo-buong
+          harina. Ilagay ang tinadtad na scallions at sili, at timplahan ng asin at paminta.
+        en: >-
+          Add more water or flour if necessary. Do not worry if you have little lumps of flour. Add
+          the chopped scallions and chilli, and season with salt and pepper to taste.
+      - tl: >-
+          Maglagay ng kaunting harina sa malinis na supot at ilagay ang 10-12 hipon nang sabay,
+          depende sa laki. Dahan-dahang balutin ng plain flour, alugin para matanggal ang sobra, at
+          isawsaw sa batter.
+        en: >-
+          Place a little flour into a clean bag and put in 10-12 prawns at a time, depending on size,
+          and gently cover with plain flour. Shake off the excess flour and put into the batter mix.
+      - tl: >-
+          Initin ang mantika at ilagay ang mga hipon. Lutuin hanggang maging golden brown. Ilagay sa
+          kitchen towel para masipsip ang mantika.
+        en: >-
+          Heat the oil and add the prawns. Cook until golden brown. Place on kitchen towel to absorb
+          the oil once cooked.
+      - tl: >-
+          Ayusin ang salad sa plato, ilagay ang mga lutong hipon sa ibabaw, at ihain.
+        en: Arrange the salad mix on a dish, place the cooked prawns on the salad bed and serve.
+
+notes:
+  - tl: Puwede ang kahit anong banayad na dressing o dip, o subukan ang sweet chilli dressing mula sa Warm Chicken & Bacon Salad.
+    en: Any mild dressing or dip is suitable, or try the sweet chilli dressing from the Warm Chicken & Bacon Salad.
+  - tl: Opsyonal, puwedeng palitan ang hipon ng scallops na nilinis at hiniwa sa gitna.
+    en: Optional, you may replace the prawns with scallops, washed, cleaned and sliced in half.
