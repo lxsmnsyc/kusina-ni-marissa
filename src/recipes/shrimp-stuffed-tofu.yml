@@ -1,0 +1,95 @@
+title: Shrimp Stuffed Tofu
+summary:
+  tl: Pritong tokwa na may palamang hipon, niluto sa toyo at pinalapot na sarsa.
+  en: Fried tofu stuffed with shrimp, simmered in soy sauce and a thickened sauce.
+category: ulam
+tags: [tofu, shrimp, seafood, stuffed]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: hipon, en: shrimp }
+        note: { tl: "siksik, kinayod", en: "packed, scraped" }
+      - amount: 1
+        item: { tl: dahon ng sibuyas, en: scallion }
+        note: { tl: "hiniwa, hinati sa dalawa", en: "chopped, divided" }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: luya, en: ginger }
+        note: { tl: dinikdik, en: minced }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: sea salt, en: sea salt }
+        note: { tl: dagdagan pa ayon sa panlasa, en: plus more to taste }
+      - amount: 1/8
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: baking soda, en: baking soda }
+      - amount: 6
+        unit: { tl: piraso, en: block }
+        item: { tl: pritong tokwa, en: fried tofu }
+        note: { tl: 'bawat isa mga 2" x 3" x 1.5"', en: 'each block roughly 2" x 3" x 1.5"' }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: vegetable oil }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: cornstarch, en: corn starch }
+      - item: { tl: tubig, en: water }
+
+review:
+  - >-
+    The text reads like an American-Chinese food blog and is not in Marissa's usual style, so it
+    may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Water is used in the steps (and 2 tbsp for the starch) but was not listed, so it was added to the ingredients.
+  - 'The word "scraped" for the shrimp is not explained in the post.'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Sa katamtamang mangkok, paghaluin ang hipon, kalahati ng dahon ng sibuyas, luya, asin at
+          baking soda. Itabi.
+        en: >-
+          In a medium sized bowl, mix together shrimp, 1/2 of the scallion, ginger, salt, and baking
+          soda. Set aside.
+      - tl: >-
+          Hiwain ang mga tokwa sa kalahati nang pahilis para maging tatsulok. Kumuha ng kaunting
+          tokwa sa gitna para makabuo ng bulsa. Itabi ang nakuhang tokwa para magamit sa susunod.
+        en: >-
+          Cut tofu blocks in half on a diagonal to form triangles. Scoop some tofu out of the center
+          to form a pocket. Reserve scooped out tofu for future use.
+      - tl: Marahang isiksik ang halong hipon sa tokwa. Ulitin sa natitirang hipon.
+        en: Gently pack shrimp mixture into tofu. Repeat with the rest of the shrimp.
+      - tl: >-
+          Magpainit ng mantika sa malaking kawali sa katamtamang apoy. Ilagay ang bawat piraso nang
+          nakababa ang bahaging may hipon at lutuin hanggang maging golden lang.
+        en: >-
+          Heat oil in a large pan on medium flame. Place each piece shrimp side down and cook just
+          until golden.
+      - tl: >-
+          Ihiga ang tokwa sa gilid. Ilagay ang toyo. Magdagdag ng tubig, na may 1" na hindi
+          natatakpan. Budburan ng kaunti pang asin.
+        en: >-
+          Turn tofu onto its sides. Add soy sauce. Add water, leaving 1" uncovered. Sprinkle a
+          little more salt.
+      - tl: >-
+          Pakuluan, saka hinaan ang apoy, takpan, at pakuluan nang marahan nang 4 na minuto.
+          Baliktarin ang bawat piraso at pakuluan nang marahan nang 4 na minuto pa o hanggang luto.
+          Tingnan ang pagkaluto sa pamamagitan ng pagsilip sa gilid para makita ang kulay ng hipon.
+        en: >-
+          Bring to a boil, then turn down flame, cover, and simmer for 4 minutes. Turn each piece
+          over and simmer for another 4 minutes or until cooked through. Check doneness by peering
+          in the side to see the color of the shrimp.
+      - tl: >-
+          Sa maliit na mangkok, ihalo ang cornstarch sa 2 kutsarang tubig. Ihalo sa kawali para
+          lumapot ang sarsa.
+        en: >-
+          In a small bowl, mix cornstarch with 2 tablespoons water. Mix in to thicken sauce.
+      - tl: Ihalo ang natitirang dahon ng sibuyas. Ilagay sa plato at ihain.
+        en: Stir in remaining scallion. Plate and serve.
