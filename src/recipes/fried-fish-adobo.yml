@@ -1,0 +1,75 @@
+title:
+  tl: Adobong Isda
+  en: Fried Fish Adobo
+summary:
+  tl: Isdang binabad sa suka at toyo, piniprito, saka pinakuluan sa marinade.
+  en: Fish marinated in vinegar and soy sauce, fried, then simmered in the marinade.
+category: ulam
+tags: [fish, adobo, fried, seafood]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        item: { tl: "katamtamang laking isda (bangus, tuna, salmon)", en: "medium-sized fish (milkfish, tuna, salmon)" }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 4
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: hiniwang pino, en: minced }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: suka, en: vinegar }
+      - item: { tl: "asukal, asin at paminta", en: "sugar, salt and pepper" }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: mantika, en: cooking oil }
+      - amount: 1
+        item: { tl: maliit na sibuyas, en: small onion }
+        note: { tl: "hiniwang pino, opsyonal", en: "minced, optional" }
+      - amount: 1
+        unit: { tl: hinlalaki, en: thumb }
+        item: { tl: luya, en: ginger }
+        note: { tl: "hiniwang pino, opsyonal", en: "minced, optional" }
+      - amount: 1
+        item: { tl: maliit na dahon ng laurel, en: small bay leaf }
+        note: { tl: opsyonal, en: optional }
+      - amount: 1
+        item: { tl: pulang sili, en: red chili }
+        note: { tl: "hiniwang pahilis, opsyonal", en: "sliced diagonally, optional" }
+
+review:
+  - The text reads like a filipinostylerecipe post and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post has no title. "Fried Fish Adobo" (Adobong Isda) was added as the title because the fish is marinated in vinegar and soy sauce, fried, then simmered in the marinade.
+  - The post is laid out as Part 1, Part 2 and Part 3. It was restructured into step groups with short titles.
+  - The red chili is listed but not used in any step.
+  - The garlic is listed once (4 cloves) but is used in both the marinade (part 1) and the sauté (part 3), with no split of the amount.
+  - Step 4 of part 3 said "Adjust the taste according to taste" and was changed to "Adjust the seasoning to taste".
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Marinade, en: Marinade }
+    steps:
+      - tl: Sa isang bowl, pagsamahin ang isda, bawang, toyo, suka, asin at paminta.
+        en: In a bowl, combine the fish, garlic, soy sauce, vinegar, salt and pepper.
+      - tl: Ibabad nang isang oras sa refrigerator. Alisin ang isda at itabi ang marinade.
+        en: Marinate for an hour in the refrigerator. Drain the fish and reserve the marinade.
+  - title: { tl: Isda, en: Fish }
+    steps:
+      - tl: Sa kawali, painitin ang mantika at iprito ang isda hanggang maging golden brown sa magkabilang gilid. Alisin sa mantika at itabi.
+        en: In a frying pan, heat oil and fry the fish until golden brown on both sides. Drain and set aside.
+  - title: { tl: Sarsa, en: Sauce }
+    steps:
+      - tl: Sa sauce pan, painitin ang mantika at igisa ang bawang, sibuyas at luya.
+        en: In a saucepan, heat oil and sauté the garlic, onion and ginger.
+      - tl: Ibuhos ang marinade at pakuluin.
+        en: Pour in the marinade and bring to a boil.
+      - tl: Ilagay ang piniritong isda at dahon ng laurel, saka pakuluin sa mahinang apoy nang 8 hanggang 10 minuto.
+        en: Add the fried fish and bay leaf, then simmer for 8 to 10 minutes.
+      - tl: Ayusin ang timpla ayon sa panlasa.
+        en: Adjust the seasoning to taste.
+      - tl: Alisin sa apoy at ilipat sa serving plate. Ihain kasama ng steamed rice.
+        en: Remove from heat and transfer to a serving plate. Serve with steamed rice.
