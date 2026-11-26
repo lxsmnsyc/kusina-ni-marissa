@@ -1,0 +1,102 @@
+title: Dark Chocolate Truffle Pie
+summary:
+  tl: Pie na may Oreo crust, dark chocolate mousse, ganache at whipped cream.
+  en: A pie with an Oreo crust, dark chocolate mousse, ganache and whipped cream.
+category: panghimagas
+tags: [pie, chocolate, dark-chocolate, mousse, oreo]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Para sa crust, en: For the crust }
+    items:
+      - amount: 14
+        item: chocolate sandwich cookies
+        note:
+          tl: Oreo ang ginamit, tinanggal ang filling
+          en: we used Oreo cookies, filling removed
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: unsalted butter
+        note: { tl: pinalambot, en: softened }
+  - title: { tl: Para sa mousse, en: For the mousse }
+    items:
+      - amount: 228
+        unit: g
+        item: dark chocolate
+        note:
+          tl: "pinong tinadtad, 62-percent dark chocolate ang ginamit"
+          en: "chopped finely, we used 62-percent dark chocolate"
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: whipping cream
+        note: { tl: malamig, en: chilled }
+  - title: { tl: Para sa ganache topping, en: For the ganache topping }
+    items:
+      - amount: 60
+        unit: g
+        item: dark chocolate
+        note:
+          tl: "pinong tinadtad, 62-percent dark chocolate ang ginamit"
+          en: "chopped finely, we used 62-percent dark chocolate"
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: whipping cream
+  - title: { tl: Para sa whipped cream, en: For the whipped cream }
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: whipping cream
+        note: { tl: malamig, en: chilled }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla extract
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: confectioners' sugar
+        note: { tl: sinala, en: sifted }
+      - amount: 90
+        unit: g
+        item: chocolate bar
+        note: { tl: pang-garnish (opsyonal), en: for garnish (optional) }
+
+review:
+  - The text reads like an American cooking site or cookbook (Taste of Home style) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post title is "DARK CHOCOLATE TRUFFLE"; "Makes 1 (9-inch) round pie" was used to name it "Dark Chocolate Truffle Pie".
+  - The post lines "Prep Time 40 minutes" and "Chilling Time at least 6 hours" are not in the data.
+  - The step numbers were removed and the steps were grouped under short titles (Crust, Mousse, Ganache, Whipped cream, Serving).
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Crust, en: Crust }
+    steps:
+      - tl: Durugin ang mga cookies hanggang pino sa food processor. (Puwede ring ilagay ang mga cookies sa zip-top bag at durugin gamit ang rolling pin o mortar at pestle.)
+        en: Crush the cookies until fine in a food processor. (You can also place the cookies in a zip-top bag and use a rolling pin or mortar and pestle to crush them.)
+      - tl: Pagsamahin ang dinurog na cookies at butter sa katamtamang bowl. Haluin hanggang maghalo nang mabuti.
+        en: Combine the crushed cookies and butter in a medium bowl. Stir until well combined.
+      - tl: Idiin sa ilalim at gilid ng 9-inch na pie pan. I-freeze nang hindi bababa sa 30 minuto.
+        en: Press onto the bottom and up the sides of a 9-inch pie pan. Freeze for at least 30 minutes.
+  - title: { tl: Mousse, en: Mousse }
+    steps:
+      - tl: Ilagay ang chocolate sa double boiler sa mahinang apoy; haluin hanggang tuluyang matunaw. Alisin sa apoy at itabi sa room temperature para lumamig, mga 15 hanggang 20 minuto.
+        en: Place the chocolate in a double boiler over low heat; stir until completely melted. Remove from heat and set aside at room temperature to cool, about 15 to 20 minutes.
+      - tl: Sa bowl ng electric mixer na may whisk attachment, batihin ang cream hanggang mabuo ang soft peaks. Dahan-dahang i-fold sa pinalamig na chocolate; ibuhos sa inihandang crust. I-freeze nang hindi bababa sa 1 oras.
+        en: In the bowl of an electric mixer fitted with the whisk attachment, whip the cream until soft peaks form. Fold gently into the cooled chocolate; pour into the prepared crust. Freeze for at least 1 hour.
+  - title: { tl: Ganache topping, en: Ganache topping }
+    steps:
+      - tl: Ilagay ang chocolate at cream sa maliit na microwaveable na bowl. I-microwave sa medium nang 10 segundo.
+        en: Place the chocolate and cream in a small microwaveable bowl. Microwave on medium heat for 10 seconds.
+      - tl: Haluin gamit ang whisk hanggang tuluyang maghalo at ibuhos sa gitna ng pie. Ikiling ang pie sa 45-degree na anggulo para mabalutan ang buong ibabaw.
+        en: Whisk until completely combined and pour into the center of the pie. Rotate the pie at a 45-degree angle to coat the surface of the whole pie.
+      - tl: I-refrigerate nang may takip nang hindi bababa sa 4 na oras o magdamag.
+        en: Refrigerate, covered, for at least 4 hours or overnight.
+  - title: { tl: Whipped cream topping, en: Whipped cream topping }
+    steps:
+      - tl: Sa bowl ng electric mixer na may whisk attachment, batihin ang cream sa medium-high na bilis hanggang medyo lumapot. Idagdag ang vanilla, saka unti-unting idagdag ang confectioners' sugar, at batihin hanggang mabuo ang soft peaks.
+        en: In the bowl of an electric mixer fitted with the whisk attachment, whip the cream on medium-high speed until slightly thickened. Add the vanilla, then gradually add the confectioners' sugar, whipping until soft peaks form.
+      - tl: Kung gusto, gumawa ng chocolate shavings sa pamamagitan ng pagkayod sa isang gilid ng chocolate bar gamit ang vegetable peeler para makagawa ng curls o magaspang na shavings. I-chill hanggang gagamitin.
+        en: If desired, make chocolate shavings by running a vegetable peeler against one side of the chocolate bar to make curls or rough shavings. Chill until ready to use.
+  - title: { tl: Paghahain, en: Serving }
+    steps:
+      - tl: Hiwain ang pie sa mga wedge, lagyan ang bawat isa ng isang dollop ng whipped cream at chocolate shavings.
+        en: Slice the pie into wedges, top each with a dollop of whipped cream and chocolate shavings.
