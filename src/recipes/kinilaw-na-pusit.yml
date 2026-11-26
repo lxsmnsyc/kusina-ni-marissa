@@ -1,0 +1,61 @@
+title:
+  tl: Kinilaw na Pusit
+  en: Squid Kinilaw (Cuttlefish)
+summary:
+  tl: Hilaw na hiniwang pusit na binabad sa suka, may luya, sibuyas, lemon at siling labuyo.
+  en: Sliced blanched cuttlefish tossed in vinegar with ginger, onion, lemon and chili.
+category: ulam
+tags: [pusit, squid, cuttlefish, seafood, kinilaw]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: piraso, en: piece }
+        item: { tl: pusit, en: cuttlefish (pusit) }
+        note: { tl: mga 1 kilo, en: about 1 kg }
+      - amount: 2
+        unit: { tl: hinlalaki, en: thumb }
+        item: { tl: luya, en: ginger }
+        note: { tl: manipis na hiniwa, en: sliced thinly }
+      - amount: 1
+        item: { tl: katamtamang laking sibuyas, en: medium onion }
+        note: { tl: manipis na hiniwa, en: sliced thinly }
+      - amount: 1
+        item: { tl: lemon, en: lemon }
+        note: { tl: kinuha ang katas, en: juiced }
+      - amount: 3
+        unit: { tl: piraso, en: piece }
+        item: { tl: siling labuyo, en: siling labuyo }
+        note: { tl: hiniwa, en: chopped }
+      - item: { tl: balsamic vinegar, en: balsamic vinegar }
+      - item: { tl: asin, en: salt }
+
+review:
+  - The text reads like Eva's Filipino & International Cooking and is not in Marissa's usual style, so it may be copied. It comes right after many posts credited to that page and shares its wording. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post gives no amount for the balsamic vinegar or salt. The step says to wash the squid in a vinegar bath twice, and the type of vinegar for that is not stated.
+  - '"lemmon" was corrected to "lemon".'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Paglilinis, en: Cleaning }
+    steps:
+      - tl: Alisin ang ulo, galamay at palikpik at itabi para sa ibang putahe. Hiwain ang likod ng pusit kung nasaan ang buto, itapon ang buto at bituka.
+        en: Remove the head, tentacles and fins and set aside for another dish. Slit open the back of the pusit where the bone is, and discard the bone and entrails.
+      - tl: Tanggalin ang balat, at hugasan ang pusit pati ang loob nito sa umaagos na tubig.
+        en: Remove the skin and wash the pusit, including the cavities, under running water.
+  - title: { tl: Paghahanda, en: Preparing }
+    steps:
+      - tl: I-blanch ang pusit sa kumukulong tubig nang ilang segundo, agad banlawan sa bowl ng malamig na tubig na may yelo, at salain.
+        en: Blanch the pusit in boiling water for a few seconds, rinse immediately in a bowl of iced cold water, and drain.
+      - tl: Hiwain ang pusit sa 1" na piraso, saka hiwaing julienne.
+        en: Cut the pusit in 1" slabs, then slice into julienne.
+  - title: { tl: Kinilaw, en: Kinilaw }
+    steps:
+      - tl: Hugasan ang hiniwang pusit sa suka at salain. Ulitin ito, pero ngayon ay hayaang nakababad nang 3 hanggang 5 minuto, at salain nang mabuti. Huwag pigaan.
+        en: Wash the sliced pusit in a bath of vinegar and drain. Repeat this step, this time letting it marinate for 3 to 5 minutes, and drain thoroughly. Do not squeeze.
+      - tl: Ilagay ang hiniwang pusit sa bowl, idagdag ang lahat ng iba pang sangkap at haluin.
+        en: Place the sliced pusit in a bowl, add all the other ingredients and toss to mix.
+      - tl: Timplahan ng asin. Palamigin sa refrigerator.
+        en: Season with salt. Chill in the refrigerator.
