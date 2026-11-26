@@ -1,0 +1,86 @@
+title: Escargot in White Wine Sauce
+summary:
+  tl: Escargot na sinangkutsa sa bawang, turmeric at white wine, nilagyan ng Parmesan.
+  en: Escargot sauteed with garlic, turmeric and white wine, topped with Parmesan.
+category: merienda
+tags: [escargot, snail, appetizer, white wine]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: maliit na lata, en: small can }
+        item: escargot
+        note: { tl: sinala, en: drained }
+      - amount: 4
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: butter, en: butter }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: extra virgin olive oil, en: extra virgin olive oil }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: turmeric powder, en: turmeric powder }
+        note: { tl: luyang dilaw na pulbos, en: yellow ginger dry powder }
+      - amount: 50
+        unit: ml
+        item: { tl: dry white wine, en: dry white wine }
+      - amount: 1
+        unit: { tl: kurot, en: pinch }
+        item: { tl: sariwang thyme, en: fresh thyme }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: parsley, en: parsley }
+        note: { tl: "tinadtad, dagdagan pang pangwisik", en: "chopped, plus more for topping" }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: lemon juice, en: lemon juice }
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: Parmesan cheese
+        note: { tl: ginayat, en: grated }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - >-
+    The text reads like an American cooking site and is not in Marissa's usual style, so it may be
+    copied. It came right after many posts in the same album credited to "Eva's Filipino &
+    International Cooking". A web search (2026-11-26) did not find it. Check before publishing
+    publicly.
+  - >-
+    The parenthetical "(yellow ginger dry powder)" was kept as a note on the turmeric. The
+    garlic-bread line at the end was moved to notes. "Dry white wine" is the only wine listed.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Painitin ang olive oil at butter sa kawali at igisa ang tinadtad na bawang hanggang
+          lumambot, mga 2 minuto.
+        en: >-
+          Heat the olive oil and butter in a pan and saute the chopped garlic until soft, about 2
+          minutes.
+      - tl: >-
+          Idagdag ang escargot, turmeric, lemon juice, thyme at parsley, at igisa hanggang mainitan
+          ang escargot, mga 2 minuto.
+        en: >-
+          Add the escargot, turmeric, lemon juice, thyme and parsley, and saute until the escargot
+          is heated through, about 2 minutes.
+      - tl: Ibuhos ang white wine at timplahan ng asin at paminta ayon sa panlasa.
+        en: Deglaze with the white wine and season to taste with salt and pepper.
+      - tl: >-
+          Ihain ang escargot at budburan sa ibabaw ng kaunti pang tinadtad na parsley at ginayat na
+          Parmesan cheese.
+        en: >-
+          Serve the escargot and sprinkle on top with some more chopped parsley and the grated
+          Parmesan cheese.
+
+notes:
+  - tl: Bagay ang pampagana na ito sa mainit na crusty garlic bread.
+    en: This appetizer goes well with warm crusty garlic bread.
