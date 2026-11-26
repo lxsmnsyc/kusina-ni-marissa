@@ -1,0 +1,81 @@
+title: Tofu and Egg Whites Scramble
+summary:
+  tl: Tokwa na ibinabad sa turmeric at lemongrass, piniprito kasama ng puti ng itlog.
+  en: Tofu marinated in turmeric and lemongrass, pan-fried with egg whites.
+category: ulam
+tags: [tofu, egg, scramble, turmeric]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: pakete, en: pack }
+        item: { tl: extra firm na tokwa, en: extra firm tofu }
+        note: { tl: "350 g bawat isa, hiniwang kubo", en: "350 g each, cubed" }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: Turmeric Lemongrass Marinade, en: Turmeric Lemongrass Marinade }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: puti ng itlog, en: egg whites }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: linga, en: sesame seeds }
+      - amount: 1
+        item: { tl: dahon ng sibuyas, en: green onion }
+        note: { tl: hiniwa, en: chopped }
+      - item: { tl: cooking spray, en: cooking spray }
+
+review:
+  - >-
+    The text reads like an American healthy-eating recipe site and is not in Marissa's usual style,
+    so it may be copied. A web search (2026-11-26) did not find it. Check before publishing
+    publicly.
+  - >-
+    The Turmeric Lemongrass Marinade is not defined in the post. Its recipe is missing.
+  - >-
+    The ingredients list 1/2 cup of marinade, but the steps use 1/4 cup first and then "remaining
+    1/2 cup" later (3/4 cup in total). The amounts do not match.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Tuyuin ang tokwa gamit ang paper towel, hiwain sa kubong mga 1" x 1" at ilagay sa
+          katamtamang laking mangkok.
+        en: >-
+          Pat dry tofu with paper towel, cut into cubes approximately 1" x 1" size and place in a
+          medium size bowl.
+      - tl: >-
+          Idagdag ang 1/4 tasa ng Turmeric Lemongrass Marinade, haluing marahan para lang mabalot
+          ang bawat kubo ng tokwa, at ibabad sa ref nang hindi bababa sa 30 minuto.
+        en: >-
+          Add 1/4 cup Turmeric Lemongrass Marinade, mix gently just enough to coat each tofu cube
+          and marinate in the fridge for at least 30 minutes.
+      - tl: >-
+          Painitin ang kawali sa medium-high, lagyan ng cooking spray at ilagay ang tokwa. Kaskasin
+          ang lahat ng marinade sa gilid ng mangkok at idagdag sa kawali.
+        en: >-
+          Preheat skillet on medium-high, spray with cooking spray and add tofu. Make sure to scrape
+          all the marinade off the walls of the bowl and add to the skillet.
+      - tl: >-
+          Iprito hanggang magkaroon ng golden brown na balat ang lahat ng gilid, mga 10 minuto.
+          Maraming sarsa sa simula pero kakapit ito sa tokwa.
+        en: >-
+          Panfry until all sides have golden brown crust, for about 10 mins. There will be a lot of
+          sauce in the beginning but it will stick to the tofu.
+      - tl: >-
+          Hinaan ang apoy sa medium, ilagay ang puti ng itlog sa kawali at iprito habang patuloy na
+          hinahalo hanggang maluto ang puti ng itlog. Alisin sa apoy.
+        en: >-
+          Reduce heat to medium, add egg whites to the skillet and panfry until egg whites are ready
+          stirring continuously. Remove from heat.
+      - tl: Idagdag ang natitirang 1/2 tasa ng marinade at haluing marahan.
+        en: Add remaining 1/2 cup of the marinade and mix gently.
+      - tl: Budburan ng linga at dahon ng sibuyas. Ihain nang mainit.
+        en: Sprinkle with sesame seeds and green onions. Serve warm.
+
+notes:
+  - tl: Itago sa ref hanggang 2 araw.
+    en: Keep refrigerated for up to 2 days.
