@@ -1,0 +1,46 @@
+title:
+  tl: Ginatang Mais
+  en: Corn in Coconut Milk
+summary:
+  tl: Malagkit at murang mais na niluto sa gata at hinaluan ng kakang gata.
+  en: Glutinous rice and young corn cooked in coconut milk and finished with coconut cream.
+category: panghimagas
+tags: [corn, glutinous rice, coconut, ginataan]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: malagkit, en: glutinous rice }
+      - amount: 4
+        item: { tl: murang mais, en: young corn }
+      - amount: 2
+        item: { tl: niyog, en: coconuts }
+        note: { tl: kinudkod, en: grated }
+      - item: { tl: asukal, en: sugar }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - Typos were fixed ("mlabnaw n" to "malabnaw na", "mlapt n" to "malapit na", "ult" to "ulit", "n" to "na").
+  - The sugar has no amount; "to taste" was added from "timplahan ng asukal".
+  - The post is cut off at "kapag hahanguin n"; it was completed as "kapag hahanguin na", as in Alpahol.
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Gadgarin ang mais at itabi.
+        en: Grate the corn and set aside.
+      - tl: Gatain ang niyog, ibukod ang kakang gata, at gatain ulit.
+        en: Extract the coconut milk and set the first extract (kakang gata) aside, then extract again.
+      - tl: Pakuluan ang malabnaw na gata.
+        en: Bring the thin coconut milk to a boil.
+      - tl: Ilagay ang mais.
+        en: Add the corn.
+      - tl: Isama ang malagkit.
+        en: Add the glutinous rice.
+      - tl: Timplahan ng asukal kapag malapit nang maluto ang malagkit.
+        en: Season with sugar when the glutinous rice is almost cooked.
+      - tl: Ihalo ang kakang gata kapag hahanguin na.
+        en: Stir in the kakang gata when about to take it off the heat.
