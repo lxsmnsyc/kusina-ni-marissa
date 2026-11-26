@@ -1,0 +1,71 @@
+title: Pilipit
+summary:
+  en: Twisted fried dough strips dipped in caramelized brown sugar syrup.
+  tl: Pinilipit na masa na piniprito at isinasawsaw sa caramelized na brown sugar syrup.
+category: merienda
+tags: [fried, dough, caramel, snack]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { en: Dough, tl: Masa }
+    items:
+      - amount: 2
+        unit: { en: cup, tl: tasa }
+        item: { en: flour, tl: harina }
+      - amount: 1/4
+        unit: { en: tsp, tl: kutsarita }
+        item: baking powder
+      - amount: 1
+        item: { en: egg, tl: itlog }
+      - amount: 1/2
+        unit: { en: cup, tl: tasa }
+        item: { en: milk, tl: gatas }
+      - item: { en: salt, tl: asin }
+        note: { en: a pinch, tl: isang kurot }
+      - item: { en: oil, tl: mantika }
+        note: { en: for deep frying, tl: pangprito }
+  - title: { en: Syrup, tl: Syrup }
+    items:
+      - amount: 5
+        unit: { en: cup, tl: tasa }
+        item: { en: brown sugar, tl: brown sugar }
+      - item: { en: water, tl: tubig }
+        note: { en: a little, tl: kaunti }
+
+review:
+  - >-
+    The text reads like a Tagalog or Filipino cookbook and is not in Marissa's usual style, so it
+    may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - >-
+    The post writes "sial" in the ingredients; it was read as "salt". Salt has no amount, so it is
+    listed as "a pinch".
+  - 5 cups of brown sugar looks high for 2 cups of flour. Check the amount with Marissa.
+  - Water for the syrup is used in the steps but not listed in the ingredients, so it was added.
+  - The ingredients and steps were split into dough and syrup groups.
+  - "The typo \"cons-tantly\" was corrected to \"constantly\"."
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { en: Dough, tl: Masa }
+    steps:
+      - en: Mix and sift the flour, baking powder and salt into a bowl. Set aside.
+        tl: Paghaluin at salain ang harina, baking powder at asin sa isang mangkok. Itabi.
+      - en: Beat the egg and add it to the milk. Pour this mixture into the sifted flour.
+        tl: Batihin ang itlog at idagdag sa gatas. Ibuhos ang halong ito sa nasalang harina.
+      - en: Knead until smooth, then divide into several portions.
+        tl: Masahin hanggang maging makinis, saka hatiin sa ilang bahagi.
+      - en: Roll each portion on a bread board into strips 4 inches long.
+        tl: I-roll ang bawat bahagi sa bread board para maging 4 na pulgadang haba na strips.
+      - en: Twist the strip to bring the ends together (or make an "8" shape, if desired).
+        tl: Pilipitin ang strip para magtagpo ang magkabilang dulo (o gawing hugis "8", kung gusto).
+      - en: Fry in hot oil until brown, drain, and dip in syrup.
+        tl: Iprito sa mainit na mantika hanggang kayumanggi, patuluin, at isawsaw sa syrup.
+  - title: { en: Syrup, tl: Syrup }
+    steps:
+      - en: >-
+          Put the brown sugar and a little water in a saucepan. Caramelize over medium heat,
+          stirring constantly until the sugar is dissolved.
+        tl: >-
+          Ilagay ang brown sugar at kaunting tubig sa kaserola. I-caramelize sa katamtamang apoy,
+          haluin palagi hanggang matunaw ang asukal.
