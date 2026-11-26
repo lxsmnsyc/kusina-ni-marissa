@@ -1,0 +1,45 @@
+title: No Bake Brownies
+summary:
+  tl: Brownies na hindi iniluluto sa oven, gawa sa condensed milk, tsokolate, graham at walnuts.
+  en: Brownies that need no oven, made from condensed milk, chocolate, graham crumbs and walnuts.
+category: panghimagas
+tags: [brownies, chocolate, no-bake, graham, walnuts]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 14
+        unit: oz
+        item: sweetened condensed milk
+        note: { tl: 1 lata, en: 1 can }
+      - amount: 2
+        unit: oz
+        item: unsweetened chocolate
+      - amount: 2 1/2
+        unit: { tl: tasa, en: cup }
+        item: graham cracker crumbs
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: walnuts
+        note: { tl: tinadtad, en: chopped }
+      - item: nonstick cooking spray
+
+review:
+  - The text reads like an American recipe site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - "The post lists 'Prep Time: 15 minute' and 'Total Time: 15 minutes', but the recipe cooks for 10 minutes and chills for 3-4 hours. The times were left out."
+  - Nonstick cooking spray is used in the first step but not listed; it was added to the ingredients.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Lagyan ng nonstick cooking spray ang 9-inch na baking dish.
+        en: Spray a 9-inch baking dish with nonstick cooking spray.
+      - tl: Painitin ang sweetened condensed milk at unsweetened chocolate sa katamtamang saucepan sa mahina-katamtamang apoy hanggang matunaw ang tsokolate at lumapot ang halo, mga 10 minuto.
+        en: Heat the sweetened condensed milk and unsweetened chocolate in a medium saucepan over medium-low heat until the chocolate is melted and the mixture thickens, about 10 minutes.
+      - tl: Alisin ang kaserola sa apoy at haluin ang graham cracker crumbs at kalahati ng tinadtad na walnuts.
+        en: Remove the pan from the heat and stir in the graham cracker crumbs and half of the chopped walnuts.
+      - tl: Ikalat sa inihandang dish. Ilagay sa ibabaw ang natitirang walnuts.
+        en: Spread in the prepared dish. Top with the remaining walnuts.
+      - tl: I-chill hanggang tumigas, 3-4 oras.
+        en: Chill until firm, 3-4 hours.
