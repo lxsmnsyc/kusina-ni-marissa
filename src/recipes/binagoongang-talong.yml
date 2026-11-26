@@ -1,0 +1,74 @@
+title:
+  tl: Binagoongang Talong
+  en: Eggplant in Shrimp Paste
+summary:
+  tl: Talong na ginisa at nilaga sa bagoong, kamatis at sibuyas.
+  en: Eggplant sautéed and simmered with shrimp paste, tomatoes and onion.
+category: ulam
+tags: [eggplant, bagoong, vegetable, pork]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 100
+        unit: g
+        item: { tl: baboy o taba ng baboy, en: pork or pork fat }
+        note: { tl: opsyonal, en: optional }
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: talong, en: eggplant }
+        note: { tl: hiniwang pahilis, en: sliced diagonally }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: oil }
+        note: { tl: hindi kailangan kung may taba ng baboy, en: not needed if using pork fat }
+      - amount: 4
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: dinikdik, en: crushed }
+      - amount: 1
+        item: { tl: katamtamang laking sibuyas, en: medium onion }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 3
+        item: { tl: katamtamang laking kamatis, en: medium tomatoes }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: bagoong, en: bagoong (shrimp paste) }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asukal, en: sugar }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - item: { tl: siling labuyo, en: bird's eye chili }
+        note: { tl: opsyonal, en: optional }
+
+review:
+  - The text reads like a Filipino recipe site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - '"1K" was read as 1 kilo and "100 gms" as 100 g. The "T" and "t" in "2T" and "1/2t" were read as tbsp and tsp.'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Pigaan ng mantika ang baboy o taba. Alisin ang sobrang mantika, iwan lang ang sapat para sa
+          pag-gisa.
+        en: Render oil from the pork or fat. Remove oil if too much, just leave enough for sautéing.
+      - tl: >-
+          Igisa ang bawang hanggang mag-golden brown at idagdag ang sibuyas. Lutuin hanggang
+          mag-caramelize ang sibuyas. Idagdag ang kamatis at lutuin hanggang lumambot. Idagdag ang
+          bagoong at i-stir-fry hanggang mabango.
+        en: >-
+          Sauté the garlic until golden brown and add the onions. Cook until the onions are
+          caramelized. Add the tomatoes and cook until softened. Add the bagoong and stir-fry until
+          aromatic.
+      - tl: Idagdag ang talong at i-stir-fry hanggang mabalot ng sarsa.
+        en: Add the eggplant and stir-fry until well coated.
+      - tl: >-
+          Idagdag ang tubig at pakuluan nang mahina hanggang maluto ang talong, mga 10 minuto.
+          Dagdagan ng tubig kung kinakailangan.
+        en: >-
+          Add the water and simmer until the eggplant is cooked, about 10 minutes. Add more water
+          if necessary.
