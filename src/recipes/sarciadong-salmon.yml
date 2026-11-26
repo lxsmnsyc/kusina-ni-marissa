@@ -1,0 +1,56 @@
+title: Sarciadong Salmon
+summary:
+  tl: Piniritong pink salmon na nilagyan ng ginisang kamatis at itlog.
+  en: Pan-fried pink salmon topped with sautéed tomato and egg.
+category: ulam
+tags: [salmon, fish, seafood, sarciado]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 3
+        unit: { tl: slice, en: slice }
+        item: pink salmon
+      - amount: 6
+        unit: { tl: piraso, en: piece }
+        item: { tl: kamatis, en: tomatoes }
+      - amount: 1
+        unit: { tl: piraso, en: piece }
+        item: { tl: puting sibuyas, en: white onion }
+      - amount: 5
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: minced }
+      - amount: 1
+        unit: { tl: piraso, en: piece }
+        item: { tl: sariwang itlog, en: fresh egg }
+        note: { tl: binati, en: beaten }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: cooking oil }
+      - item: { tl: dahon ng sibuyas, en: spring onion }
+        note: { tl: pang-garnish, en: for garnish }
+
+review:
+  - The text reads like a recipe blog post and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - 'A typo was fixed from "Cooing Oil" to "Cooking Oil".'
+  - Water is used in step 4 but not listed ("kaunting tubig"). It was left out of the ingredients.
+  - The English translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Timplahan ng asin at paminta ang magkabilang side ng pink salmon. Hayaan ng ilang sandali.
+        en: Season both sides of the salmon with salt and pepper. Let it sit for a while.
+      - tl: I-pan-fry ito sa isang non-stick na kawali hanggang sa medyo pumula ang magkabilang side.
+        en: Pan-fry in a non-stick pan until both sides turn slightly red.
+      - tl: Sa parehong kawali, igisa ang bawang, sibuyas at kamatis.
+        en: In the same pan, sauté the garlic, onion and tomato.
+      - tl: Timplahan ng asin at paminta. Lagyan ng kaunting tubig at hayaang malamog o madurog ang kamatis.
+        en: Season with salt and pepper. Add a little water and let the tomato soften and break down.
+      - tl: Ilagay ang binating itlog at halu-haluin.
+        en: Add the beaten egg and stir.
+      - tl: Ilagay ang ginisang kamatis sa ibabaw ng piniritong salmon. I-garnish ng spring onion.
+        en: Spoon the sautéed tomato over the fried salmon. Garnish with spring onion.
