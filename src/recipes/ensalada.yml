@@ -1,0 +1,28 @@
+title: Ensalada
+summary:
+  tl: Hiniwang sibuyas, manggang hilaw at kamatis na may bagoong.
+  en: Chopped onions, green mango and tomatoes with shrimp paste.
+category: ulam
+tags: [salad, green-mango, no-cook]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - item: { tl: sibuyas, en: onions }
+        note: { tl: hiniwa, en: chopped }
+      - item: { tl: manggang hilaw, en: green mango }
+        note: { tl: hiniwa, en: chopped }
+      - item: { tl: kamatis, en: tomatoes }
+        note: { tl: hiniwa, en: chopped }
+      - item: { tl: bagoong, en: shrimp paste (bagoong) }
+
+review:
+  - The post gives no amounts.
+  - The post says "unriped mango"; it was read as green (unripe) mango.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Pagsamahin ang hiniwang sibuyas, hiniwang manggang hilaw, hiniwang kamatis at bagoong.
+        en: Put together the chopped onions, chopped green mango, chopped tomatoes and bagoong.
