@@ -1,0 +1,80 @@
+title: { tl: Ginisang Pusit na Maanghang, en: Spicy Squid Stir-Fry }
+summary:
+  tl: Pusit na ginisa kasama ng gulay sa tomato at oyster sauce, may sili at hot sauce.
+  en: Squid stir-fried with vegetables in tomato and oyster sauce, with chili and hot sauce.
+category: ulam
+tags: [squid, seafood, stir-fry, spicy]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: kilo, en: kg }
+        item: { tl: sariwang pusit, en: fresh squid }
+        note: { tl: nilinis at hiniwa na pang-serve, en: cleaned and cut into serving pieces }
+      - amount: 1
+        item: carrot
+        note: { tl: hiniwang manipis, en: sliced thinly }
+      - amount: 100
+        unit: g
+        item: { tl: sitsaro, en: green beans }
+        note: { tl: "tinabasan ang dulo, hiniwang pahilis", en: "trimmed, sliced diagonally" }
+      - amount: 100
+        unit: g
+        item: tomato paste
+      - item: { tl: chili flakes, en: chili flakes }
+        note: { tl: kaunti, en: a dash }
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: hot sauce
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: oyster sauce
+      - amount: 6
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: minced }
+      - amount: 1
+        item: { tl: sibuyas, en: onion }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        unit: { tl: hinlalaking laki, en: thumb }
+        item: { tl: luya, en: ginger }
+        note: { tl: hiniwang manipis, en: chopped thinly }
+      - amount: 2
+        unit: { tl: piraso, en: piece }
+        item: { tl: green chili, en: green chili }
+        note: { tl: hiniwang pahilis, en: sliced diagonally }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: linga, en: sesame seeds }
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: sesame oil
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - The text reads like a filipinostylerecipe post and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post has no title (it begins with the ingredient list). The title "Spicy Squid Stir-Fry" (Ginisang Pusit na Maanghang) was added during conversion.
+  - The ingredients list 100 g tomato paste, but step 3 says "tomato sauce". Both were kept as written. Check which one is meant.
+  - '"1 carrots" was corrected to "1 carrot" and "intoserving" to "into serving".'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa kawali, initin ang sesame oil at igisa ang bawang, sibuyas at luya.
+        en: In a pan, heat sesame oil then sauté garlic, onion and ginger.
+      - tl: Ilagay ang carrots at sitsaro at i-stir fry nang 2 minuto.
+        en: Add carrots and green beans then stir fry for 2 minutes.
+      - tl: >-
+          Ilagay ang pusit, oyster sauce, tomato sauce, chili flakes at hot sauce, at ituloy ang
+          pag-stir fry nang ilang minuto.
+        en: >-
+          Add squid, oyster sauce, tomato sauce, chili flakes, and hot sauce then continue to stir
+          fry for a few minutes.
+      - tl: Timplahan ng asin at paminta ayon sa panlasa. Ilagay ang green chili at linga.
+        en: Season with salt and pepper according to taste. Add green chili and sesame seeds.
+      - tl: Ilipat sa serving plate at ihain kasama ng mainit na kanin.
+        en: Transfer to serving plate then serve with steamed rice.
