@@ -1,0 +1,58 @@
+title: Patatas Cake
+summary:
+  tl: Pritong patatas na keyk na nilagyan ng itlog at krema, salmon at caviar sa ibabaw.
+  en: A fried potato cake topped with an egg and cream mixture, salmon and caviar.
+category: merienda
+tags: [patatas, potato, salmon, caviar, fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Patatas keyk, en: Potato cake }
+    items:
+      - amount: 1/4
+        unit: { tl: piraso, en: piece }
+        item: { tl: patatas, en: potato }
+        note: { tl: ginayat, en: grated }
+      - amount: 1/2
+        item: { tl: pula ng itlog, en: egg yolk }
+      - item: { tl: asin, en: salt }
+        note: { tl: kaunti, en: a little }
+  - title: { tl: Ibabaw, en: Topping }
+    items:
+      - amount: 30
+        unit: g
+        item: salmon
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        item: { tl: nilagang itlog, en: boiled egg }
+      - amount: 15
+        unit: { tl: gramo, en: g }
+        item: caviar
+      - item: { tl: sibuyas, en: onion }
+        note: { tl: "kaunti, ginayat", en: "a little, grated" }
+      - item: { tl: clotted krema, en: clotted cream }
+        note: { tl: kaunti, en: a little }
+      - item: { tl: puting paminta, en: white pepper }
+        note: { tl: kaunti, en: a little }
+
+review:
+  - The recipe is in Marissa's casual Tagalog but reads like a translated hotel or cookbook recipe. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post has no ingredient headings; the ingredients were grouped under Potato cake and Topping based on the steps.
+  - Salt is listed once ("kaunting asin") and used for the potato cake; the "panimpla" (seasoning) for the egg mixture was taken to mean the salt and white pepper.
+  - The word "iprito-lubong" was read as "iprito-lubog" (deep fry) and written as "deep-fry".
+  - The text "Ihalo ang ng sibuyas" had a stray word; it was written as "Ihalo ang sibuyas".
+  - The word "ginayat" for the potato and the onion was kept as written (grated); "ginayat" could also mean chopped fine.
+  - The cooking time and oil are not given.
+  - The English translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Ihalo ang patatas, pula ng itlog at kaunting asin. Gumawa ng bilog na patatas keyk.
+        en: Mix the potato, egg yolk and a little salt. Shape into a round potato cake.
+      - tl: Iprito-lubog hanggang maluto at maging ginto ang kulay.
+        en: Deep-fry until cooked and golden.
+      - tl: Balatan ang nilagang itlog at durugin. Ihalo ang sibuyas, krema at panimpla.
+        en: Peel the boiled egg and mash it. Mix in the onion, cream and seasoning.
+      - tl: Ilagay ang patatas keyk sa plato at ilagay ang krema, salmon at caviar sa ibabaw at ihain.
+        en: Put the potato cake on a plate, place the cream, salmon and caviar on top and serve.
