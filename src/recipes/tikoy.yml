@@ -1,0 +1,51 @@
+title:
+  tl: Tikoy
+  en: Tikoy
+summary:
+  tl: Malagkit na bigas at asukal na giniling, pinasingawan at pinalamig, saka niluluto o piniprito.
+  en: Glutinous rice and sugar blended, steamed and chilled, then cooked or fried.
+category: panghimagas
+tags: [tikoy, glutinous rice, steamed, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: { tl: malagkit na bigas, en: glutinous rice }
+        note: { tl: siksik, en: packed }
+      - amount: 1 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+        note: { tl: at dagdag na pambabad, en: and extra for soaking }
+      - item: { tl: binating itlog, en: beaten egg }
+        note: { tl: para sa pritong tikoy, en: for fried tikoy }
+
+review:
+  - The beaten egg is used in the last step but not listed; it was added to the ingredients.
+  - The post uses text-speak ("u", "nyo", "lng", "overnyt", "thoroughlyt"), which was fixed to full words.
+  - The container lined with glad wrap is used in the steps but not listed; it was left out of the ingredients.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa mangkok, ilagay ang bigas at buhusan ng tubig na sapat para matakpan, at ibabad nang 24 oras.
+        en: In a bowl, add the rice and enough water to cover the rice and soak for 24 hours.
+      - tl: Patuluin nang mabuti ang bigas at iwanan sa salaan nang ilang minuto.
+        en: Drain the rice thoroughly and leave it in a sieve for a couple of minutes.
+      - tl: Ilagay ang bigas at asukal sa heavy-duty na blender o food processor at i-blend.
+        en: Place the rice and sugar in a heavy-duty blender or food processor, then blend.
+      - tl: Magdagdag ng 1 tasang tubig nang paunti-unti at iproseso hanggang maging parang batter ng pancake.
+        en: Add 1 cup of water gradually and process until it resembles a pancake batter.
+      - tl: Ilagay sa lalagyan na may linyang glad wrap, ibuhos ang batter, at pasingawan nang 1 oras.
+        en: Place in a container lined with glad wrap, pour in the batter, and steam for 1 hour.
+      - tl: Pagkatapos ng 1 oras, palamigin at ilagay sa ref magdamag.
+        en: After 1 hour, let it cool and refrigerate overnight.
+      - tl: Pagkatapos ay lutuin ayon sa gusto.
+        en: Then cook as desired.
+      - tl: Kung gusto ng pritong tikoy, isawsaw lang sa binating itlog at iprito.
+        en: If you want fried tikoy, just dip it in beaten egg and fry.
