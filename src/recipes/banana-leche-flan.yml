@@ -1,0 +1,95 @@
+title: Banana Leche Flan
+summary:
+  tl: Leche flan na may minasang saging, niluto sa llanera na may caramel.
+  en: Leche flan with mashed banana, cooked in llaneras over caramel.
+category: panghimagas
+tags: [leche flan, banana, egg, caramel]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: { tl: malaking evaporated milk, en: big evaporated milk }
+        note: { tl: 15 oz, en: 15 oz }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: { tl: malaking condensed milk, en: big condensed milk }
+        note: { tl: 14 oz, en: 14 oz }
+      - amount: 6
+        item: { tl: pula ng itlog, en: egg yolks }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: vanilla extract, en: vanilla extract }
+      - amount: 3
+        item: { tl: aluminum na llanera para sa leche flan, en: aluminum molds (llanera) for leche flan }
+      - item: { tl: asin, en: salt }
+        note: { tl: kurot, en: a pinch }
+      - item: { tl: cinnamon, en: cinnamon }
+        note: { tl: konti, en: a dash }
+      - amount: 1
+        item: { tl: hinog na saging, en: ripe banana }
+        note: { tl: minasa, en: mashed }
+  - title: { tl: Caramel, en: Caramel }
+    items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+
+review:
+  - The post credits the photo to pigpartsandbeer.com; the text may come from the same site. It is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post says "riped banana" and "Pour gently the mixture"; the typo was fixed and the wording was kept.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Caramel, en: Caramel }
+    steps:
+      - tl: >-
+          Sa maliit na mangkok, paghaluing mabuti ang asukal at tubig at ibuhos nang pantay sa mga
+          llanera.
+        en: >-
+          In a small bowl, mix the sugar and water thoroughly and pour equally into the molds.
+      - tl: >-
+          Initin ang mga llanera na may asukal at tubig sa mahinang apoy hanggang ma-caramelize ang
+          asukal. Itabi at palamigin.
+        en: >-
+          Heat the molds with the sugar and water mixture on low fire until the sugar is
+          caramelized. Set aside and let cool.
+      - tl: Ang caramelized na halo ay dapat tumigas kapag lubusang lumamig.
+        en: The caramelized mixture should solidify once totally cooled.
+  - title: { tl: Flan, en: Flan }
+    steps:
+      - tl: >-
+          Sa mangkok, paghaluing mabuti ang evaporated milk, condensed milk, pula ng itlog,
+          vanilla, minasang saging, kaunting cinnamon at kurot ng asin, gamit ang kamay o blender.
+        en: >-
+          In a bowl, mix well the evaporated milk, condensed milk, egg yolks, vanilla, mashed
+          banana, a dash of cinnamon and a pinch of salt, by hand or by blender.
+      - tl: Dahan-dahang ibuhos ang halo sa ibabaw ng caramel sa mga llanera, mga 1 1/4 pulgada ang kapal.
+        en: Gently pour the mixture on top of the caramel in the molds, to about 1 1/4 inches thick.
+      - tl: >-
+          Takpan ng aluminum foil ang bawat llanera. Pasingawan nang mga 30 minuto O i-bake nang mga
+          45 minuto sa 350 degrees F.
+        en: >-
+          Cover each mold with aluminum foil. Steam for about 30 minutes OR bake for about 45
+          minutes at 350 degrees F.
+      - tl: >-
+          Para malaman kung luto na ang leche flan, ipasok ang kutsilyo sa halo; kung malinis ang
+          lumabas, luto na ang flan.
+        en: >-
+          To tell whether the leche flan is cooked, insert a knife in the mixture; if it comes out
+          clean, the flan is cooked.
+      - tl: Palamigin at itago sa ref.
+        en: Let cool and keep refrigerated.
+  - title: { tl: Paghahain, en: To serve }
+    steps:
+      - tl: >-
+          Ikutan ng manipis na kutsilyo ang gilid ng llanera para lumuwag ang leche flan. Ipatong
+          ang platter sa ibabaw ng llanera at baligtarin.
+        en: >-
+          Run a thin knife around the edges of the mold to loosen the leche flan. Place a platter
+          on top of the mold and turn upside down.
