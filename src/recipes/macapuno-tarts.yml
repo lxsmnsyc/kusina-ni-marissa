@@ -1,0 +1,71 @@
+title:
+  tl: Macapuno Tarts
+  en: Macapuno Tarts
+summary:
+  tl: Maliliit na tart na may palamang macapuno, mantikilya at pula ng itlog, inihurno sa muffin pan.
+  en: Small tarts with a macapuno, butter and egg yolk filling, baked in muffin pans.
+category: panghimagas
+tags: [macapuno, tart, baked, pastry]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Crust, en: Crust }
+    items:
+      - amount: 6
+        unit: { tl: tasa, en: cup }
+        item: all-purpose flour
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: puting asukal, en: white sugar }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: pinong asin, en: fine salt }
+      - amount: 1 1/2
+        item: { tl: shortening o margarine, en: shortening or margarine }
+        note: { tl: malamig, en: chilled }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: malamig na tubig, en: cold water }
+  - title: { tl: Palaman, en: Filling }
+    items:
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: matamis na macapuno, en: sweetened macapuno }
+        note: { tl: o macapuno preserves, en: or macapuno preserves }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantikilya o margarine, en: butter or margarine }
+      - amount: 6
+        item: { tl: pula ng itlog, en: egg yolks }
+
+review:
+  - The text reads like a recipe website and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The shortening has no unit ("1 1/2 shortening"; probably cups); no unit was added.
+  - 6 cups of flour with 1/4 cup sugar and 1 1/2 shortening looks like a large batch; check the amounts.
+  - "Typo fixed: \"sygar\" to \"sugar\"."
+  - The muffin pans and grease are used in the steps but not listed; they were left out of the ingredients.
+  - Restructured into step groups (Crust, Filling).
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Crust, en: Crust }
+    steps:
+      - tl: Paghaluin ang harina, asin at asukal.
+        en: Mix together the flour, salt and sugar.
+      - tl: Ihalo ang shortening gamit ang pastry blender o 2 kutsilyo.
+        en: Cut in the shortening, using a pastry blender or 2 knives.
+      - tl: Kapag naging kasing-liit ng cornmeal, idagdag nang paunti-unti ang tubig habang marahang hinahalo gamit ang kamay.
+        en: When it turns into cornmeal size, add the water gradually while mixing lightly with your hand.
+      - tl: Pagkatapos, i-roll out sa board at gumamit ng bilog na cutter para putulin ayon sa laki ng muffin pan.
+        en: Then roll out on a board and, using a round cutter, cut to fit the muffin pans.
+      - tl: Pahiran ng mantika ang muffin pans bago ilagay ang masa.
+        en: Grease the muffin pans before fitting in the dough.
+  - title: { tl: Palaman at pagluluto, en: Filling and baking }
+    steps:
+      - tl: Tunawin ang mantikilya sa mahinang apoy.
+        en: Melt the butter over a low fire.
+      - tl: Ihalo ang macapuno at binating pula ng itlog. Haluing mabuti.
+        en: Fold in the macapuno and beaten egg yolks. Blend well.
+      - tl: Ilagay sa mga muffin pan na may hinulmang masa at i-bake sa preheated na oven sa 350F nang 15 minuto.
+        en: Fill the muffin pans with the molded dough and bake in a preheated oven at 350F for 15 minutes.
