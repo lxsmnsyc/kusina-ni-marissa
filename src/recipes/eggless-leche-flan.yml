@@ -1,0 +1,62 @@
+title: Eggless Leche Flan
+summary:
+  tl: Leche flan na walang itlog, gawa sa gatas at gulaman.
+  en: A leche flan made without eggs, set with gulaman.
+category: panghimagas
+tags: [leche flan, eggless, gulaman, milk]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: malaking lata, en: big can }
+        item: condensed milk
+        note: 300 ml
+      - amount: 1
+        unit: { tl: malaking lata, en: big can }
+        item: evaporated milk
+        note: 370 ml
+      - amount: 1
+        unit: { tl: stick, en: stick }
+        item: gulaman
+        note: { tl: dilaw ang kulay, en: yellow }
+      - amount: 4
+        unit: { tl: kutsara, en: tbsp }
+        item: vanilla
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+  - title: Syrup
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: brown o light brown sugar, en: brown or light brown sugar }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+
+review:
+  - The text reads like a Filipino recipe site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - "'4 Tbsp vanilla' is a lot for this amount of milk. It was kept as written; please check."
+  - The Note's seaweed jelly alternative adds 1 cup of water; it is not in the ingredients list.
+  - "'1 1/2 water' in step 3 was read as 1 1/2 cups, as in the ingredients."
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: Syrup
+    steps:
+      - tl: Sa kaserola, pakuluan ang asukal at tubig hanggang lumapot. Ibuhos ang syrup sa llanera o baking pan. Itabi.
+        en: In a saucepan, boil the sugar and water until the mixture becomes thick. Pour the syrup into a leche flan mold (llanera) or baking pan. Set aside.
+  - title: Flan
+    steps:
+      - tl: Ibuhos ang condensed milk at evaporated milk sa kaldero (mas mainam na cast iron para hindi masunog). Idagdag ang vanilla. Pakuluan.
+        en: Pour the condensed milk and evaporated milk into a pot (preferably cast iron to avoid scorching). Add the vanilla. Boil.
+      - tl: Sa hiwalay na kaserola, pakuluan ang isang stick gulaman sa 1 1/2 tasang tubig. Salain at ibuhos sa kumukulong halo ng gatas at vanilla. Patuloy na haluin nang ilang minuto. Alisin sa apoy.
+        en: In a separate pan, boil one stick of gulaman in 1 1/2 cups of water. Strain and pour into the boiling milk-vanilla mixture. Stir constantly for a few minutes. Remove from heat.
+      - tl: Ibuhos ang halo sa pan na may syrup. Hayaang mag-set. Kapag malamig na, baligtarin ang pan at ihain.
+        en: Pour the mixture over the syrup-lined pan. Allow to set. When cooled, invert the pan and serve.
+
+notes:
+  - tl: Kung walang stick gulaman, gumamit ng 2 kutsarang seaweed jelly powder (Mr. Gulaman) o agar-agar, dilaw o puti. Sa hiwalay na bowl, unti-unting wisikan ang seaweed jelly powder o agar-agar sa 1 tasang tubig. Haluin palagi hanggang tuluyang matunaw. Ibuhos sa kumukulong halo ng gatas at vanilla. Ituloy ang natitirang paraan.
+    en: If stick gulaman is not available, use 2 tbsp seaweed jelly powder (Mr. Gulaman) or agar-agar, yellow or white. In a separate bowl, gradually sprinkle the seaweed jelly powder or agar-agar into 1 cup of water. Stir constantly until the jelly powder is completely dissolved. Pour into the boiling milk-vanilla mixture. Proceed with the rest of the procedure.
