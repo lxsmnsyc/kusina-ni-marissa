@@ -1,0 +1,53 @@
+title: Sayongsong
+summary:
+  tl: Kakaning bigas mula Surigao City na may mani at gata, hinulma na korteng cone at pinasingawan.
+  en: A rice delicacy from Surigao City with peanuts and coconut milk, molded into cones and steamed.
+category: panghimagas
+tags: [sayongsong, kakanin, rice, peanuts, coconut, steamed]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: ordinaryong bigas, en: ordinary rice }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: malagkit, en: malagkit rice }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: inihaw na mani, en: roasted peanuts }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: brown sugar, en: brown sugar }
+        note: { tl: o higit pa ayon sa panlasa, en: or more according to taste }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - amount: 1
+        item: { tl: kalamansi, en: kalamansi }
+        note: { tl: "katas, optional", en: "juice, optional" }
+      - item: { tl: dahon ng saging, en: banana leaves }
+
+review:
+  - The post credits the photo to interaksyon.com; the text may come from the same site. It is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The intro "Here's a sample recipe >>>" was left out; the Surigao City line went into the summary.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Hugasan at ibabad ang bigas nang 15 hanggang 20 minuto.
+        en: Wash and soak the rice for 15 to 20 minutes.
+      - tl: Gilingin kasama ng mani. Itabi.
+        en: Grind together with the peanuts. Set aside.
+      - tl: Paghaluin ang asukal at gata at pakuluan nang 10 minuto.
+        en: Mix the sugar and coconut milk and boil for 10 minutes.
+      - tl: Salain at ihalo sa lahat ng iba pang sangkap.
+        en: Filter and mix with all the other ingredients.
+      - tl: Lutuin sa kawali habang patuloy na hinahalo hanggang tumigas ang halo. Ilagay ang katas ng kalamansi.
+        en: Cook in a pan with constant stirring until the mixture becomes firm. Add the kalamansi juice.
+      - tl: Palamigin, hubugin na cone at balutin sa dahon ng saging.
+        en: Cool, mold into cones and wrap in banana leaves.
+      - tl: Pasingawan nang 15 hanggang 20 minuto.
+        en: Steam for 15 to 20 minutes.
