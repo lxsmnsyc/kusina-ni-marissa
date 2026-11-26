@@ -1,0 +1,83 @@
+title:
+  tl: Homemade Pizza
+  en: Homemade Pizza
+summary:
+  tl: Pizza na gawang-bahay, mula sa sariling dough, tomato sauce, keso at paboritong toppings.
+  en: Pizza made at home with your own dough, tomato sauce, cheese and favorite toppings.
+category: merienda
+tags: [pizza, dough, bread, cheese, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: Dough
+    items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: maligamgam na tubig, en: warm water }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: olive oil
+      - amount: 1
+        unit: { tl: pakete, en: pack }
+        item: yeast
+        note: { tl: o 2 kutsara, en: or 2 tbsp }
+      - amount: 3 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: harina, en: flour }
+  - title: Toppings
+    items:
+      - amount: 1
+        unit: { tl: katamtamang lata, en: medium can }
+        item: tomato sauce
+      - item: { tl: ginadgad na keso, en: shredded cheese }
+      - item: { tl: iba pang toppings, en: other toppings }
+        note: { tl: "pepperoni, olives, sibuyas, ham, atbp.", en: "pepperoni, olives, onion, ham, etc." }
+
+review:
+  - The text reads like a how-to site ("HOW TO MAKE YOUR OWN HOMEMADE PIZZA", Fahrenheit oven temperature) and is not in Marissa's usual style, so it may be copied. The post credits only the photo (en.paperblog.com). A web search (2026-11-26) did not find the text. Check before publishing publicly.
+  - 2 tbsp of yeast for 3 1/2 cups of flour is a lot; a standard pack is about 2 1/4 tsp.
+  - The ingredient list says 2 cups of water and the step says warm water; warm was used in the list.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: Dough
+    steps:
+      - tl: >-
+          Sa isang mangkok, ilagay ang 1 pakete ng yeast (2 kutsara). Idagdag ang 2 tasang
+          maligamgam na tubig, 1 kutsaritang asin, 1 kutsaritang olive oil at 3 1/2 tasang harina,
+          at haluing mabuti.
+        en: >-
+          To make the dough, put 1 pack of yeast (2 tbsp) in a bowl. Add 2 cups of warm water, 1 tsp
+          of salt, 1 tsp of olive oil and 3 1/2 cups of flour, and mix well.
+      - tl: Pagkahalo, takpan ng plastic wrap ang mangkok at hintayin nang hindi bababa sa 1 oras para umalsa.
+        en: When done stirring, cover the bowl with plastic wrap and wait at least 1 hour for it to ferment.
+      - tl: >-
+          Kapag lumaki na ang dough, ilabas at patagin gamit ang rolling pin. Huwag matakot gamitin
+          ang kamay.
+        en: >-
+          When the dough has increased in size, take it out and flatten it with a rolling pin. Don't
+          be afraid to use your hands.
+  - title: { tl: Pizza, en: Pizza }
+    steps:
+      - tl: Painitin ang oven nang 5-10 minuto sa mga 400°F (210°C).
+        en: Preheat the oven for 5-10 minutes to about 400°F (210°C).
+      - tl: >-
+          Hubugin ang dough nang pabilog o anumang hugis na gusto. Ipahid nang pantay ang tomato
+          sauce sa buong dough, sa dami na gusto mo.
+        en: >-
+          Form the flattened dough into a circle or whatever shape you want. Spread the tomato sauce
+          evenly all over the dough, using any amount you think is good.
+      - tl: Budburan ng keso ang buong pizza hanggang sapat na.
+        en: Sprinkle grated cheese all over the pizza until there is a good amount on it.
+      - tl: Ilagay ang anumang toppings na gusto.
+        en: Add any toppings you like.
+      - tl: Ilagay ang pizza sa pan at maingat na ipasok sa oven.
+        en: Place the pizza on a pan and carefully put it in the oven.
+      - tl: I-bake nang 15-25 minuto.
+        en: Bake for 15-25 minutes.
+      - tl: Ihain habang mainit.
+        en: Serve hot and enjoy.
