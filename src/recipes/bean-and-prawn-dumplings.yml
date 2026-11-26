@@ -1,0 +1,109 @@
+title: Bean and Prawn Dumplings
+summary:
+  tl: Pinasingaw na tinapay-dumpling na may palamang hipon, haricot beans at bawang.
+  en: Steamed yeast dumplings filled with prawns, haricot beans and garlic.
+category: merienda
+tags: [prawn, dumpling, steamed, beans]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 200
+        unit: g
+        item: { tl: wheat flour, en: wheat flour }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: yeast, en: yeast }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asukal, en: sugar }
+      - amount: 150
+        unit: ml
+        item: { tl: tubig, en: water }
+      - amount: 6
+        item: { tl: hipon, en: prawns }
+      - amount: 40
+        unit: g
+        item: { tl: lutong haricot beans, en: cooked haricot beans }
+      - amount: 3
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: Maggi Sauce
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: oil }
+      - item: { tl: grease proof paper, en: grease proof paper }
+
+review:
+  - >-
+    The text reads like a British or Asian cooking site (it says "gms" and "grease proof paper")
+    and is not in Marissa's usual style, so it may be copied. It came right after many posts in the
+    same album credited to "Eva's Filipino & International Cooking". A web search (2026-11-26) did
+    not find it. Check before publishing publicly.
+  - >-
+    The method numbered step 3 twice; the steps were renumbered by being listed in order.
+  - >-
+    The "Serve With" chilli and Maggi dipping sauce was moved to notes. Chopped chillies are used
+    there but not listed in the ingredients.
+  - >-
+    Typos fixed: "Tableaspoons" to "tablespoons", "3cms" to "3 cm". "3 tablespoons of yeast" looks
+    like a lot for 200 g of flour; check with the source.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Linisin ang mga hipon, hiwain sa likod at tanggalin ang itim na bituka.
+        en: Clean the prawns, cut down the back and remove the black line gut.
+      - tl: Hiwain ang hipon, bawang at beans sa maliliit na piraso.
+        en: Cut the prawns, garlic and beans into small pieces.
+      - tl: >-
+          Iprito ang hipon, bawang at beans na palaman sa mantika at Maggi sauce nang 30 segundo.
+        en: Fry the prawns/garlic/bean filling with oil and Maggi sauce for 30 seconds.
+      - tl: Salain ang harina para magkahangin.
+        en: Sift the flour to add air to it.
+      - tl: >-
+          Sa isang tasa, ihalo ang yeast sa asukal at tubig. Magsisimula itong bumula pagkalipas ng
+          isang minuto o higit pa. Ito ay para gisingin ang yeast.
+        en: >-
+          In a cup, mix the yeast with the sugar and water. It will begin to froth after a minute or
+          so. This step is to get the yeast started.
+      - tl: Ihalo sa harina at masahin ang dough nang ilang minuto.
+        en: Mix into the flour and knead the dough for a few minutes.
+      - tl: Ilagay ang dough sa mangkok, takpan ng basang tela at hayaang umalsa nang 30 minuto.
+        en: Place the dough in a bowl, cover with a damp cloth and let it rise for 30 minutes.
+      - tl: Gupitin ang grease proof paper sa 3 cm na parisukat.
+        en: Cut the grease proof paper into 3 cm square pieces.
+      - tl: >-
+          Hatiin ang dough sa magkakapantay na piraso na mga 20 g bawat isa. Ang bawat dumpling ay
+          4-5 cm ang lapad, kaya huwag masyadong palakihin.
+        en: >-
+          Cut the dough into equal sized pieces, approximately 20 g each. Each of these dumplings
+          is 4-5 cm across, so do not make them too big.
+      - tl: Pabilugin ang bawat piraso ng dough sa pagitan ng mga kamay.
+        en: Roll each piece of dough in your hands to make it round.
+      - tl: Pisain ang dough sa pagitan ng mga daliri.
+        en: Flatten the piece of dough by pressing it between your fingers.
+      - tl: >-
+          Maglagay ng isang kutsarang palaman sa gitna at itiklop ang mga gilid para mabalot ang
+          palaman sa maayos na hugis 'bun'.
+        en: >-
+          Add a spoonful of filling to the centre and fold up the edges of the dough to enclose the
+          filling into a neat 'bun' shape.
+      - tl: Ilagay ang bawat balot na may tupi sa ilalim sa isang parisukat na grease proof paper.
+        en: Place each parcel seam-side down onto a square of grease proof paper.
+      - tl: >-
+          Kapag nagawa na ang lahat, hayaan ito nang 10-20 minuto hanggang umalsa ulit.
+        en: Once you have made all the parcels, leave them for 10-20 minutes until they have risen again.
+      - tl: I-steam ang mga balot nang 5 minuto hanggang maluto.
+        en: Steam the parcels for 5 minutes to cook them.
+
+notes:
+  - tl: >-
+      Kung gusto ng dagdag anghang, gumawa ng sawsawan na tinadtad na sili at Maggi sauce at
+      isawsaw ang dumplings dito.
+    en: >-
+      If you want extra spice, you can make a sauce of chopped chillies and Maggi sauce and dip
+      your dumplings into the sauce.
