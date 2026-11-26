@@ -1,0 +1,60 @@
+title: Biko
+subtitle: Sinukmani
+summary:
+  tl: Malagkit na kanin na niluto sa gata at brown sugar, nilagyan ng tinustang niyog sa ibabaw.
+  en: Sticky rice cooked with coconut milk and brown sugar, topped with toasted coconut.
+category: panghimagas
+tags: [biko, sinukmani, glutinous rice, coconut, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: kilo, en: kg }
+        item: { tl: malagkit, en: glutinous rice }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: light brown sugar
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - item: anise
+        note: { tl: optional, en: optional }
+      - item: { tl: asin, en: salt }
+        note: { tl: kurot, en: a pinch }
+      - item: { tl: kanela, en: cinnamon }
+        note: { tl: "kaunti, optional", en: "a dash, optional" }
+      - item: { tl: ginayat na niyog, en: grated coconut meat }
+        note: { tl: optional, en: optional }
+
+review:
+  - The post credits the photo to jayrama.wordpress.com; the text may come from the same site. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The anise is listed but not used in the steps.
+  - The grated coconut topping is listed as optional, but the last step says to top with it.
+  - The post's "How to toast the grated coconut" note was moved to notes.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Hugasan ang malagkit at patuluin. Ibabad ang bigas sa tubig nang isang oras at patuluin muli.
+        en: Wash the glutinous rice and drain. Soak the rice in water for an hour and drain again.
+      - tl: Lagyan ng tubig at lutuin sa rice cooker o sa katamtamang hinang apoy.
+        en: Add water and cook the rice in a rice cooker or over medium-low heat.
+      - tl: Samantala, pakuluan ang gata at asukal, tiyaking ganap na natunaw ang asukal. Lagyan ng kurot na asin at kaunting kanela.
+        en: In the meantime, bring the coconut milk and sugar to a boil, making sure the sugar is completely dissolved. Add a pinch of salt and a dash of cinnamon.
+      - tl: Pagkakulo ng halo, lutuin pa nang 30 minuto, haluin paminsan-minsan hanggang lumapot at maging malapot na sirup. Pagkatapos ay haluin nang mas madalas.
+        en: After the mixture has come to a boil, cook for 30 minutes more, stirring occasionally until it thickens and becomes syrupy, then stir more often.
+      - tl: Ilagay ang lutong bigas sa halo at lutuin pa nang 10 minuto sa katamtamang hinang apoy. Haluing mabuti.
+        en: Add the cooked rice to the mixture and cook for another 10 minutes over medium-low heat. Mix thoroughly.
+      - tl: Ilipat sa serving platter o sa bilog na dahon ng saging, hubugin at pakapalin. Lagyan ng tinustang ginayat na niyog sa ibabaw.
+        en: Transfer to a serving platter or to a rounded banana leaf, shape and flatten. Top with toasted grated coconut.
+      - tl: Ihain.
+        en: Serve.
+
+notes:
+  - tl: "Paano magtusta ng ginayat na niyog: Magpainit ng kawali at ilagay ang ginayat na niyog. Haluin hanggang mag-light brown. Ipagpatuloy ang paghalo sa mahinang apoy nang mga 10 minuto pa. Ilipat sa maliit na bowl."
+    en: "How to toast the grated coconut: Heat a pan and put in the grated coconut. Stir until the coconut turns light brown. Continue stirring on low heat for about 10 minutes more. Transfer to a small bowl."
