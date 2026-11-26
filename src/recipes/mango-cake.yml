@@ -1,0 +1,97 @@
+title: Mango Cake
+summary:
+  tl: Sponge cake na may icing ng butter at cream at hiniwang hinog na mangga.
+  en: A sponge cake layered and covered with butter cream icing and fresh ripe mango slices.
+category: panghimagas
+tags: [cake, mango, sponge, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Cake, en: Cake }
+    items:
+      - amount: 10
+        item: { tl: puti ng itlog, en: egg whites }
+      - amount: 1 2/3
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+        note:
+          tl: Walang nakasulat na sangkap sa post; ito ang tubig na ginagamit sa mga hakbang.
+          en: No item was written in the post; this is the water used in the steps.
+      - amount: 10
+        item: { tl: pula ng itlog, en: egg yolks }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: cake flour
+        note: { tl: sinala, en: sifted }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+  - title: { tl: Icing, en: Icing }
+    items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: powdered sugar, en: powdered sugar }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: evaporated milk
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantikilya, en: butter }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: whipped cream o Nestlé cream, en: whipped cream or Nestlé cream }
+        note: { tl: malamig, en: chilled }
+      - amount: 4
+        item: { tl: hinog pero matigas na mangga, en: ripe firm mangoes }
+        note:
+          tl: "binalatan at hiniwa sa 1 x 2 1/2 pulgada"
+          en: "peeled and sliced into 1 x 2 1/2 inches"
+
+review:
+  - The text reads like a short Filipino baking recipe card and may be copied from a cookbook or blog. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post lists "1 2/3 cup" with no item. It was assumed to be the water used in the steps ("beat egg yolks with water and vanilla"). Check the amount.
+  - The sugar (1 cup) is used twice in the cake steps (egg whites, then egg yolks) but listed once. It was left as one entry; the split is not given.
+  - Butter is listed as 1 1/2 cups, which may be too much for the icing. It was kept as written.
+  - The typo "denpending" was corrected to "depending". The pan size 13" x 9" was kept as written.
+  - The steps were grouped under short titles (Cake, Icing).
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Cake, en: Cake }
+    steps:
+      - tl: Batihin ang puti ng itlog hanggang mabula.
+        en: Beat the egg whites until foamy.
+      - tl: Unti-unting idagdag ang asukal, ipagpatuloy ang pagbati hanggang sobrang tigas pero hindi tuyo. Itabi.
+        en: Gradually add the sugar, continue beating until very stiff but not dry. Set aside.
+      - tl: Batihin ang pula ng itlog kasama ang tubig at vanilla hanggang maging creamy.
+        en: Beat the egg yolks with the water and vanilla until creamy.
+      - tl: Unti-unting idagdag ang asukal, batihing mabuti hanggang lumapot at maging kulay lemon.
+        en: Gradually add the sugar, beating well until thick and lemon colored.
+      - tl: I-fold ang pula ng itlog at harina nang salitan sa puti ng itlog.
+        en: Fold the egg yolks alternately with the flour into the egg whites.
+      - tl: Ibuhos sa 13" x 9" na parihabang pan na may paper liner, o ayon sa hugis na gusto.
+        en: Pour into a paper-lined 13" x 9" rectangular pan, or depending on the shape you want.
+      - tl: I-bake sa 350 °F nang 20-25 minuto. Palamigin. Ihanda ang icing.
+        en: Bake at 350 °F for 20-25 minutes. Cool. Prepare the icing.
+  - title: { tl: Icing, en: Icing }
+    steps:
+      - tl: Tunawin ang asukal sa evaporated milk. Itabi.
+        en: Dissolve the sugar in the evaporated milk. Set aside.
+      - tl: I-cream ang mantikilya hanggang magaan at malambot.
+        en: Cream the butter until light and fluffy.
+      - tl: Batihin ang milk mixture hanggang makinis.
+        en: Beat the milk mixture until smooth.
+      - tl: Ihalo ang whipped cream o malamig na Nestlé cream.
+        en: Blend in the whipped cream or chilled Nestlé cream.
+      - tl: Itabi, saka hatiin ang cake.
+        en: Set aside, then split the cake.
+      - tl: Pahiran ng icing ang hiniwang patong, ayusin ang hiniwang mangga, at mag-iwan ng ilang piraso para sa ibabaw.
+        en: Spread icing on the cut layer, arrange the sliced mangoes, leaving several pieces for the topping.
+      - tl: Ipatong ang kabilang hati ng cake at pahiran ng icing ang buong paligid.
+        en: Place the other half of the cake on top and put icing all around.
+      - tl: Palamutian ng hiniwang mangga.
+        en: Garnish with sliced mangoes.
