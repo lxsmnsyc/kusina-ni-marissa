@@ -1,0 +1,70 @@
+title:
+  tl: Macapuno Candy
+  en: Macapuno Candy
+summary:
+  tl: Macapuno at condensed milk na niluto, hinulma sa bilog at ginulong sa coconut flakes, may paraan din ng pag-preserve ng macapuno.
+  en: Macapuno and condensed milk cooked down, shaped into balls and rolled in coconut flakes, with a method for preserving macapuno.
+category: panghimagas
+tags: [macapuno, candy, condensed milk, coconut]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 4
+        unit: { tl: lata, en: can }
+        item: condensed milk
+        note: { tl: 300 ml bawat isa, en: 300 ml each }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: macapuno, en: macapuno }
+        note: { tl: preserved, en: preserved }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: cornstarch
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - item: { tl: pinong coconut flakes, en: fine coconut flakes }
+        note: { tl: desiccated coconut, en: desiccated coconut }
+      - item: { tl: kulay na cellophane, en: colored cellophane }
+        note: { tl: opsyonal, en: optional }
+
+review:
+  - "The post is casual Taglish with text-speak (s, mg, d, bgo, tngnan, ibg), which was expanded into full words. Some words are guesses: \"palaputin\" was kept as written and translated as \"cook until thick\" (unclear word), and \"gud\" was changed to \"good\"."
+  - The water and cornstarch are listed together but the steps do not say they are mixed; step 4 says only to add the cornstarch. It is not clear where the 1/4 cup water goes (probably to dissolve the cornstarch).
+  - The preserving syrup has no amounts ("balanse s dmi ng macapuno"); the sugar and water amounts are not given, and sugar and the preserving jar were not listed in the ingredients.
+  - The preserving method was restructured as a second step group.
+  - No photo was sent with this recipe.
+  - The English translation was written during conversion.
+
+steps:
+  - title: { tl: Candy, en: Candy }
+    steps:
+      - tl: Ilagay ang condensed milk sa macapuno preserve.
+        en: Put the condensed milk in with the preserved macapuno.
+      - tl: Isalang sa mahinang apoy.
+        en: Cook over low heat.
+      - tl: Halfway, alisin sa apoy.
+        en: Halfway through, remove from the heat.
+      - tl: Idagdag ang cornstarch.
+        en: Add the cornstarch.
+      - tl: Ihalong mabuti at isalang uli, at ituloy ang paghalo.
+        en: Mix well and put back on the heat, and keep stirring.
+      - tl: Palaputin at tingnan kung humihiwalay na sa pan.
+        en: Cook until thick and check if it is pulling away from the pan.
+      - tl: Palamigin ng 3-4 oras.
+        en: Let cool for 3-4 hours.
+      - tl: Ihugis na bilog at igulong sa flakes (kung gusto lamang) at ilagay sa ref.
+        en: Shape into balls and roll in the flakes (only if you like) and keep in the fridge.
+      - tl: "Tip para magkaroon ng good result at hindi watery: takpan ng cheesecloth bago i-form into a ball."
+        en: "Tip for a good result that is not watery: cover with cheesecloth before forming into a ball."
+  - title: { tl: Paano mag-preserve ng macapuno, en: How to preserve macapuno }
+    steps:
+      - tl: Buksan ang niyog at alisin ang oily portion.
+        en: Open the coconut and remove the oily portion.
+      - tl: Kayurin ang laman at patuluin, pakuluin sa tubig at asukal, balanse sa dami ng macapuno.
+        en: Scrape the meat and drain it, then boil in water and sugar, balanced to the amount of macapuno.
+      - tl: Lutuin hanggang maging transparent.
+        en: Cook until transparent.
+      - tl: Ilagay sa preserving jar, half-seal at pakuluin ng 25 minuto, pagkatapos i-seal o takpang mabuti.
+        en: Put in a preserving jar, half-seal and boil for 25 minutes, then seal or cover tightly.
