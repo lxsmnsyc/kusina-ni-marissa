@@ -1,0 +1,61 @@
+title: Crema de Fruta
+summary:
+  tl: Malamig na panghimagas na may cake, fruit cocktail at creamy na gulaman.
+  en: A chilled dessert of cake, fruit cocktail and creamy gelatin.
+category: panghimagas
+tags: [fruit cocktail, cake, gulaman, chilled]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: fruit cocktail
+        note: { tl: "sinala, itabi ang syrup", en: "drained, reserve the syrup" }
+      - amount: 5
+        unit: { tl: piraso, en: piece }
+        item: Chiffon Butter Cake Bar
+      - amount: 1
+        unit: { tl: tetra brick, en: tetra brick }
+        item: Alaska Crema o all purpose cream
+      - amount: 1
+        unit: { tl: tetra brick, en: tetra brick }
+        item: Alaska Condensed Milk
+      - amount: 1
+        unit: sachet
+        item: Mr. Gulaman
+        note: { tl: puti o clear ang kulay, en: white or clear }
+      - item: { tl: puting asukal, en: white sugar }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+        note: { tl: pantunaw ng gulaman, en: to dissolve the gulaman }
+
+review:
+  - The text is laid out like a Pinoy Hapagkainan recipe and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The water (1 cup) used to dissolve the gulaman is in the steps but was not listed; it was added to the ingredients.
+  - The post gives no size for the tetra bricks, the gulaman sachet or the square dish.
+  - The English translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Hiwain ang Chiffon Butter Cake Bar nang 1/2 inch ang kapal at ihilera sa isang square dish.
+        en: Slice the Chiffon Butter Cake Bar 1/2 inch thick and line it up in a square dish.
+      - tl: Ilagay ang fruit cocktail sa ibabaw ng inihilerang cake bar.
+        en: Place the fruit cocktail on top of the lined-up cake bar.
+      - tl: Sa isang kaserola, pakuluan ang fruit cocktail syrup at asukal.
+        en: In a saucepan, boil the fruit cocktail syrup and sugar.
+      - tl: Tunawin ang gulaman powder sa isang tasang tubig.
+        en: Dissolve the gulaman powder in one cup of water.
+      - tl: Ilagay ang tinunaw na gulaman powder sa pinakuluang syrup. Halu-haluin.
+        en: Add the dissolved gulaman to the boiled syrup. Stir.
+      - tl: Sunod na ilagay ang condensed milk at all purpose cream. Patuloy na haluin sa katamtamang init ng apoy.
+        en: Next, add the condensed milk and all purpose cream. Keep stirring over medium heat.
+      - tl: Kung medyo lumapot na ang cream, ibuhos ito sa square dish na may chiffon butter cake bar at fruit cocktail.
+        en: When the cream has thickened a little, pour it into the square dish with the chiffon butter cake bar and fruit cocktail.
+      - tl: Palamigin hanggang sa mag-set o mabuo.
+        en: Let cool until set.
+      - tl: I-chill muna bago i-serve.
+        en: Chill before serving.
