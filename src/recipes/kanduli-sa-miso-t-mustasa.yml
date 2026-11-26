@@ -1,0 +1,66 @@
+title:
+  tl: Kanduli sa Miso't Mustasa
+  en: Catfish with Miso and Mustard Greens
+summary:
+  tl: Kanduli na sinaing sa miso, kamatis at sampalok kasama ng dahon ng mustasa.
+  en: Catfish simmered in miso, tomato and tamarind with mustard greens.
+category: ulam
+tags: [catfish, kanduli, seafood, miso, mustasa]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        item: { tl: katamtamang laking kanduli, en: medium catfish (kanduli) }
+      - amount: 2
+        item: { tl: kamatis, en: tomatoes }
+      - amount: 2
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+      - amount: 6
+        unit: { tl: dahon, en: leaf }
+        item: { tl: mustasa, en: mustard greens }
+        note: { tl: buro o sariwa, en: pickled or fresh }
+      - amount: 1
+        item: { tl: sibuyas, en: onion }
+      - amount: 2
+        item: { tl: sampalok, en: tamarind }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: miso
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: cooking oil }
+      - item: { tl: asin, en: salt }
+      - item: { tl: tubig, en: water }
+
+review:
+  - The text reads like a Tagalog cookbook ("SANGKAP / PARAAN" layout, formal wording) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post stops after sautéing the garlic, onion, tomato and miso. The last step was completed from the ingredient list (add water and tamarind, the fish and the mustard greens, season with salt). Please check it.
+  - Water is not listed in the ingredients. It was added for the completed step, with no amount.
+  - 'The post has "PARAAN" before "asin" by mistake. Salt was treated as an ingredient.'
+  - The ingredients list 2 tbsp of oil, but the step says "kaunting mantika" (a little oil).
+  - The English translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Isda, en: Fish }
+    steps:
+      - tl: Alisin ang lansa ng kanduli sa pamamagitan ng abo at pagkatapos ay haplusan ng asin.
+        en: Remove the fishy smell of the catfish with ash, then rub it with salt.
+      - tl: Alisan ng hasang at mga palikpik.
+        en: Remove the gills and fins.
+      - tl: Hugasan at gilitin ayon sa nais na laki at asinan ng bahagya.
+        en: Wash, cut to the size you want and salt lightly.
+  - title: { tl: Pagluluto, en: Cooking }
+    steps:
+      - tl: Hiwaing maliliit ang sibuyas at kamatis at pitpitin ang bawang.
+        en: Dice the onion and tomato and crush the garlic.
+      - tl: Magsalang ng kawali at lagyan ng kaunting mantika.
+        en: Heat a pan and add a little oil.
+      - tl: Isunod ang bawang, ang sibuyas, ang kamatis at miso.
+        en: Add the garlic, onion, tomato and miso.
+      - tl: Ilagay ang tubig at sampalok at pakuluan.
+        en: Add the water and tamarind and bring to a boil.
+      - tl: Ilagay ang kanduli at mustasa. Timplahan ng asin.
+        en: Add the catfish and mustard greens. Season with salt.
