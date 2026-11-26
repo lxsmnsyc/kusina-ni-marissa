@@ -1,0 +1,90 @@
+title: Spicy Minced Chicken and Tofu
+summary:
+  tl: Maanghang na giniling na manok at silken tofu na may sitaw sa chili bean sauce.
+  en: Spicy minced chicken and silken tofu with snake beans in chili bean sauce.
+category: ulam
+tags: [chicken, tofu, sitaw, spicy]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 250
+        unit: g
+        item: { tl: silken tofu, en: silken tofu }
+      - amount: 250
+        unit: g
+        item: { tl: giniling na manok, en: minced chicken }
+      - amount: 250
+        unit: g
+        item: { tl: sitaw, en: snake beans (sitaw) }
+        note: { tl: hiniwa sa 4 cm na haba, en: cut into 4 cm lengths }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: Szechuan peppercorns
+        note: { tl: dinurog, en: ground }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: vegetable oil }
+      - amount: 1
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad nang pino, en: finely chopped }
+      - amount: 1
+        item: { tl: mahabang pulang sili, en: long red chili }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: luya, en: ginger }
+        note: { tl: pinong ginadgad, en: finely grated }
+      - amount: 3-4
+        item: { tl: dahon ng sibuyas, en: spring onions }
+        note: { tl: hiniwang pino, en: finely sliced }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: chili bean sauce
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: rice wine vinegar
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: dark soy sauce, en: dark soy sauce }
+      - amount: 125
+        unit: ml
+        item: { tl: chicken stock, en: chicken stock }
+      - amount: 1
+        unit: { tl: maliit na bungkos, en: small bunch }
+        item: { tl: coriander, en: coriander }
+
+review:
+  - The text reads like an English-language Asian cooking site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post lists "snake beans (sitaw)" and later calls them "sitaw beans"; both are the same ingredient.
+  - Corrected the post text "mince chicken", changed to minced chicken, and "Szechuan pepper corns" to Szechuan peppercorns.
+  - The ground pepper in the last step was taken to mean the ground Szechuan peppercorns.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ibuhos ang tubig sa tokwa at hiwain ito sa 3 cm na cubes habang nasa lalagyan pa.
+        en: Tip the water off the tofu and cut into 3 cm cubes while still in the container.
+      - tl: Maglatag ng makapal na paper towel sa ibabaw ng lalagyan at maglagay ng board sa likod nito. Dahan-dahang ibaliktad ang tokwa at hayaang matuyo.
+        en: Lay a thick wad of paper towel over the container and place a board behind it. Turn tofu out gently and leave to drain.
+      - tl: Painitin ang kawali sa mataas na apoy hanggang umusok, saka hinaan nang todo at ilagay ang mantika.
+        en: Heat wok on high until smoking then turn right down and add oil.
+      - tl: Ikutin ang kawali para mabalot ng mantika, saka ilagay ang bawang, luya at sili at haluin hanggang magsimulang mag-golden.
+        en: Swirl to coat pan then add garlic, ginger and chili and toss until just turning golden.
+      - tl: Palakasin ulit ang apoy, ilagay ang giniling na manok at i-stir fry nang 5 minuto.
+        en: Turn heat back up to high, add minced chicken and stir fry for 5 minutes.
+      - tl: Ilagay ang dahon ng sibuyas, chili bean sauce, asukal, suka, dark soy at stock at ipagpatuloy ang pag-stir fry nang 5 minuto pa.
+        en: Add spring onions, chili bean sauce, sugar, vinegar, dark soy and stock and continue to stir fry for another 5 minutes.
+      - tl: Ilagay ang sitaw at haluin sa sarsa, saka dahan-dahang ilagay ang mga cube ng tokwa at ibaliktad nang maingat sa sarsa.
+        en: Add sitaw beans and toss in the sauce, then gently slide in the tofu cubes and turn over in the sauce very carefully.
+      - tl: Lutuin sa katamtamang-mahinang apoy nang 5 minuto pa. Alisin sa apoy.
+        en: Cook on medium-low for another 5 minutes. Remove from heat.
+      - tl: Budburan ng dinurog na paminta at coriander at haluin.
+        en: Sprinkle ground pepper and coriander over the top and stir through.
+      - tl: Ihain kasama ng mainit na kanin.
+        en: Serve with steamed rice.
