@@ -1,0 +1,46 @@
+title: Crispy Crablets
+summary:
+  tl: Maliliit na alimasag na binalutan ng batter na may sili at piniprito hanggang golden brown.
+  en: Small crabs coated in a chili batter and fried until golden brown.
+category: ulam
+tags: [crab, alimasag, seafood, fried, crispy]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: kilo, en: kg }
+        item: { tl: maliliit na alimasag, en: small crabs (alimasag) }
+      - amount: 1
+        item: { tl: itlog, en: egg }
+        note: { tl: binati, en: beaten }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: all purpose flour, en: all purpose flour }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: paminta, en: pepper }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: siling labuyo, en: bird's eye chili }
+        note: { tl: tinadtad, en: chopped }
+      - item: { tl: mantika, en: cooking oil }
+
+review:
+  - The post does not say if the crabs are cleaned or cut first, or how much oil to use.
+  - The English translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Pagsama-samahin ang itlog, arina, asin, paminta at sili.
+        en: Mix together the egg, flour, salt, pepper and chili.
+      - tl: Ibuhos ito sa mga alimasag.
+        en: Pour it over the crabs.
+      - tl: Hayaang mabalutan nito ang alimasag.
+        en: Let it coat the crabs.
+      - tl: Iprito ang mga alimasag hanggang sa lumutong at maging golden brown.
+        en: Fry the crabs until crisp and golden brown.
