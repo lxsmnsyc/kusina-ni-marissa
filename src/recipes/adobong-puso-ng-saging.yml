@@ -1,0 +1,49 @@
+title:
+  tl: Adobong Puso ng Saging
+  en: Banana Blossom Adobo
+summary:
+  tl: Adobo na puso ng saging na pinakuluan at ginisa sa suka at toyo.
+  en: Banana blossom boiled, then simmered in vinegar and soy sauce.
+category: ulam
+tags: [banana-blossom, adobo, vegetable]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        item: { tl: katamtamang laking puso ng saging, en: medium banana blossom }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 5
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: suka, en: vinegar }
+      - amount: 3
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+      - amount: 1/2
+        unit: { tl: piraso, en: piece }
+        item: { tl: sibuyas, en: onion }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - The text reads like a Filipino recipe site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post does not say how long to boil the banana blossom.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: >-
+          Linisin ang puso ng saging at alisin ang matigas na bahagi. Hiwain sa wedges at pakuluan
+          hanggang lumambot.
+        en: >-
+          Clean the banana blossom and remove the tough part. Slice into wedges and boil until
+          tender.
+      - tl: I-drain at hiwain sa maliliit na piraso.
+        en: Drain and slice into small pieces.
+      - tl: Igisa ang bawang at sibuyas, idagdag ang puso ng saging at pakuluan nang mahina nang isang minuto.
+        en: Sauté the garlic and onion, then add the banana blossom and simmer for a minute.
+      - tl: Idagdag ang natitirang sangkap at pakuluan nang mahina hanggang maluto. Ihain nang mainit.
+        en: Add all the remaining ingredients and simmer until done. Serve hot.
