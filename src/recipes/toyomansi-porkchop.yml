@@ -1,0 +1,67 @@
+title: Toyomansi Porkchop
+summary:
+  tl: Pork chop na ibinabad sa toyo, kalamansi at bawang, saka piniprito.
+  en: Pork chops marinated in soy sauce, calamansi and garlic, then pan-fried.
+category: ulam
+tags: [pork, porkchop, calamansi, fried, marinated]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: pork loin chops, en: pork loin chops }
+        note: { tl: "o 2.2 lbs, hinugasan at nilinis, hiniwang mga 1/4 pulgada ang kapal", en: "or 2.2 lbs, washed and cleaned and sliced about 1/4 in thick" }
+      - amount: 2-3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: olive o vegetable oil, en: olive or vegetable oil }
+        note: { tl: pamprito ng porkchop, en: for cooking the porkchops }
+  - title: { tl: Marinade, en: Marinade }
+    items:
+      - item: { tl: balat ng lemon, en: lemon zest }
+        note: { tl: mula sa 1 lemon, en: from 1 lemon }
+      - amount: 2-3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: katas ng lemon o kalamansi, en: lemon or kalamansi juice }
+      - amount: 3-4
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: itim na paminta, en: black pepper }
+      - amount: 5
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: puting asukal, en: refined sugar }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+        note: { tl: "o ayon sa panlasa (optional, tingnan ang tala)", en: "or according to taste (optional, see note)" }
+
+review:
+  - The text reads like an American cooking blog recipe (with "Ingredients for ... Recipe" and "Directions for ... Recipe" headings) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The garlic has no preparation in the post (whole, crushed or minced); the amount was left as written.
+  - The post says "tought"; it was corrected to "tough".
+  - The marinade was grouped under its own heading.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Marinade, en: Marinade }
+    steps:
+      - tl: Pagsamahin ang lahat ng sangkap ng marinade sa isang bowl gamit ang wire whisk o tinidor. Ilagay ang pork chops at haluin hanggang mabalot.
+        en: Mix all ingredients for the marinade in a bowl using a wire whisk or fork. Add the pork chops and toss to coat.
+      - tl: Ibabad magdamag.
+        en: Marinate overnight.
+  - title: { tl: Pagluluto, en: Cooking }
+    steps:
+      - tl: Magpainit ng mantika sa kawali. Prituhin ang pork chops nang mga 2-3 minuto sa bawat panig, hanggang maluto pero basa pa rin.
+        en: Heat oil in a pan. Pan fry the pork chops for about 2-3 minutes on each side or until cooked but still moist.
+      - tl: Siguraduhing nasa room temperature ang karne bago iluto, kung hindi ay titigas at goma ang lalabas.
+        en: Make sure the meat is at room temperature before cooking, otherwise it will become tough and rubbery.
+
+notes:
+  - tl: Ang asin ang maaaring magpasarap o magpasama ng recipe na ito. Mas gusto ng ilan ang bahagyang timplang pagkain. Madalas akong kumain ng porkchop kasama ng kanin kaya mas gusto ko itong malasa. Kung unang beses mong gagawin ito, huwag munang maglagay ng asin. Mas madaling ayusin ang timpla sa bandang huli.
+    en: The salt can make or break this recipe. Some people prefer lightly seasoned food. I usually eat porkchops with rice so I personally prefer them well-seasoned. If it is your first time making this recipe, don't add salt yet. It is always easier to adjust your seasonings later.
