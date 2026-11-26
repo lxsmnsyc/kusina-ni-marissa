@@ -1,0 +1,66 @@
+title: Peanut Butter Cheesecake
+summary:
+  tl: No-bake na cheesecake na may graham crust at peanut butter filling.
+  en: A no-bake cheesecake with a graham crust and a peanut butter filling.
+category: panghimagas
+tags: [cheesecake, peanut-butter, graham, no-bake]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Para sa crust, en: For the crust }
+    items:
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: pack, en: pack }
+        item: graham crackers
+        note: { tl: dinurog, en: crushed }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: mantikilya, en: butter }
+        note: { tl: tinunaw, en: melted }
+  - title: { tl: Para sa filling, en: For the filling }
+    items:
+      - amount: 1
+        unit: { tl: pack, en: pack }
+        item: cream cheese
+        note: { tl: pinalambot, en: softened }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: whipped cream
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: peanut butter
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: condensed milk
+      - item: { tl: prutas o mani, en: fruits or nuts }
+        note: { tl: opsyonal, en: optional }
+
+review:
+  - The text reads like a Filipino recipe blog or social media post in English and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The sizes of the packs and the can, and the size of the glass pan, are not given.
+  - The steps were grouped under short titles (Crust, Filling).
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Crust, en: Crust }
+    steps:
+      - tl: Para sa crust, paghaluin ang dinurog na graham crackers, asukal at tinunaw na mantikilya sa isang bowl.
+        en: For the crust, mix the crushed graham crackers, sugar, and melted butter in a bowl.
+      - tl: Pagkatapos haluin, ikalat at idiin ang halo sa ilalim at isang pulgada pataas sa gilid ng glass pan at i-refrigerate.
+        en: After mixing, spread and press the mixture onto the bottom and one inch up the sides of the glass pan and refrigerate.
+  - title: { tl: Filling, en: Filling }
+    steps:
+      - tl: Para sa filling, pagsamahin ang cream cheese, whipped cream at condensed milk. Batihing mabuti hanggang makinis.
+        en: For the filling, combine the cream cheese, whipped cream, and condensed milk. Beat well until you get the smooth consistency.
+      - tl: Idagdag ang peanut butter at haluin ulit.
+        en: Add the peanut butter and mix again.
+      - tl: Kunin ang crust sa ref at ibuhos ang cheesecake mixture.
+        en: Get the crust out of the refrigerator and fill it with the cheesecake mixture.
+      - tl: Lagyan sa ibabaw ng gustong prutas o mani.
+        en: Top it off with your desired fruits or nuts.
+      - tl: I-chill nang mga 5-7 oras.
+        en: Chill for about 5-7 hours.
