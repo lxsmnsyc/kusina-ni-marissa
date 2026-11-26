@@ -1,0 +1,94 @@
+title: Dulce de Leche Cupcakes
+summary:
+  tl: Cupcakes na may dulce de leche at cream cheese frosting.
+  en: Cupcakes with dulce de leche, topped with a cream cheese frosting.
+category: panghimagas
+tags: [cupcake, dulce de leche, baked]
+yield: { tl: 17 cupcakes, en: 17 cupcakes }
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Para sa cupcakes, en: For the cupcakes }
+    items:
+      - amount: 1 3/4
+        unit: { tl: tasa, en: cup }
+        item: all purpose flour
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: baking powder
+      - amount: 1/4
+        unit: { tl: kutsarita, en: tsp }
+        item: baking soda
+      - amount: 1/4
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: unsalted butter, en: unsalted butter }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: brown sugar, en: brown sugar }
+        note: { tl: siksik, en: packed }
+      - amount: 2
+        item: { tl: itlog, en: eggs }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: Dulce de Leche
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: sour cream
+      - amount: 2
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla extract
+  - title: { tl: Para sa frosting, en: For the frosting }
+    items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: unsalted butter, en: unsalted butter }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: cream cheese
+      - amount: 4
+        unit: { tl: kutsara, en: tbsp }
+        item: dulce de leche
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: powdered sugar
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla extract
+  - title: { tl: Pang-topping, en: For topping }
+    items:
+      - item: sprinkles
+        note: { tl: opsyonal, en: optional }
+      - item: dulce de leche
+        note: { tl: "dagdag, opsyonal", en: "extra, optional" }
+
+review:
+  - The text reads like an American baking blog ("Team Dry Ingredients (TDI)", "Team Wet Ingredients (TWI)") and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The sprinkles and extra dulce de leche from the last line were added to a "For topping" ingredient group.
+  - Step 4 and step 5 ("Repeat step four") were kept as written. The batter is mixed alternating dry and wet in thirds.
+  - The oven temperature is not given.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Salain nang magkakasama ang Team Dry Ingredients (TDI) - harina, baking powder, baking soda at asin.
+        en: Sift together the Team Dry Ingredients (TDI) - flour, baking powder, baking soda and salt.
+      - tl: Paghaluin ang Team Wet Ingredients (TWI) - sour cream at vanilla extract. Idagdag dito ang 3 kutsara ng Dulce de Leche hanggang maghalo nang mabuti. Itabi.
+        en: Mix together the Team Wet Ingredients (TWI) - sour cream and vanilla extract. Add the 3 tablespoons Dulce de Leche here until well combined. Set aside.
+      - tl: I-cream ang mantikilya at asukal hanggang maging magaan at malambot. Idagdag ang mga itlog nang isa-isa.
+        en: Cream together the butter and sugar until light and fluffy. Then add the eggs one at a time.
+      - tl: Idagdag ang isang-katlo ng tuyong sangkap, saka idagdag ang kalahati ng basang sangkap.
+        en: Add one third of the dry ingredients, then add one half of the wet ingredients.
+      - tl: Ulitin ang ika-apat na hakbang hanggang maisama lahat. Halos haluin lang hanggang wala nang makitang guhit ng harina sa batter.
+        en: Repeat step four until everything is combined. Just barely mix, until you cannot see streaks of flour in the batter.
+      - tl: Lagyan ng cupcake liner ang mga cupcake pan. Gagawa ang batter ng 17 cupcakes. Punuin ang bawat 3 oz na cupcake liner ng 1/4 tasang batter.
+        en: Line cupcake pans with cupcake liners. The batter will make 17 cupcakes. Fill each 3 oz cupcake liner with 1/4 cup batter.
+      - tl: I-bake nang 20-25 minuto o hanggang maging golden brown. Palamigin ang mga cupcake hanggang room temperature.
+        en: Bake for 20-25 minutes or until golden brown. Let the cupcakes cool to room temperature.
+      - tl: Para sa frosting, paghaluin ang mantikilya, cream cheese, Dulce de Leche, vanilla extract at powdered sugar. Haluin hanggang maging makinis. I-pipe ang frosting sa mga cupcake. Sapat ang frosting para sa 17 cupcakes.
+        en: To make the frosting, mix together the butter, cream cheese, Dulce de Leche, vanilla extract and powdered sugar. Mix until smooth. Pipe the frosting onto the cupcakes. The frosting recipe is enough for 17 cupcakes.
+      - tl: Opsyonal (pero kailangan para sa akin), magdagdag ng sprinkles at dagdag na Dulce de Leche.
+        en: Optional (but a must for me), add sprinkles and more Dulce de Leche.
