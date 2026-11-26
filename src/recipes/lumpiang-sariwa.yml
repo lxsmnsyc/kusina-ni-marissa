@@ -1,0 +1,251 @@
+title: Lumpiang Sariwa
+summary:
+  tl: Sariwang lumpia na may gisadong palaman ng gulay at karne, nakabalot sa lettuce at wrapper, may matamis na sarsa at mani.
+  en: Fresh spring rolls with a sautéed vegetable and meat filling wrapped in lettuce and a wrapper, with a sweet sauce and peanuts.
+category: ulam
+tags: [lumpia, vegetable, pork, shrimp, fresh]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: "Bersyon 1: Palaman", en: "Version 1: Filling" }
+    items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: giniling na baboy, en: ground pork }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: hipon, en: shrimp }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: lutong ham, en: cooked ham }
+        note: { tl: hiniwa, en: chopped }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: carrots
+        note: { tl: ginayat, en: shredded }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: repolyo, en: cabbage }
+        note: { tl: ginayat, en: shredded }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: sayote
+        note: { tl: ginayat, en: shredded }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: baguio beans, en: baguio beans }
+        note: { tl: ginayat, en: shredded }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: sibuyas, en: onion }
+        note: { tl: tinadtad nang pino, en: minced }
+      - amount: 4
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad nang pino, en: minced }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: dinurog na mani, en: ground peanuts }
+      - item: { tl: dahon ng lettuce, en: lettuce leaves }
+      - item: { tl: lumpia wrapper, en: lumpia wrappers }
+      - item: { tl: asin, en: salt }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: toyo, en: soy sauce }
+      - item: { tl: asukal, en: sugar }
+  - title: { tl: "Bersyon 1: Sarsa", en: "Version 1: Sauce" }
+    items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: asukal, en: sugar }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: cornstarch
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: sabaw ng manok, en: chicken broth }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 2
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad nang pino, en: minced }
+  - title: { tl: "Bersyon 2: Palaman", en: "Version 2: Filling" }
+    items:
+      - amount: 1/2
+        unit: lb
+        item: { tl: baboy, en: pork }
+        note: { tl: manipis na hiwa, en: thin strips }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: hipon, en: shrimp }
+        note: { tl: binalatan at nilinis, en: shelled and deveined }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: kamote, en: sweet potato }
+        note: { tl: hiniwang pakuwadrado, en: cubed }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: togue, en: bean sprouts }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: singkamas, en: jicama }
+        note: { tl: manipis na hiwa, en: thin strips }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: baguio beans, en: string beans (baguio beans) }
+        note: { tl: hiniwang pahilis, en: sliced diagonally }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: carrots
+        note: { tl: hiniwang julienne, en: julienned }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: cilantro
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: extra firm tofu, en: extra firm tofu }
+        note: { tl: hiniwang manipis na strips, en: sliced into thin strips }
+      - amount: 4
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: dinikdik, en: crushed }
+      - amount: 1
+        item: { tl: katamtamang laking sibuyas, en: medium onion }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: patis, en: fish sauce }
+      - item: { tl: asin, en: salt }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: mantika, en: cooking oil }
+      - item: { tl: dahon ng lettuce, en: lettuce leaves }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: dinurog na mani, en: ground or crushed peanuts }
+        note: { tl: pang-garnish, en: for garnishing }
+  - title: { tl: "Bersyon 2: Wrapper", en: "Version 2: Wrapper" }
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: all-purpose flour, en: all-purpose flour }
+      - amount: 2
+        item: { tl: hilaw na itlog, en: raw eggs }
+        note: { tl: binati, en: beaten }
+      - amount: 1 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: sariwang gatas, en: fresh milk }
+      - amount: 1/3
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: vegetable oil }
+  - title: { tl: "Bersyon 2: Sarsa", en: "Version 2: Sauce" }
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: brown sugar, en: brown sugar }
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: toyo, en: soy sauce }
+      - amount: 1
+        unit: { tl: piraso, en: piece }
+        item: { tl: pork cube, en: pork cube }
+      - item: { tl: asin, en: salt }
+        note: { tl: kaunti, en: a dash }
+      - amount: 1
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad nang pino, en: minced }
+      - amount: 4
+        unit: { tl: kutsara, en: tbsp }
+        item: cornstarch
+        note: { tl: tinunaw sa 1/2 tubig, en: diluted in 1/2 water }
+
+review:
+  - The text reads like two different cooking-site recipes (one Panlasang Pinoy style, one American-Filipino blog style) pasted one after another and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post holds two separate versions of Lumpiang Sariwa. They were kept as ingredient and step groups titled Version 1 and Version 2.
+  - Version 1 uses soy sauce and sugar in the filling but does not list them; they were added to the ingredients without amounts.
+  - Version 1 does not say how to wrap the filling. Version 2 has a wrapping method.
+  - Version 2 says "4 gloves garlic", corrected to cloves (guess).
+  - Version 2 sauce says to dilute the cornstarch "in 1/2 water" with no unit; kept as written (probably 1/2 cup).
+  - Version 2 step "Pour- in" corrected to "Pour in".
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: "Bersyon 1: Palaman", en: "Version 1: Filling" }
+    steps:
+      - tl: Igisa ang bawang at sibuyas.
+        en: Sauté the garlic and onion.
+      - tl: Ilagay ang giniling na baboy, ham at hipon. Pakuluin nang dahan-dahan hanggang magbago ang kulay.
+        en: Add the ground pork, ham and shrimp. Simmer until the color changes.
+      - tl: Timplahan ng toyo at asukal.
+        en: Season with soy sauce and sugar.
+      - tl: Ilagay ang mga gulay at ipagpatuloy ang pagluluto hanggang maluto.
+        en: Add the vegetables and keep cooking until done.
+      - tl: Timplahan ng asin ayon sa panlasa. Itabi ang palaman.
+        en: Balance the seasoning with salt to taste. Set the mixture aside.
+  - title: { tl: "Bersyon 1: Sarsa", en: "Version 1: Sauce" }
+    steps:
+      - tl: Pagsamahin sa isang kaserola ang lahat ng sangkap ng sarsa maliban sa bawang.
+        en: Mix all the sauce ingredients except the garlic in a saucepan.
+      - tl: Pakuluin sa napakahinang apoy, haluin paminsan-minsan, hanggang lumapot ang sarsa. Ilagay ang bawang.
+        en: Boil over very low heat, stirring occasionally, until the sauce thickens. Add the garlic.
+  - title: { tl: "Bersyon 2: Palaman", en: "Version 2: Filling" }
+    steps:
+      - tl: Igisa ang bawang at sibuyas.
+        en: Sauté the garlic and onion.
+      - tl: Ilagay ang hiniwang baboy. Lutuin hanggang maging light brown ang kulay.
+        en: Add the pork strips. Cook until the color turns light brown.
+      - tl: Ilagay ang patis, kamote at singkamas. Lutuin hanggang lumambot.
+        en: Add the fish sauce, sweet potatoes and jicama. Cook until tender.
+      - tl: Ilagay ang tofu, saka ang green beans at carrots. Lutuin nang 3-5 minuto.
+        en: Add the tofu, then the green beans and carrots. Cook for 3-5 minutes.
+      - tl: Ilagay ang togue at cilantro. Lagyan ng asin ayon sa panlasa. Lutuin nang 3 minuto.
+        en: Add the bean sprouts and cilantro. Add salt to taste. Cook for 3 minutes.
+      - tl: Alisin sa apoy. Palamigin bago balutin.
+        en: Remove from heat. Cool down before wrapping.
+  - title: { tl: "Bersyon 2: Wrapper", en: "Version 2: Wrapper" }
+    steps:
+      - tl: Pagsamahin ang binating itlog at gatas.
+        en: Combine the beaten eggs and milk.
+      - tl: Ilagay ang asin, mantika at all-purpose flour. Haluing mabuti.
+        en: Add the salt, vegetable oil and all-purpose flour. Mix thoroughly.
+      - tl: Maghanda ng non-stick na kawali na bahagyang pinahiran ng mantika o butter.
+        en: Prepare a non-stick pan lightly greased with oil or butter.
+      - tl: Ibuhos ang mga 1/3 tasa ng pinaghalong wrapper sa kawali. Ikalat nang pantay sa pamamagitan ng pag-ikot ng kawali.
+        en: Pour in about 1/3 cup of the wrapper mixture. Spread it evenly by tilting the pan.
+      - tl: Lutuin sa mababa hanggang katamtamang apoy nang 2 minuto o hanggang matuyo ang timpla.
+        en: Cook over low-medium heat for 2 minutes or until the mixture becomes dry.
+      - tl: Alisin ang luto gamit ang spatula o maliit na pangbaligtad.
+        en: Remove the cooked wrapper using a spatula or a small turner.
+      - tl: Ilagay ang wrapper sa plato. Itabi.
+        en: Place the wrapper on a plate. Set aside.
+  - title: { tl: "Bersyon 2: Sarsa", en: "Version 2: Sauce" }
+    steps:
+      - tl: Sa isang kaserola, pakuluin ang tubig.
+        en: In a saucepan, bring the water to a boil.
+      - tl: Ilagay ang pork cube, brown sugar, toyo at kaunting asin.
+        en: Add the pork cube, brown sugar, soy sauce and a dash of salt.
+      - tl: Ilagay ang tinunaw na cornstarch.
+        en: Add the diluted cornstarch.
+      - tl: Lutuin hanggang lumapot ang sarsa.
+        en: Cook until the sauce becomes thick.
+  - title: { tl: "Bersyon 2: Pagbabalot", en: "Version 2: Wrapping" }
+    steps:
+      - tl: Ilagay ang wrapper sa plato, at maglagay ng dahon ng lettuce sa gitna sa itaas na bahagi ng wrapper.
+        en: Place the wrapper on a plate, then place a lettuce leaf in the middle top part of the wrapper.
+      - tl: Ilagay ang palaman sa ibabaw ng lettuce.
+        en: Spoon the filling over the lettuce leaf.
+      - tl: Balutin sa pamamagitan ng pagtupi muna sa ibabang bahagi, saka ang mga gilid, hanggang masara ang palaman.
+        en: Wrap by folding the lower part first, then fold the sides until the filling is sealed.
+      - tl: Buhusan ng sarsa ang lumpia at lagyan ng dinurog na mani.
+        en: Pour some sauce over the lumpia and garnish with peanuts.
+      - tl: Ihain at masiyahan!
+        en: Serve and enjoy!
