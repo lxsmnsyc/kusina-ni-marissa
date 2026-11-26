@@ -1,0 +1,58 @@
+title: Tofu Chicken with Mushroom Sauce
+summary:
+  tl: Pritong tokwa at manok na may sarsa ng kabute.
+  en: Fried tofu and chicken breast topped with a mushroom sauce.
+category: ulam
+tags: [tofu, chicken, mushroom, fried]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: piraso, en: block }
+        item: { tl: extra firm na tokwa, en: extra firm tofu }
+      - amount: 1
+        unit: { tl: piraso, en: piece }
+        item: { tl: dibdib ng manok, en: chicken breast }
+      - amount: 4
+        item: { tl: button white mushroom (o anumang kabute), en: button white mushrooms (or any kind of mushroom) }
+      - item: { tl: mantika, en: vegetable oil }
+      - item: { tl: olive oil, en: olive oil }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: corn starch, en: corn starch }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - item: { tl: asin, en: salt }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - The text reads like an English-language home cooking blog and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post says "1/2 of water" with no unit; it was taken to mean 1/2 cup, matching the 1/2 cup of oil in the steps. This is a guess.
+  - Salt is listed but not used in the steps.
+  - The post gives no amounts for the vegetable oil and olive oil in the ingredients; the steps say 1/2 cup vegetable oil and 1 tablespoon olive oil.
+  - Corrected the post text "deep fried", changed to "deep fry".
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Pigain ang tokwa para lumabas ang sobrang tubig. Hiwain ito nang 1/2 inch ang kapal.
+        en: Press tofu to get the extra water out. Then cut into 1/2 inch thick.
+      - tl: Hiwain nang manipis ang dibdib ng manok.
+        en: Also thinly slice your chicken breast.
+      - tl: Sa nonstick na kawali, maglagay ng 1/2 cup na mantika at i-deep fry ang tokwa.
+        en: In a nonstick frying pan put 1/2 cup of vegetable oil and deep fry the tofu.
+      - tl: Kapag brown na ang magkabilang gilid ng tokwa, alisin ito.
+        en: When tofu is brown on both sides, remove it.
+      - tl: Sa hiwalay na kawali, maglagay ng 1 kutsara ng olive oil at lutuin ang dibdib ng manok.
+        en: In a separate frying pan, add 1 tablespoon of olive oil and cook the chicken breast.
+      - tl: Alisin ito, saka ilagay ang kabute kapag luto na ito nang husto.
+        en: Remove it, then add the mushrooms when it is fully cooked.
+      - tl: Ihalo ang 1 kutsarita ng corn starch sa 1/2 tasa ng tubig at haluing mabuti.
+        en: Add 1 tsp of corn starch into the 1/2 cup of water and mix it well.
+      - tl: Susunod, ibuhos ito sa kawali.
+        en: Next, pour into the frying pan.
+      - tl: Lutuin hanggang lumapot ang sabaw, saka alisin at ibuhos sa tokwa at manok.
+        en: Cook until the broth thickens, then remove and pour over the tofu and chicken.
