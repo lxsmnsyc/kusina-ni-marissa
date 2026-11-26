@@ -1,0 +1,61 @@
+title:
+  tl: Ensaladang Talong
+  en: Eggplant Salad
+summary:
+  tl: Inihaw o pinakuluang talong na hinaluan ng kamatis, sibuyas, manggang hilaw at bagoong.
+  en: Grilled or boiled eggplant tossed with tomato, onion, green mango and shrimp paste.
+category: ulam
+tags: [eggplant, salad, green-mango, no-fry]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 6
+        unit: { tl: piraso, en: piece }
+        item: { tl: katamtamang laking talong, en: medium eggplants (talong) }
+      - amount: 5
+        item: { tl: katamtamang laking kamatis, en: medium tomatoes }
+        note: { tl: hiniwang pakuwadrado, en: cubed }
+      - amount: 2
+        item: { tl: katamtamang laking sibuyas, en: medium onions }
+        note: { tl: hiniwang maliliit na pakuwadrado, en: diced }
+      - amount: 2
+        unit: { tl: piraso, en: piece }
+        item: { tl: siling berde, en: green chili }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        item: { tl: manggang hilaw, en: green mango }
+        note: { tl: hiniwang maliliit na pakuwadrado, en: diced }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: bagoong, en: shrimp paste (bagoong) }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: apple cider vinegar
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: kaunti, en: a dash }
+
+review:
+  - The post credits the photo to reyesbarbecue.net; the text may come from the same site. A web search (2026-11-26) did not find it.
+  - The post says "siling green"; it was written as "siling berde" in Tagalog and "green chili" in English.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Iihaw o pakuluan ang talong hanggang maluto at lumambot.
+        en: Grill or boil the eggplant until cooked and soft.
+      - tl: Balatan ang talong.
+        en: Peel off the eggplant skin.
+      - tl: Hiwain nang pangsubo.
+        en: Cut into bite sizes.
+      - tl: Ihalo ang lahat ng sangkap sa talong.
+        en: Toss all the ingredients together with the eggplant.
+      - tl: Dagdagan ng bagoong kung gusto.
+        en: Add more shrimp paste if desired.
+      - tl: Ilagay sa ref hanggang handa nang ihain.
+        en: Refrigerate until ready to serve.
+
+notes:
+  - tl: Masarap ipares sa pritong isda o baboy.
+    en: Best paired with fried fish or pork.
