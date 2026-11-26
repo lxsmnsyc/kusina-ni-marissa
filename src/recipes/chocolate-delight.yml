@@ -1,0 +1,80 @@
+title: Chocolate Delight
+summary:
+  tl: Patong-patong na chocolate cake, pudding, toffee at whipped topping sa trifle bowl.
+  en: A trifle of chocolate cake, pudding, toffee and whipped topping.
+category: panghimagas
+tags: [chocolate, trifle, cake, no-bake]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        item: { tl: "baked na round chocolate cake layer (8 o 9 pulgada)", en: "baked round chocolate cake layers (8 or 9 inch)" }
+        note: { tl: pinalamig, en: cooled }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: coffee-flavored liqueur
+      - amount: 2
+        unit: { tl: pakete, en: pack }
+        item: instant chocolate pudding mix
+        note: { tl: 5.9 oz bawat isa, en: 5.9 oz each }
+      - amount: 4
+        unit: { tl: tasa, en: cup }
+        item: { tl: gatas, en: milk }
+        note: { tl: "o ayon sa kailangan", en: "or as needed" }
+      - amount: 6
+        unit: { tl: bar, en: bar }
+        item: chocolate covered toffee
+        note: { tl: "1.4 oz bawat isa, hiniwa", en: "1.4 oz each, chopped" }
+      - amount: 2
+        unit: { tl: lalagyan, en: container }
+        item: frozen whipped topping
+        note: { tl: "12 oz bawat isa, tinunaw", en: "12 oz each, thawed" }
+      - amount: 1
+        unit: { tl: piraso, en: square }
+        item: semisweet chocolate
+        note: { tl: 1 oz, en: 1 oz }
+
+review:
+  - The text reads like an Allrecipes page (product sizes, "Cook's Note", "Cool Whip(R)") and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - In the post the toffee bars, the whipped topping and the chocolate square ran together on one line; they were split into separate ingredients.
+  - Step 1 refers to a "Cook's Note" that was not included in the post.
+  - >-
+    The post says "Cool Whip(R)" in the steps; it was changed to "whipped topping" to match the ingredient list.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Cake, en: Cake }
+    steps:
+      - en: >-
+          Cut chocolate cake into large squares and place on a baking sheet or large baking dish.
+        tl: >-
+          Hiwain ang chocolate cake sa malalaking parisukat at ilagay sa baking sheet o malaking
+          baking dish.
+      - en: Pour coffee-flavored liqueur over cake and set aside.
+        tl: Ibuhos ang coffee-flavored liqueur sa cake at itabi.
+  - title: Pudding
+    steps:
+      - en: Prepare chocolate pudding with milk according to package directions.
+        tl: Gawin ang chocolate pudding gamit ang gatas ayon sa tagubilin sa pakete.
+  - title: { tl: Pagpapatong, en: Assembly }
+    steps:
+      - en: In large trifle bowl or other glass bowl, crumble half of liqueur-moistened cake.
+        tl: >-
+          Sa malaking trifle bowl o iba pang babasaging bowl, durugin ang kalahati ng cake na
+          binasa ng liqueur.
+      - en: >-
+          Top cake with half of chocolate pudding, half of crumbled candy bars, and one container
+          of whipped topping.
+        tl: >-
+          Patungan ng kalahati ng chocolate pudding, kalahati ng durog na candy bars, at isang
+          lalagyan ng whipped topping.
+      - en: Repeat with remaining cake, pudding, candy bars, and whipped topping.
+        tl: Ulitin gamit ang natirang cake, pudding, candy bars at whipped topping.
+      - en: >-
+          Shave chocolate with a vegetable peeler for garnish; sprinkle over top of dessert. Keep
+          refrigerated until serving.
+        tl: >-
+          Kayurin ang tsokolate gamit ang vegetable peeler pang-garnish; ibudbod sa ibabaw ng
+          panghimagas. Panatilihing nasa ref hanggang ihain.
