@@ -1,0 +1,79 @@
+title: Escargot Bourguignonne
+summary:
+  tl: Escargot na sinangkutsa sa butter, bawang at alak, nilagyan ng asiago cheese.
+  en: Escargot sauteed in butter, garlic and wine, topped with asiago cheese.
+category: merienda
+tags: [escargot, snail, appetizer, butter]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: maliit na lata, en: small can }
+        item: escargot
+        note: { tl: sinala, en: drained }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: butter, en: butter }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: bawang, en: garlic }
+        note: { tl: pino ang hiwa, en: minced }
+      - item: { tl: parsley, en: parsley }
+        note: { tl: "maraming tinadtad", en: "lots of, chopped" }
+      - amount: 50
+        unit: ml
+        item: { tl: white wine, en: white wine }
+      - amount: 30
+        unit: ml
+        item: { tl: Pernod o iba pang anise-flavored na alak, en: Pernod or other anise-flavored liquor }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: sibuyas, en: onion }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: leek
+        note: { tl: tinadtad, en: chopped }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: asiago cheese
+        note: { tl: ginayat, en: grated }
+
+review:
+  - >-
+    The text reads like an American cooking site and is not in Marissa's usual style, so it may be
+    copied. It came right after many posts in the same album credited to "Eva's Filipino &
+    International Cooking". A web search (2026-11-26) did not find it. Check before publishing
+    publicly.
+  - >-
+    The "Cooking tip" at the end of the method was moved to notes. "Escargot dishes" are the
+    special snail dishes with wells.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Initin ang butter sa malaking kawali sa mataas na apoy.
+        en: Heat the butter in a large pan over high heat.
+      - tl: Ilagay ang bawang, sibuyas at leek at lutuin nang 1-2 minuto.
+        en: Stir in the garlic, onion and leek and cook for 1-2 minutes.
+      - tl: >-
+          Idagdag ang escargot, Pernod at white wine at lutuin habang hinahalo nang 2-3 minuto.
+        en: Add the escargot, the Pernod and the white wine and cook, stirring for 2-3 minutes.
+      - tl: Timplahan ng asin at paminta at ihain sa escargot dishes.
+        en: Season to taste with salt and pepper and serve in escargot dishes.
+      - tl: Budburan nang sagana ng tinadtad na parsley at takpan ng asiago cheese.
+        en: Sprinkle generously with chopped parsley and top with the asiago cheese.
+      - tl: Ilagay sa ilalim ng broiler nang 1-2 minuto o hanggang bumula, kung gusto.
+        en: Place under the broiler for 1-2 minutes or until bubbly, if desired.
+
+notes:
+  - tl: >-
+      Cooking tip: Kung walang espesyal na escargot dishes, puwedeng ihain sa mushroom cups na
+      niluto sa parehong butter para sa mga suso.
+    en: >-
+      Cooking tip: If you don't have the special escargot dishes, you can serve it in mushroom cups
+      that have been cooked in the same butter for the snails.
