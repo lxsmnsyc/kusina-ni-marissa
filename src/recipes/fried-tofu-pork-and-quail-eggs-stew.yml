@@ -1,0 +1,58 @@
+title: Fried Tofu, Pork and Quail Eggs Stew
+summary:
+  tl: Nilagang pritong tokwa, giniling na baboy at itlog ng pugo sa matamis na toyo at oyster sauce.
+  en: Fried tofu, ground pork and quail eggs stewed in sweet soy sauce and oyster sauce.
+category: ulam
+tags: [tofu, pork, quail-eggs, stew]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: lb
+        item: { tl: giniling na baboy, en: ground pork }
+      - amount: 10
+        item: { tl: itlog ng pugo, en: quail eggs }
+        note: { tl: pinakuluan, en: boiled }
+      - amount: 1
+        unit: { tl: pakete, en: pack }
+        item: { tl: firm na tokwa, en: firm tofu }
+        note: { tl: hiniwang cubes at pinirito, en: diced and fried }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: oyster sauce
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: matamis na toyo, en: sweet soy sauce }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: asin, en: salt }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: sesame oil, en: sesame oil }
+      - item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 3
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+
+review:
+  - The text reads like an English-language Asian cooking blog and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - Corrected the post text "1/2 lbs", changed to 1/2 lb and "1/4 cups" to 1/4 cup.
+  - The post gives no amount for the garlic.
+  - 1 tablespoon of salt looks like a lot next to the sweet soy sauce and oyster sauce; kept as written.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa kaldero, i-stir fry ang giniling na baboy, sesame oil at bawang hanggang mag-brown at maluto.
+        en: In a pot, stir fry the ground pork, sesame oil and garlic till brown and cooked.
+      - tl: Ilagay ang matamis na toyo, oyster sauce, asin at tubig at hayaang kumulo nang mahina.
+        en: Add sweet soy sauce, oyster sauce, salt and water, and let it simmer.
+      - tl: Ilagay ang pritong tokwa at itlog ng pugo.
+        en: Add the fried tofu and quail eggs.
+      - tl: Lutuin sa katamtamang apoy at hayaang kumulo nang mga 20 minuto.
+        en: Put on medium heat and let it simmer for around 20 minutes.
+      - tl: Ihain kasama ng mainit na kanin.
+        en: Serve with steamed rice.
