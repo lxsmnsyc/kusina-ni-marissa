@@ -1,0 +1,60 @@
+title: Piaya
+summary:
+  tl: Manipis na bilog na tinapay na may palamang muscovado, iniihaw sa kawali.
+  en: Flat round bread filled with muscovado sugar, browned on a pan.
+category: merienda
+tags: [piaya, muscovado, sesame, pan-grilled]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: harina, en: flour }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantikilya, en: butter }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: tubig, en: water }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: muscovado sugar, en: muscovado sugar }
+        note: { tl: tinatawag ding raw sugar, en: some call it raw sugar }
+      - item: { tl: linga, en: sesame seeds }
+        note: { tl: optional pero mas maganda kung meron, en: optional but better if you have these }
+
+review:
+  - The post is titled "PIAYA (sample recipe)"; "(sample recipe)" was dropped from the title. The post credits the photo to ztyr.wordpress.com; the text may come from there.
+  - The text reads like a personal blog post and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: >-
+          Paghaluin ang harina at mantikilya habang dahan-dahang nilalagyan ng tubig hanggang
+          maging malagkit ang timpla. Dapat mahubog ang masa.
+        en: >-
+          Mix the flour and butter while adding water slowly until you get a sticky consistency.
+          You must be able to form the dough.
+      - tl: >-
+          Hatiin sa 6, i-roll at patagin. Lagyan ng muscovado sugar ang gitna. Isara at i-roll muli
+          para patagin. Kung walang rolling pin, idiin na lang ng kamay. Walang problema.
+        en: >-
+          Divide into 6, roll, and flatten. Fill the center with muscovado sugar. Seal and roll
+          again to flatten. If you don't have a rolling pin, just press by hand. No worries.
+      - tl: >-
+          (Sa puntong ito, puwedeng budburan ng linga bago patagin ang piayang may palamang
+          muscovado.)
+        en: >-
+          (At this point, you can sprinkle in the sesame seeds before you flatten the
+          muscovado-filled piaya.)
+      - tl: >-
+          I-grill sa non-stick na kawali at i-brown ang bawat panig. Maaaring tumulo ang asukal.
+          Mag-ingat na huwag masunog ang mga piaya.
+        en: >-
+          Grill on a non-stick pan and brown each side. The sugar might ooze out. Be careful not to
+          burn your piayas.
+      - tl: Ihain nang mainit!
+        en: Serve hot!
