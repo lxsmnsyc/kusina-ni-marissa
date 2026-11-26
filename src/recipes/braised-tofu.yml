@@ -1,0 +1,68 @@
+title: Braised Tofu
+summary:
+  tl: Pritong tokwa na nilaga sa sarsa ng oyster sauce, toyo at sili.
+  en: Pan-fried tofu simmered in an oyster sauce, soy sauce and chili sauce.
+category: ulam
+tags: [tofu, braised, spicy]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 500
+        unit: g
+        item: { tl: sariwang malambot na tokwa, en: fresh soft tofu }
+        note: { tl: hinati nang pahalang, en: halved sidewise }
+      - item: { tl: mantika, en: oil }
+        note: { tl: pangluto, en: for cooking }
+      - amount: 3
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: magaspang na tinadtad, en: roughly chopped }
+      - amount: 2-3
+        item: { tl: siling labuyo, en: bird chilies (labuyo) }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 3
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: oyster sauce o mushroom sauce, en: oyster sauce or mushroom sauce }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: light soy sauce, en: light soy sauce }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: dark soy sauce, en: dark soy sauce }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: sesame oil, en: sesame oil }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: asukal, en: sugar }
+      - item: { tl: white pepper, en: white pepper }
+        note: { tl: kaunti, en: a dash }
+      - item: { tl: cooking wine, en: cooking wine }
+        note: { tl: kaunti, en: a dash }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 3
+        item: { tl: dahon ng sibuyas, en: spring onions }
+        note: { tl: hiniwa sa 3 cm na haba, en: cut into 3 cm lengths }
+
+review:
+  - The text reads like an English-language Asian cooking site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ihanda ang bawang, sili at dahon ng sibuyas.
+        en: Prepare the garlic, chilies and spring onions.
+      - tl: I-pan-fry ang tokwa sa magkabilang gilid hanggang maging golden. Alisin at itabi.
+        en: Pan-fry tofu on both sides until golden, remove and set aside.
+      - tl: Igisa ang bawang at sili sa kaunting mantika, saka ilagay ang mga pampalasa at tubig.
+        en: Sauté garlic and chilies with a little cooking oil then add in the seasonings and water.
+      - tl: Ibalik ang tokwa sa kawali at pakuluin nang mahina sa loob ng 5 hanggang 10 minuto.
+        en: Return the tofu to the wok and let simmer for 5 to 10 minutes.
+      - tl: Kapag nabawasan nang kalahati ang sarsa, ilagay ang dahon ng sibuyas at lutuin nang isa pang minuto.
+        en: When the sauce has reduced by half add in the spring onions and cook for a minute more.
+      - tl: Ihain kasama ng mainit na kanin.
+        en: Serve with steamed rice.
