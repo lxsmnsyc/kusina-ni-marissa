@@ -1,0 +1,75 @@
+title: Peanut Butter and Banana Muffins
+summary:
+  tl: Muffins na may hinog na saging, peanut butter at peanut butter chips.
+  en: Muffins made with ripe bananas, peanut butter and peanut butter chips.
+category: merienda
+tags: [muffin, banana, peanut-butter, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: vegetable oil, en: vegetable oil }
+      - amount: 2
+        item: { tl: itlog, en: eggs }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: granulated sugar, en: granulated sugar }
+      - amount: 2
+        item: { tl: hinog na saging, en: ripe bananas }
+        note: { tl: minasa, en: mashed }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: vanilla extract
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: smooth peanut butter
+      - amount: 1 2/3
+        unit: { tl: tasa, en: cup }
+        item: all purpose flour
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: baking powder
+      - amount: 1/4
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: peanut butter chips
+
+review:
+  - The text reads like an American baking site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The oven temperature is given in degrees without a unit; it is assumed to be 400 °F.
+  - Step 3 uses 3 tbsp of the dry mixture, which is part of the flour mixture, not an extra ingredient.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Painitin ang oven sa 400 degrees, lagyan ng liners ang muffin tin at itabi.
+        en: Preheat the oven to 400 degrees, line a muffin tin with liners and set aside.
+      - tl: Sa maliit na bowl, paghaluin ang harina, baking powder at asin. Itabi.
+        en: In a small bowl, whisk together the flour, baking powder and salt. Set aside.
+      - tl: >-
+          Magdagdag ng 3 tbsp ng pinaghalong dry ingredients sa peanut butter chips at ihalo hanggang
+          mabalot ng harina. Itabi.
+        en: >-
+          Add 3 tbsp of the dry ingredients mixture to the peanut butter chips and mix together till
+          they are coated in the flour. Set aside.
+      - tl: >-
+          Sa malaking bowl, gamit ang hand mixer, i-cream nang sama-sama ang mantika, itlog, asukal,
+          vanilla, peanut butter at minasang saging.
+        en: >-
+          In a large bowl, using a hand held electric mixer, cream together the oil, eggs, sugar,
+          vanilla, peanut butter and mashed bananas.
+      - tl: Idagdag ang dry ingredients at ihalo nang mabuti, pero huwag sobrang halo.
+        en: Add the dry ingredients and mix them in to combine well but making sure to not over mix.
+      - tl: Ihalo nang marahan ang peanut butter chips.
+        en: Fold in the peanut butter chips.
+      - tl: >-
+          Gamit ang ice cream scoop, punuin ang muffin liners at i-bake nang 15 hanggang 18 minuto o
+          hanggang malinis ang toothpick na itinusok sa gitna.
+        en: >-
+          Using an ice cream scoop, fill your muffin liners and bake them for 15 to 18 minutes or
+          until a toothpick inserted in the center comes out clean.
