@@ -1,0 +1,81 @@
+title: Homemade Kalamay
+summary:
+  tl: Malagkit na kakanin na gawa sa malagkit na harina, gata at muscovado, may latik sa ibabaw.
+  en: A sticky rice cake of glutinous rice flour, coconut milk and muscovado, topped with latik.
+category: panghimagas
+tags: [kalamay, kakanin, coconut, latik]
+addedOn: "2026-11-26"
+
+ingredients:
+  - title: { tl: Kalamay, en: Kalamay }
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: muscovado sugar o panutsa, en: muscovado sugar or panutsa }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: malagkit na harina, en: glutinous rice flour }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: brown sugar, en: brown sugar }
+      - item: { tl: dahon ng saging, en: banana leaves }
+        note: { tl: hiniwa nang una, en: cut beforehand }
+  - title: { tl: Latik (pang-ibabaw), en: Latik (topping) }
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+
+review:
+  - The ingredients list glutinous rice flour, but step 1 says "glutinous rice". It was read as glutinous rice flour.
+  - Banana leaves are used in step 4 but were not listed; they were added to the ingredients.
+  - The post says "the same mixture where the latik was cooked". It was changed to "the same pan" because the pan is what is meant.
+  - The post says "cool batter over low heat". It was changed to "cook batter", a guessed typo correction.
+  - The layout was restructured. Step 1 sits before the latik section in the post. It was split into three step groups with short titles.
+  - The text is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - title: { tl: Halo, en: Mix }
+    steps:
+      - tl: >-
+          Sa mixing bowl, paghaluin ang gata, malagkit na harina at muscovado sugar hanggang
+          maghalo nang mabuti. Itabi.
+        en: >-
+          In a mixing bowl, mix the coconut milk, glutinous rice flour and muscovado sugar until
+          well incorporated. Set aside.
+  - title: { tl: Latik, en: Latik }
+    steps:
+      - tl: >-
+          Pakuluan ang gata sa kawali hanggang humiwalay ang mantika at mabuo ang tutong ng gata.
+          Lutuin sa katamtamang apoy habang patuloy na hinahalo.
+        en: >-
+          Boil the coconut milk in a saucepan until the oil separates and solids form from the
+          milk. Cook on medium heat while stirring constantly.
+      - tl: Itabi.
+        en: Set aside.
+  - title: { tl: Kalamay, en: Kalamay }
+    steps:
+      - tl: >-
+          Ilagay ang pinaghalong kalamay sa parehong kawali kung saan niluto ang latik, at lutuin
+          ang batter sa mahinang apoy habang patuloy na hinahalo, hanggang matuyo ang halo.
+        en: >-
+          Place the kalamay mixture in the same pan where the latik was cooked, and cook the batter
+          over low heat while stirring constantly, until the mixture dries up.
+      - tl: >-
+          Ilagay ang tubig at lakasan ang apoy hanggang kumulo. Ituloy ang paghalo at ilagay ang
+          brown sugar. Lutuin nang 15 minuto habang patuloy na hinahalo, o hanggang maging
+          caramelized ang asukal.
+        en: >-
+          Add the water and increase the heat until the mixture boils. Continue mixing and add the
+          brown sugar. Cook for 15 minutes while continuously stirring, or until the sugar has
+          achieved a caramelized consistency.
+      - tl: Ilipat sa mga dahon ng saging na hiniwa nang una at lagyan ng latik sa ibabaw.
+        en: Transfer to previously cut banana leaves and top with the latik.
