@@ -1,0 +1,46 @@
+title: Bibingkang Kanin
+summary:
+  tl: Malagkit na kanin na may sariwang buko, binake at nilagyan ng gata at asukal sa ibabaw.
+  en: Glutinous rice with young coconut strips, baked with a coconut milk and sugar topping.
+category: panghimagas
+tags: [bibingka, malagkit, coconut, buko, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: malagkit, en: glutinous rice (malagkit) }
+      - amount: 10
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - amount: 1
+        unit: { tl: kilo, en: kg }
+        item: { tl: puting asukal, en: white sugar }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: laman ng buko, en: young coconut meat }
+        note: { tl: hiniwa sa strips, en: sliced into strips }
+
+review:
+  - Step 1 says "the rice and malagkit" but only malagkit is listed. The post may mean ordinary rice plus malagkit; check.
+  - The step does not say what the rice is cooked in (water or coconut milk).
+  - The topping of coconut milk and sugar is never prepared in the steps, and the post does not say how to divide the coconut milk and sugar between the rice and the topping.
+  - The text is terse and not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The Tagalog translation was written during conversion.
+  - No photo was sent with this recipe.
+
+steps:
+  - steps:
+      - tl: Ilagay ang kanin at malagkit sa kawali at pakuluan hanggang maluto.
+        en: Place the rice and malagkit in the pan and allow to boil until cooked.
+      - tl: Kapag luto na, ilagay sa mangkok. Ilagay ang asukal at mga strips ng buko. Haluing mabuti.
+        en: When cooked, place in a bowl. Add the sugar and coconut strips. Mix well.
+      - tl: Ilagay sa baking tray.
+        en: Place in a baking tray.
+      - tl: Lagyan ng pinaghalong gata at asukal sa ibabaw.
+        en: Top with the coconut milk and sugar mixture.
+      - tl: I-bake sa oven nang 25 minuto sa 350F.
+        en: Bake in the oven for 25 minutes at 350F.
+      - tl: Hiwain sa mga piraso bago ihain.
+        en: Slice into portions before serving.
