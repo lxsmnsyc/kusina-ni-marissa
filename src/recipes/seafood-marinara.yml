@@ -1,0 +1,97 @@
+title: Seafood Marinara
+summary:
+  tl: Spaghetti na may sarsang kamatis, hipon at scallops.
+  en: Spaghetti with a tomato sauce, shrimp and scallops.
+category: kanin-at-pansit
+tags: [shrimp, scallops, seafood, pasta, spaghetti]
+servings: 4
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: lb
+        item: { tl: hipon, en: shrimp }
+        note: { tl: "binalatan, tinanggalan ng bituka at hinugasan", en: "shelled, deveined and washed" }
+      - amount: 1/2
+        unit: lb
+        item: { tl: bay scallops, en: bay scallops }
+        note: { tl: hinugasan, en: washed }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: olive oil, en: olive oil }
+      - amount: 1
+        item: { tl: katamtamang laking sibuyas, en: medium onion }
+        note: { tl: hiniwang pino, en: finely chopped }
+      - amount: 3
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: dinikdik, en: crushed }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: { tl: kamatis, en: tomatoes }
+        note: { tl: "16 oz, binalatan at hiniwa", en: "16 oz, peeled and sliced" }
+      - amount: 1
+        unit: { tl: lata, en: can }
+        item: { tl: durog na kamatis, en: crushed tomatoes }
+        note: { tl: 28 oz, en: 28 oz }
+      - amount: 1
+        item: { tl: maliit na bungkos ng sariwang basil, en: small bunch of fresh basil }
+        note: { tl: "hiniwa, o 1 kutsara ng tuyong basil", en: "chopped, or 1 tbsp dry basil" }
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: parsley, en: parsley }
+      - amount: 1
+        unit: lb
+        item: Prince spaghetti
+      - amount: 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: dry red wine, en: dry red wine }
+      - amount: 1/4-1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: durog na pulang sili, en: crushed red pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - The text reads like an American cooking site (probably cooks.com) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The steps name "Prince" spaghetti, a US brand, with a 12 to 14 minute al dente time. The brand was kept in the ingredients and the text was not changed.
+  - The steps use 4 quarts of water for the spaghetti, which is not in the ingredients list.
+  - The post ends with "Serves 4", which was set as servings, and with serving and make-ahead tips, which were put in the notes.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Sarsa, en: Sauce }
+    steps:
+      - tl: Sa katamtamang saucepan, igisa ang sibuyas sa olive oil hanggang lumambot.
+        en: In a medium saucepan, sauté the onion in the olive oil until soft.
+      - tl: Ilagay ang bawang at haluin.
+        en: Add the garlic and stir.
+      - tl: Ilagay ang kamatis, basil at parsley. Ilagay ang 1/4 tasa ng dry red wine at pulang sili ayon sa panlasa.
+        en: Add the tomatoes, basil and parsley. Add the 1/4 cup dry red wine and red pepper to taste.
+      - tl: Pakuluin, saka hinaan ang apoy at pakuluin nang 10 minuto.
+        en: Bring to a boil, then simmer for 10 minutes.
+  - title: { tl: Spaghetti, en: Spaghetti }
+    steps:
+      - tl: Samantala, magpakulo ng 4 na quarts ng tubig at ilagay ang spaghetti.
+        en: Meanwhile, bring 4 quarts of water to a boil and add the spaghetti.
+      - tl: Ang "Prince" spaghetti ay 12 hanggang 14 na minuto para maging al dente.
+        en: '"Prince" spaghetti takes 12 to 14 minutes for al dente.'
+  - title: { tl: Seafood, en: Seafood }
+    steps:
+      - tl: Palakasin ang apoy ng sarsa hanggang medium-high. Ilagay ang hipon at scallops.
+        en: Increase the sauce temperature to medium-high. Add the shrimp and scallops.
+      - tl: Lutuin hanggang mamula ang hipon at maluto ang scallops. Haluin paminsan-minsan habang nagluluto ang seafood.
+        en: Cook until the shrimp turns pink and the scallops are done. Stir occasionally as the seafood cooks.
+  - title: { tl: Paghahain, en: Serving }
+    steps:
+      - tl: Alisin ang tubig ng spaghetti. Ibalik sa parehong kawali at agad lagyan ng kaunting sarsa para mabalot.
+        en: Drain the spaghetti. Put it back into the same pan and immediately add a little sauce to coat it.
+      - tl: Ilagay sa plato at buhusan ng sarsa sa ibabaw.
+        en: Put on a plate and top with the sauce.
+
+notes:
+  - tl: Ihain kasama ng green lettuce salad at Italian bread.
+    en: Serve with a green lettuce salad and Italian bread.
+  - tl: Maaaring doblehin ang recipe para sa bisita, at puwedeng ihanda nang una ang sarsa.
+    en: The recipe may be doubled for company, and the sauce can be made in advance.
