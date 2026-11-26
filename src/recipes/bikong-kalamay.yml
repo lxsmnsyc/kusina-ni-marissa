@@ -1,0 +1,55 @@
+title: Bikong Kalamay
+summary:
+  tl: Malagkit na kanin na niluto sa gata at anis, may malagkit na topping ng kakang gata at brown sugar.
+  en: Sticky rice cooked in coconut milk and anise, with a sticky topping of coconut cream and brown sugar.
+category: panghimagas
+tags: [biko, kalamay, glutinous rice, coconut, kakanin]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: malagkit, en: glutinous rice }
+      - amount: 3 1/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: gata, en: coconut milk }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: buto ng anis, en: anise seed }
+        note: { tl: optional, en: optional }
+  - title: { tl: Topping, en: Topping }
+    items:
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: kakang gata, en: kakang gata }
+        note: { tl: purong gata, en: pure coconut cream }
+      - amount: 1 1/2
+        unit: { tl: tasa, en: cup }
+        item: dark brown sugar
+  - items:
+      - item: { tl: dahon ng saging, en: banana leaves }
+        note: { tl: pinainit (isterilisado), en: heated (sterilized) }
+
+review:
+  - The post credits no photo and gives no source. A web search (2026-11-26) did not find the text. Check before publishing publicly.
+  - The baking step is marked optional in the post.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Hugasan ang malagkit at ilagay sa kaldero o rice cooker. Lagyan ng gata at anis.
+        en: Wash the glutinous rice and put in a pot or rice cooker. Add the coconut milk and anise.
+      - tl: Lutuin na parang karaniwang kanin.
+        en: Cook as you would regular rice.
+      - tl: Sa hiwalay na kawali sa katamtamang apoy, ilagay ang kakang gata at dark brown sugar at lutuin habang patuloy na hinahalo hanggang maging malagkit ang likido.
+        en: In a separate pan over medium heat, put the kakang gata and dark brown sugar and cook, stirring continuously, until the liquid gets sticky.
+      - tl: Ilagay ang dahon ng saging sa baking dish. Ikalat ang lutong matamis na kanin sa dahon at patagin nang pantay.
+        en: Place the banana leaves on a baking dish. Spread the cooked sweet rice onto the leaves and flatten evenly.
+      - tl: Ikalat ang topping sa ibabaw ng kanin.
+        en: Spread the topping onto the sweet rice.
+      - tl: Para mas masipsip ang topping, i-bake sa pre-heated na oven na 350 F nang 20-25 minuto. (optional)
+        en: For better absorption, bake in a pre-heated 350 F oven for 20-25 minutes. (optional)
+      - tl: Pinakamasarap kapag malamig na.
+        en: Best served when cooled.
