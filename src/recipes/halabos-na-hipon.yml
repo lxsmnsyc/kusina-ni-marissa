@@ -1,0 +1,55 @@
+title: { tl: Halabos na Hipon, en: Soda Shrimp }
+summary:
+  tl: Hipon na ibinabad sa Sprite o 7-Up at inigisa sa butter at bawang.
+  en: Shrimp marinated in Sprite or 7-Up and sautéed in butter and garlic.
+category: ulam
+tags: [shrimp, seafood, garlic, halabos]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 500
+        unit: g
+        item: { tl: hipon, en: shrimp }
+        note: { tl: "nilinis, inalis ang antennae at matutulis na dulo", en: "cleaned, antennae and sharp points trimmed" }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: soda (Sprite o 7-Up), en: soda (Sprite or 7-Up) }
+      - amount: 3
+        unit: { tl: butil, en: clove }
+        item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: minced }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: butter
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - item: { tl: dahon ng sibuyas, en: spring onion }
+        note: { tl: "tinadtad, pang-garnish", en: "chopped, for garnish" }
+
+review:
+  - The text reads like a filipinostylerecipe post and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The "Part 1 / Part 2" layout was restructured into step groups titled Marinate and Cooking.
+  - The English title "Soda Shrimp" was written during conversion; the post's title is "Halabos na Hipon".
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Pagbababad, en: Marinate }
+    steps:
+      - tl: Sa malaking bowl, ibabad ang hipon sa soda nang 20 minuto.
+        en: In a large bowl, marinate shrimp in soda for 20 minutes.
+  - title: { tl: Pagluluto, en: Cooking }
+    steps:
+      - tl: Sa kawali, tunawin ang butter at igisa ang bawang hanggang light brown.
+        en: In a pan, melt butter then sauté garlic until light brown.
+      - tl: Ilagay ang hipon at igisa hanggang maging kulay-kahel.
+        en: Add shrimp then sauté until color turns to orange.
+      - tl: >-
+          Timplahan ng asin at paminta at pakuluin nang isang minuto. (Kung masyadong marami ang
+          sarsa, alisin ang hipon at pakuluan hanggang matuyo ang sarsa.)
+        en: >-
+          Season with salt and pepper then simmer for a minute. (If the sauce is too much, remove
+          the shrimp then simmer until the sauce evaporates.)
+      - tl: Ilipat sa serving plate at budburan ng dahon ng sibuyas. Ihain agad.
+        en: Transfer to serving plate then sprinkle with spring onion. Serve immediately.
