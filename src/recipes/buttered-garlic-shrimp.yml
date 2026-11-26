@@ -1,0 +1,43 @@
+title: { tl: Hipon sa Butter at Bawang, en: Buttered Garlic Shrimp }
+summary:
+  tl: Hipon na ibinabad sa 7UP at niluto sa butter at bawang.
+  en: Shrimp soaked in 7UP and cooked in butter and garlic.
+category: ulam
+tags: [shrimp, seafood, garlic, butter]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - item: { tl: hipon, en: shrimp }
+      - item: { tl: bawang, en: garlic }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1/4
+        unit: { tl: barra, en: bar }
+        item: { tl: butter, en: butter }
+      - item: { tl: parsley, en: parsley }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: { tl: 7UP o Sprite, en: 7UP or Sprite }
+      - item: { tl: asin at paminta, en: salt and pepper }
+
+review:
+  - The text reads like an English-language recipe site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post gives no amount for the shrimp, garlic, parsley, salt or pepper.
+  - '"sautee" was corrected to "sauté".'
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Ibabad ang hipon sa 7UP nang sampung minuto.
+        en: Soak the shrimp in 7UP for ten minutes.
+      - tl: Sa kawali, tunawin ang butter at igisa ang tinadtad na bawang hanggang mag-brown.
+        en: In a frying pan, melt the butter, then sauté the chopped garlic until it turns brown.
+      - tl: Ibuhos ang hipon na binabad sa 7UP at hintaying maluto ang hipon.
+        en: Pour in the shrimp soaked in 7UP and wait until the shrimp is cooked.
+      - tl: >-
+          Ilagay ang parsley, asin at paminta. Kung masyadong marami ang sarsa, ihiwalay ang hipon
+          at hintaying matuyo ang sarsa.
+        en: >-
+          Add the parsley, salt and pepper. If there is too much sauce, take out the shrimp and wait
+          until the sauce evaporates.
