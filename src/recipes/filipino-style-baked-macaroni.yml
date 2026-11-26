@@ -1,0 +1,109 @@
+title: Filipino Style Baked Macaroni
+summary:
+  tl: Macaroni na may matamis na meat sauce ng giniling na baboy at hamon, nilagyan ng keso at inihurno.
+  en: Macaroni in a sweet meat sauce of ground pork and ham, topped with cheese and baked.
+category: kanin-at-pansit
+tags: [macaroni, pasta, pork, cheese, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: kilo, en: kg }
+        item: macaroni elbow
+      - item: { tl: mantika, en: cooking or vegetable oil }
+      - amount: 1/4
+        unit: { tl: kilo, en: kg }
+        item: { tl: giniling na baboy, en: ground pork }
+      - amount: 1/8
+        unit: { tl: tasa, en: cup }
+        item: { tl: lutong hamon, en: cooked ham }
+        note: { tl: hiniwang maliliit na pakuwadrado, en: diced }
+      - amount: 1/2
+        unit: { tl: ulo, en: head }
+        item: { tl: bawang, en: garlic }
+        note: { tl: hiniwang pino, en: minced finely }
+      - amount: 1
+        item: { tl: katamtamang laking white sweet onion, en: medium white sweet onion }
+        note: { tl: hiniwang pakuwadrado, en: diced }
+      - amount: 1
+        unit: { tl: piraso, en: piece }
+        item: { tl: dahon ng laurel, en: bay leaf }
+      - amount: 2
+        unit: { tl: tasa, en: cup }
+        item: tomato sauce
+        note: { tl: matamis na klase, en: sweet style }
+      - amount: 100
+        unit: ml
+        item: banana ketchup
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: asukal, en: sugar }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: ginayat na parmesan cheese, en: grated parmesan cheese }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: cheddar cheese
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: ginayat na easy o quick melt cheese, en: grated easy or quick melt cheese }
+  - title: { tl: Para sa pagluto ng macaroni, en: For cooking the macaroni }
+    items:
+      - amount: 1/4
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: asin, en: salt }
+      - amount: 1/2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: mantika, en: cooking oil }
+  - title: { tl: Para sa meat sauce, en: For the meat sauce }
+    items:
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+
+review:
+  - The text reads like a Filipino recipe blog (Panlasang Pinoy style) and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The steps use salt and oil for the macaroni water and 1/2 cup water for the sauce, but they are not listed; they were added as small ingredient groups.
+  - The cheeses are not split between the macaroni and the topping; the post only says to use the rest as topping.
+  - Half-bulb garlic is read as 1/2 head.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - title: { tl: Pagluto ng macaroni, en: Cooking the macaroni }
+    steps:
+      - tl: Lutuin ang macaroni sa kaldero ng kumukulong tubig na may 1/4 kutsaritang asin at 1/2 kutsarang mantika, o hanggang al dente ayon sa pakete.
+        en: Cook the macaroni in a pot of boiling water with 1/4 tsp salt and 1/2 tbsp cooking oil, or until al dente according to the package.
+      - tl: Kapag luto na, patuluin nang husto at itabi.
+        en: Once cooked, drain completely and set aside.
+  - title: { tl: Pagluto ng meat sauce, en: Cooking the meat sauce }
+    steps:
+      - tl: Sa malaking kawali o kasirola, painitin ang mantika, igisa ang bawang hanggang mag-golden brown at ihulog ang sibuyas hanggang bahagyang maging malinaw.
+        en: In a large pan, heat the oil, sauté the garlic until golden brown and toss in the onion just until it becomes a little translucent.
+      - tl: Ilagay ang giniling na baboy hanggang lumambot. Karaniwan akong nagwiwisik ng kaunting asin para lumabas ang lasa ng karne. Huwag kalimutan ang dahon ng laurel.
+        en: Add the ground pork until the meat becomes tender. I usually sprinkle a little salt to bring out the meat flavor. Don't forget the bay leaf.
+      - tl: Ihalo ang lutong hamon, igisa nang kaunti, saka ilagay ang 1/2 tasang tubig, tomato sauce at banana ketchup.
+        en: Mix in the cooked ham, sauté a little, then add 1/2 cup water, the tomato sauce and the banana ketchup.
+      - tl: Timplahan ng asukal, asin at paminta.
+        en: Season with sugar, salt and pepper.
+      - tl: Pakuluin, hinaan ang apoy at pakuluan nang dahan-dahan nang 15-20 minuto.
+        en: Bring to a boil, reduce the heat and simmer for 15-20 minutes.
+      - tl: Alisin sa apoy at itabi. Palamigin nang kaunti at ihalo ang meat sauce sa macaroni.
+        en: Remove from the heat and set aside. Let it cool for a while, then combine the meat sauce with the macaroni.
+      - tl: Maglagay ng kaunting keso sa macaroni. Ang natirang keso ay gagamitin bilang toppings.
+        en: Toss some cheese into the macaroni. The remaining cheese will be used as topping.
+  - title: { tl: Pag-bake, en: Baking }
+    steps:
+      - tl: Painitin ang oven sa 375° F.
+        en: Preheat the oven to 375° F.
+      - tl: Sa baking pan o dish na nais na laki, ikalat ang macaroni.
+        en: In a baking pan or dish of desired size, spread the macaroni.
+      - tl: Ikalat ang natirang keso sa ibabaw ng macaroni.
+        en: Spread the remaining cheese on top of the macaroni.
+      - tl: I-bake nang 15-20 minuto, o hanggang matunaw at mag-golden brown ang keso.
+        en: Bake for 15-20 minutes, or until the cheese melts and turns golden brown.
+      - tl: Alisin sa oven at ihain habang mainit pa.
+        en: Remove from the oven and serve while still warm.
