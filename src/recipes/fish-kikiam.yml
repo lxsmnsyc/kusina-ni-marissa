@@ -1,0 +1,88 @@
+title: { tl: Fish Kikiam, en: Fish Kikiam }
+summary:
+  tl: Hinalong isda at hipon na binalot sa taupee wrapper at pinirito, may sarsang matamis at maasim.
+  en: Ground fish and shrimp rolled in taupee wrapper and deep-fried, with a sweet and sour sauce.
+category: merienda
+tags: [fish, shrimp, kikiam, fried, seafood]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 1/2
+        unit: { tl: kilo, en: kg }
+        item: dalagang bukid
+      - amount: 1/4
+        unit: { tl: kilo, en: kg }
+        item: { tl: laman ng hipon, en: shrimp meat }
+      - amount: 1
+        item: { tl: itlog, en: egg }
+        note: { tl: binati nang mabuti, en: well-beaten }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: singkamas, en: jicama (singkamas) }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: sibuyas, en: onion }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: harina, en: flour }
+      - amount: 1/2
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: paminta, en: pepper }
+      - amount: 1 1/2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: asin, en: salt }
+      - item: taupee wrapper
+      - amount: 1
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: cornstarch, en: cornstarch }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: toyo, en: soy sauce }
+      - item: { tl: betsin, en: monosodium glutamate }
+      - item: { tl: asukal, en: sugar }
+      - item: { tl: suka, en: vinegar }
+      - amount: 3/4
+        unit: { tl: tasa, en: cup }
+        item: { tl: tubig, en: water }
+        note: { tl: para sa sarsa, en: for the sauce }
+      - item: { tl: mantika, en: cooking oil }
+        note: { tl: pamprito, en: for deep frying }
+
+review:
+  - The text reads like a Filipino cookbook and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The post says "turnips"; this was changed to jicama (singkamas) as instructed.
+  - The 3/4 cup water for the sauce and the cooking oil for deep frying are used in the steps but were not listed; they were added to the ingredients.
+  - The post gives no amount for the monosodium glutamate, sugar or vinegar.
+  - The 2 tbsp soy sauce is listed once but used in both the fish mixture and the sauce. The 1 tbsp cornstarch is used only in the sauce.
+  - '"taupee" is kept as written (probably tofu skin wrapper). "ingredientsthoroughly" was corrected to "ingredients thoroughly".'
+  - The post has no serving step and does not say how long to deep fry.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Himayin ang isda at hipon, at alisin ang tinik at kaliskis.
+        en: Shred the fish and shrimp meat, removing bones and scales.
+      - tl: Gilingin nang pino o tadtarin ang isda at hipon.
+        en: Finely grind or chop the fish and shrimp meat.
+      - tl: >-
+          Pagsamahin ang isda, hipon, itlog, singkamas, sibuyas, harina, paminta, asin, betsin at
+          toyo. Haluing mabuti.
+        en: >-
+          Combine the fish and shrimp meat, egg, jicama, onion, flour, pepper, salt, monosodium
+          glutamate and soy sauce. Mix thoroughly.
+      - tl: Gamit ang malinis na kamay, masahin ang halo at hubugin na kikiam na kasinlaki ng hinlalaki.
+        en: Using clean hands, knead the mixture to form kikiam sticks the size of a thumb.
+      - tl: Ibalot ang kikiam sa taupee wrapper.
+        en: Pack the kikiam sticks in taupee wrapper.
+      - tl: Iprito nang malalim sa mainit na mantika hanggang mag-golden brown.
+        en: Deep fry in hot cooking oil until golden brown.
+      - tl: >-
+          Gawin ang sweet and sour sauce sa pamamagitan ng paghahalo ng 3/4 tasang tubig, suka,
+          asukal, cornstarch at toyo.
+        en: >-
+          Prepare the sweet and sour sauce by mixing 3/4 cup of water with vinegar, sugar,
+          cornstarch and soy sauce.
