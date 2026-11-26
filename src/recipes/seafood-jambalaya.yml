@@ -1,0 +1,81 @@
+title: Seafood Jambalaya
+summary:
+  tl: Jambalaya ng hipon, salmon at sausage na iniluto sa kaldero at inihurno.
+  en: Jambalaya of shrimp, salmon and sausage, cooked in a pot and baked.
+category: kanin-at-pansit
+tags: [shrimp, salmon, sausage, rice, baked]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 8
+        unit: oz
+        item: { tl: hipon, en: shrimp }
+        note: { tl: "binalatan at tinanggalan ng bituka, puwede ang frozen", en: "peeled and deveined, frozen OK" }
+      - amount: 6
+        unit: oz
+        item: { tl: salmon, en: salmon }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1-2
+        unit: can
+        item: tomato sauce
+        note: { tl: 15 oz bawat lata, en: 15 oz each }
+      - amount: 1
+        item: hot Italian sausage
+      - amount: 3
+        unit: oz
+        item: chorizo sausage
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: lutong Jasmine rice, en: cooked Jasmine rice }
+      - amount: 2
+        item: { tl: jalapeno pepper, en: jalapeno peppers }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        item: { tl: maliit na puting sibuyas, en: small white onion }
+        note: { tl: tinadtad, en: chopped }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: Cajun seasonings
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: dried parsley flakes, en: dried parsley flakes }
+      - amount: 1
+        unit: { tl: kutsarita, en: tsp }
+        item: { tl: chili powder, en: chili powder }
+      - amount: 2
+        unit: { tl: kutsara, en: tbsp }
+        item: { tl: olive oil, en: olive oil }
+      - item: { tl: seasoned salt, en: seasoned salt }
+        note: { tl: ayon sa panlasa, en: to taste }
+
+review:
+  - >-
+    The text reads like an American cooking blog and is not in Marissa's usual style, so it may be
+    copied. It came right after many posts in the same album credited to "Eva's Filipino &
+    International Cooking". A web search (2026-11-26) did not find it. Check before publishing
+    publicly.
+  - >-
+    The tomato sauce line said "see note below", but the post has no note. That phrase was dropped.
+  - >-
+    The post says to cook "about 1 minutes" after mixing, which looks like a typo (kept as 1
+    minute). "Cook" was changed to "cooked" in the sausage step. The oven temperature has no unit.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Painitin ang oven sa 350 degrees at maghanda ng malaking baking dish.
+        en: Preheat oven to 350 degrees and prepare a large baking dish.
+      - tl: >-
+          Painitin ang malaking kaldero sa katamtamang init at lutuin ang mga sausage at sibuyas
+          nang magkasama, mga 8 minuto o hanggang lutong-luto.
+        en: >-
+          Heat a large pot to medium and cook the sausages and onion together, about 8 minutes or
+          until cooked thoroughly through.
+      - tl: Ilagay ang lahat ng natitirang sangkap at haluing mabuti. Lutuin nang mga 1 minuto.
+        en: Add all remaining ingredients and mix well. Cook about 1 minute.
+      - tl: Ilipat ang jambalaya sa malaking baking dish at i-bake nang mga 30 minuto.
+        en: Transfer the jambalaya mixture to the large baking dish and bake about 30 minutes.
+      - tl: Alisin sa oven at hayaang lumamig. Ihain!
+        en: Remove and allow to cool. Serve!
