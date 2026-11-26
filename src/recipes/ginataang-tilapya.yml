@@ -1,0 +1,71 @@
+title:
+  tl: Ginataang Tilapya
+  en: Tilapia in Coconut Milk
+summary:
+  tl: Tilapya at talong na pinakuluan sa suka at luya, saka nilagyan ng gata.
+  en: Tilapia and eggplant boiled with vinegar and ginger, then finished with coconut milk.
+category: ulam
+tags: [tilapia, fish, seafood, coconut milk]
+addedOn: "2026-11-26"
+
+ingredients:
+  - items:
+      - amount: 4
+        item: { tl: katamtamang laking tilapya, en: medium-sized tilapia }
+      - amount: 1
+        item: { tl: sibuyas, en: onion }
+        note: { tl: hiniwa, en: sliced }
+      - amount: 1
+        unit: { tl: hinlalaki, en: thumb }
+        item: { tl: luya o luyang dilaw, en: ginger or turmeric (luyang dilaw) }
+        note: { tl: hiniwang maliliit na pakuwadrado, en: diced }
+      - amount: 2
+        unit: { tl: piraso, en: piece }
+        item: { tl: siling haba, en: green chili }
+      - amount: 1
+        unit: { tl: tasa, en: cup }
+        item: { tl: purong gata, en: pure coconut milk }
+      - amount: 1
+        item: { tl: talong, en: eggplant }
+        note: { tl: hiniwa sa dalawa at hiniwang pahilis, en: cut in halves and sliced diagonally }
+      - amount: 1/2
+        unit: { tl: tasa, en: cup }
+        item: { tl: suka, en: vinegar }
+      - item: { tl: asin at paminta, en: salt and pepper }
+        note: { tl: ayon sa panlasa, en: to taste }
+      - amount: 1
+        unit: { tl: bungkos, en: bunch }
+        item: { tl: pechay, en: pechay (bok choy) }
+        note: { tl: opsyonal, en: optional }
+      - amount: 2
+        unit: { tl: piraso, en: piece }
+        item: { tl: maliit na kamatis, en: small tomatoes }
+        note: { tl: "hiniwang maliliit na pakuwadrado, opsyonal", en: "diced, optional" }
+      - amount: 3
+        unit: { tl: piraso, en: piece }
+        item: { tl: siling labuyo, en: red chili (siling labuyo) }
+        note: { tl: opsyonal, en: optional }
+
+review:
+  - The text reads like an English-language recipe site and is not in Marissa's usual style, so it may be copied. A web search (2026-11-26) did not find it. Check before publishing publicly.
+  - The pechay is optional in the list but is not used in any step.
+  - The red chili is optional in the list but is not used in any step.
+  - No photo was sent with this recipe.
+  - The Tagalog translation was written during conversion.
+
+steps:
+  - steps:
+      - tl: Sa isang saucepan, ayusin ang tilapya at talong.
+        en: In a saucepan, arrange the tilapia and eggplant.
+      - tl: Ilagay ang siling haba, sibuyas, kamatis at luya.
+        en: Add the green chili, onion, tomatoes and ginger.
+      - tl: Ibuhos ang suka at timplahan ng asin at paminta.
+        en: Pour in the vinegar and season with salt and pepper.
+      - tl: Pakuluin nang ilang minuto at ilagay ang gata.
+        en: Let it boil for a few minutes and add the coconut milk.
+      - tl: Pakuluin sa mahinang apoy hanggang maging creamy at mamantika ang gata.
+        en: Simmer until the coconut milk is creamy and oily.
+      - tl: Ayusin ang timpla ayon sa panlasa.
+        en: Adjust the seasoning to taste.
+      - tl: Ihain at mag-enjoy!
+        en: Serve and enjoy!
